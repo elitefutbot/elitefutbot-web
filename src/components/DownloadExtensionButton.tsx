@@ -3,12 +3,8 @@
 import { Download } from "lucide-react";
 import { cn } from "@/lib/utils";
 
-// Temporary: the extension zip (v1.0.22) is served from Google Drive while
-// /api/download can't reach the private GitHub release (GITHUB_RELEASE_TOKEN
-// gets a 403). Drive's direct-download URL for the shared file — switch back
-// to /api/download once the token is fixed.
-const EXTENSION_DOWNLOAD_URL =
-  "https://drive.google.com/uc?export=download&id=1kW1V3Hprl-94hvdM4kFU8MdDaNLtIy2v";
+const CHROME_WEB_STORE_URL =
+  "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk";
 
 export function DownloadExtensionButton({
   className,
@@ -18,7 +14,8 @@ export function DownloadExtensionButton({
   return (
     <div className="relative w-full sm:w-auto">
       <a
-        href={EXTENSION_DOWNLOAD_URL}
+        href={CHROME_WEB_STORE_URL}
+        target="_blank"
         rel="noopener noreferrer"
         className={cn(
           "px-6 py-3 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 text-primary font-black text-xs uppercase tracking-widest hover:bg-primary/20 hover:border-primary/50 transition-colors",
