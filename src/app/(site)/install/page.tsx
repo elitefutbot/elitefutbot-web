@@ -18,14 +18,14 @@ export const metadata: Metadata = {
       "How to Install FC 27 Sniping Bot & Autobuyer | Elite FUT Bot",
   },
   description:
-    "Official setup guide for Elite FUT Bot Chrome extension on EA FC 27 & FC 26 Web App. 2-minute setup, Developer Mode activation, and initial configuration.",
+    "Official setup guide for Elite FUT Bot Chrome extension on EA FC 27 & FC 26 Web App. Add it from the Chrome Web Store, pin it, and set up your first snipe in 2 minutes.",
   keywords: [
     "how to install fc 27 autobuyer",
     "fc 27 sniping bot installation",
     "ea sports fc 27 chrome extension setup",
     "install fut snipe bot",
     "ea fc 27 web app bot guide",
-    "load unpacked chrome extension",
+    "fut sniping bot chrome web store",
     "fut autobuyer tutorial",
     "fc 27 trading bot setup guide",
     "elite fut sniper docs",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title:
       "How to Install FC 27 Sniping Bot & Autobuyer | Elite FUT Bot",
     description:
-      "Official setup guide for Elite FUT Bot Chrome extension on EA FC 27 & FC 26 Web App. 2-minute setup, Developer Mode activation, and initial configuration.",
+      "Official setup guide for Elite FUT Bot Chrome extension on EA FC 27 & FC 26 Web App. Add it from the Chrome Web Store, pin it, and set up your first snipe in 2 minutes.",
     type: "article",
     url: "https://www.elitefutbot.com/install",
     images: [
@@ -78,7 +78,7 @@ const steps: Step[] = [
   {
     step: "01",
     title: "Log in to your account",
-    body: "Elite FUT SNIPER needs an account to run — it's what your 2-day free trial and license are tied to. Create one (or log in if you already have one) before downloading the extension.",
+    body: "Elite FUT SNIPER needs an account to run — it's what your 2-day free trial and license are tied to. Create one (or log in if you already have one) before adding the extension.",
     links: [
       { href: "/register", label: "Create Account", primary: true },
       { href: "/login", label: "Log In", primary: false },
@@ -86,26 +86,21 @@ const steps: Step[] = [
   },
   {
     step: "02",
-    title: "Download the extension",
-    body: "Grab the packaged .zip archive from your account dashboard once you're logged in. Extract the downloaded ZIP file to a permanent folder on your computer.",
+    title: "Add it from the Chrome Web Store",
+    body: 'Open the Elite FUT SNIPER listing on the Chrome Web Store, click "Add to Chrome", then confirm with "Add extension".',
     links: [
-      { href: "/dashboard", label: "Go to Dashboard", primary: true },
+      {
+        href: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk",
+        label: "Open Chrome Web Store",
+        primary: true,
+        external: true,
+      },
     ],
   },
   {
     step: "03",
-    title: "Enable Developer Mode in Chrome",
-    body: 'Open chrome://extensions in your browser address bar (or navigate to Menu > Extensions > Manage Extensions), and toggle the "Developer mode" switch in the top-right corner.',
-  },
-  {
-    step: "04",
-    title: "Load the unpacked extension",
-    body: 'Click the "Load unpacked" button in the top-left corner and select the unzipped Elite FUT SNIPER directory. Elite FUT SNIPER will instantly appear in your active extensions list.',
-  },
-  {
-    step: "05",
     title: "Pin it and open the Side Panel",
-    body: "Pin Elite FUT SNIPER to your Chrome toolbar, open the official EA FC Ultimate Team Web App, and click the extension icon to launch your docking Side Panel HUD.",
+    body: "Pin Elite FUT SNIPER to your Chrome toolbar, open the official EA FC Ultimate Team Web App, and click the extension icon to launch your docking Side Panel HUD. Sign in with your account.",
     links: [
       {
         href: "https://www.ea.com/ea-sports-fc/ultimate-team/web-app/",
@@ -119,12 +114,12 @@ const steps: Step[] = [
 
 const FAQS = [
   {
-    q: "Why does Elite FUT SNIPER require 'Load unpacked' instead of the Chrome Web Store?",
-    a: "Google Chrome Web Store review cycles take 7 to 14 days per release. Because EA Sports deploys frequent micro-updates to the EA FC Ultimate Team Web App, loading the extension directly via Developer Mode enables instant hotfixes and same-day compatibility updates without waiting weeks for store approval.",
+    q: "How do I update the extension?",
+    a: "Chrome updates extensions installed from the Chrome Web Store automatically. There is nothing to download or replace.",
   },
   {
-    q: "Do I need to repeat this installation process every time the extension updates?",
-    a: "No. When an update is released, simply download the new ZIP, replace the files in your existing unpacked folder, and click the circular 'Reload' icon on the extension tile in chrome://extensions. Your saved settings, filters, and logs remain intact.",
+    q: "I installed it from a ZIP file before. What should I do?",
+    a: "Open chrome://extensions, remove the old unpacked copy, then add Elite FUT SNIPER from the Chrome Web Store and sign in again. Removing the old copy may reset settings and filters saved in it.",
   },
   {
     q: "Can this installation cause my EA account to be banned?",
@@ -194,7 +189,7 @@ export default function InstallPage() {
     "@type": "VideoObject",
     name: "How to Install Elite FUT SNIPER Chrome Extension — Full Guide",
     description:
-      "Step-by-step walkthrough showing how to install Elite FUT SNIPER in Google Chrome via Developer Mode, dock to the Side Panel, and configure for EA FC 27 Web App.",
+      "Step-by-step walkthrough showing how to install Elite FUT SNIPER in Google Chrome, dock to the Side Panel, and configure for EA FC 27 Web App.",
     thumbnailUrl: [
       "https://www.elitefutbot.com/install-video-thumbnail.jpg",
       "https://i.ytimg.com/vi/CSGzXr2Z_8Q/maxresdefault.jpg",
@@ -241,7 +236,7 @@ export default function InstallPage() {
           </p>
         </header>
 
-        {/* 5 SIMPLE NUMBERED STEPS */}
+        {/* SIMPLE NUMBERED STEPS */}
         <ol className="space-y-10 sm:space-y-12">
           {steps.map((s) => (
             <li
@@ -317,10 +312,10 @@ export default function InstallPage() {
               Full Video Walkthrough
             </div>
             <h2 className="font-display text-2xl sm:text-3xl font-black text-white">
-              Watch Installation &amp; Setup Walkthrough
+              Watch the Setup Walkthrough
             </h2>
             <p className="text-sm text-gray-400 mt-1">
-              Watch this complete walkthrough showing extension installation, Chrome Side Panel docking, and setting up your first automated snipe.
+              See Chrome Side Panel docking and how to set up your first automated snipe. The video was recorded before the Chrome Web Store release, so skip its ZIP install steps and use the steps above.
             </p>
           </div>
 
