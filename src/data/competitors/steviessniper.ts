@@ -30,8 +30,8 @@ export const steviesSniperData: CompetitorData = {
   elitePros: [
     "All-inclusive 365-day access license for a flat €19.90 with all 11 modules and zero paywalls",
     "Sub-20ms direct in-memory WebSocket response time that captures meta 59th-minute deals",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Unbroken record of 0 bans across all seasons powered by Humanization++ Bézier mouse physics",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport 100% unobstructed",
     "Free daily trading presets, market filters, and direct 24/7 architect assistance in VIP Discord",
     "Seamless day-one forward compatibility for both EA FC 26 and FC 27 included at no extra cost",

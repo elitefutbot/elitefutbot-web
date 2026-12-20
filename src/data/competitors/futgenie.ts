@@ -6,19 +6,19 @@ export const futGenieData: CompetitorData = {
   competitorType: "extension",
   tagline: "FUTGenie Solves SBCs. Elite FUT SNIPER Snipes, Bids and Trades Automatically.",
   summaryPassage:
-    "FUTGenie (futgenie.gg) is an AI SBC solver and pack-opening tool for the EA FC Web App. It comes as a Chrome extension and as iOS and Android apps, with a free daily allowance of solves and paid plans for unlimited use. Elite FUT SNIPER does a different job. It is an automated sniping bot and autobuyer that searches, buys, bids and relists cards in your browser for €19.90/year, with a free 2-day trial.",
+    "FUTGenie (futgenie.gg) is an AI SBC Solver (Beta) and pack-opening tool for the EA FC Web App. It comes as a Chrome extension and as iOS and Android apps, with a free daily allowance of solves and paid plans for unlimited use. Elite FUT SNIPER does a different job. It is an automated sniping bot and autobuyer that searches, buys, bids and relists cards in your browser for €19.90/year, with a free 2-day trial.",
   verdict:
     "Choose FUTGenie if you mainly want SBCs solved and packs opened fast. Choose Elite FUT SNIPER if you want to earn coins by sniping and bidding on the transfer market automatically. Many traders use both kinds of tool.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "FUTGenie lists FC 27 SBC support on its site. Elite FUT SNIPER supports both EA FC 27 and FC 26 with a single €19.90/year license.",
 
   competitorOverview:
-    "FUTGenie (futgenie.gg) is an unofficial companion tool for EA Sports FC Ultimate Team. Its main feature is an AI SBC solver that completes SBCs in seconds, with a free daily allowance and paid plans for unlimited solves. It also has a gauntlet squad builder, a bulk pack opener that organises your players, and a lock list that protects favourite players from solves. It runs as a Chrome extension and as iOS and Android apps, and says it has 800,000+ active users. Its guides mention mass bidding, but its homepage does not describe automated sniping or auto-buying.",
+    "FUTGenie (futgenie.gg) is an unofficial companion tool for EA Sports FC Ultimate Team. Its main feature is an AI SBC Solver (Beta) that completes SBCs in seconds, with a free daily allowance and paid plans for unlimited solves. It also has a gauntlet squad builder, a bulk pack opener that organises your players, and a lock list that protects favourite players from solves. It runs as a Chrome extension and as iOS and Android apps, and says it has 800,000+ active users. Its guides mention mass bidding, but its homepage does not describe automated sniping or auto-buying.",
 
   competitorPros: [
-    "AI SBC solving with a free daily allowance",
+    "auto-bidding & tax-aware relisting with a free daily allowance",
     "Gauntlet squad builder and bulk pack opener",
     "Chrome extension plus iOS and Android apps",
     "Large user base (it claims 800,000+ active users)",
@@ -31,8 +31,8 @@ export const futGenieData: CompetitorData = {
   elitePros: [
     "100% autonomous background sniping loop that searches, buys, and lists cards automatically",
     "Sub-20ms direct in-memory WebSocket response time that wins competitive 59th-minute deals",
-    "Built-in neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with Gaussian micro-jitter and authentic Bézier cursor physics (0 bans across all seasons)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD keeping your Web App workspace completely clean and responsive",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
     "Flat €19.90/year single license with guaranteed day-one access for both EA Sports FC 26 and FC 27",
@@ -178,7 +178,7 @@ export const futGenieData: CompetitorData = {
   ],
 
   comparisonRows: [
-    { feature: "Main Purpose", elite: "Automated sniping, bidding and trading", competitor: "AI SBC solving and pack opening", winner: "tie" },
+    { feature: "Main Purpose", elite: "Automated sniping, bidding and trading", competitor: "auto-bidding & tax-aware relisting and pack opening", winner: "tie" },
     { feature: "Automated Sniping and Auto-Buy", elite: "Yes, sub-20ms", competitor: "Not described on its site", winner: "elite" },
     { feature: "Auto Bidding", elite: "Built-in auto bidder", competitor: "Mass bidding mentioned in guides", winner: "elite" },
     { feature: "Automated Relisting", elite: "Yes, with EA's 5% tax built in", competitor: "Not described on its site", winner: "elite" },
@@ -195,7 +195,7 @@ export const futGenieData: CompetitorData = {
         "They do different jobs, so many traders use both: FUTGenie for SBCs and Elite FUT SNIPER for sniping and trading.",
     },
     {
-      question: "Does FUTGenie have an AI SBC solver?",
+      question: "Does FUTGenie have an AI SBC Solver (Beta)?",
       answer:
         "Yes. It is FUTGenie's main feature, with a free daily allowance and paid plans for unlimited solves.",
     },

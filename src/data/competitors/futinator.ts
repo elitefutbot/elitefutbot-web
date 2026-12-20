@@ -28,9 +28,9 @@ export const futinatorData: CompetitorData = {
 
   elitePros: [
     "Sub-20ms direct in-memory WebSocket pipeline capturing 59th-minute meta snipes before DOM clickers can react",
-    "Humanization++ anti-detection technology with authentic cubic Bézier mouse kinematics and verified 0 bans to date",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD (Manifest V3) that leaves 100% of the Web App DOM clean, responsive, and uncluttered",
-    "Integrated Neural AI SBC Solver that analyzes club untradeables and auto-buys missing chemistry cards in 1 click",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Real-time Futbin live pricing integration with automatic 5% EA transfer tax calculation for clear net profit margins",
     "Concurrent multi-filter engine scanning 15+ target filters and player ratings simultaneously in parallel",
     "Transparent all-inclusive €19.90 365-day license covering both FC 26 and FC 27 with guaranteed day-one compatibility",

@@ -22,15 +22,15 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FC 27 Tax Calculator: 5% EA Transfer Market Tax | Elite FUT Bot",
+    absolute: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
   },
   description:
-    "Free FC 27 tax calculator. Calculate EA Sports FC 5% transfer market tax, net profit, break-even sell price, and coin profit margins with 100% precision.",
+    "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
   alternates: { canonical: "https://www.elitefutbot.com/tools/tax-calculator" },
   openGraph: {
-    title: "FC 27 Tax Calculator: 5% EA Transfer Market Tax | Elite FUT Bot",
+    title: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
     description:
-      "Calculate EA Sports FC 27 5% transfer market tax, net profit, break-even sell price, and coin margins.",
+      "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
     url: "https://www.elitefutbot.com/tools/tax-calculator",
     siteName: "Elite FUT SNIPER",
     type: "website",
@@ -44,8 +44,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FC 27 Tax Calculator: 5% EA Transfer Market Tax | Elite FUT Bot",
-    description: "Calculate EA Sports FC 27 5% transfer market tax & break-even price.",
+    title: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
+    description:
+      "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
@@ -55,11 +56,11 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "SoftwareApplication",
-      name: "FC 27 Tax Calculator",
+      name: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax)",
       applicationCategory: "FinanceApplication",
       operatingSystem: "Web Browser, Windows, macOS, ChromeOS",
       description:
-        "Free calculator for EA Sports FC 27 5% transfer market tax, net profit, break-even sell price, and coin profit margin.",
+        "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
       url: "https://www.elitefutbot.com/tools/tax-calculator",
       offers: {
         "@type": "Offer",
@@ -85,7 +86,7 @@ const jsonLd = {
         {
           "@type": "ListItem",
           position: 3,
-          name: "FC 27 Tax Calculator",
+          name: "EA Tax Calculator",
           item: "https://www.elitefutbot.com/tools/tax-calculator",
         },
       ],
@@ -155,9 +156,9 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://www.elitefutbot.com/tools/tax-calculator",
       url: "https://www.elitefutbot.com/tools/tax-calculator",
-      name: "FC 27 Tax Calculator: 5% Transfer Market Tax | Elite FUT Bot",
+      name: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
       description:
-        "Free calculator for EA Sports FC 27 5% transfer market tax, net profit, break-even sell price, and coin profit margin.",
+        "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
       inLanguage: "en-US",
     },
   ],
@@ -262,19 +263,84 @@ export default function TaxCalculatorPage() {
           <div className="text-center space-y-4 max-w-3xl mx-auto">
             <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-primary/10 border border-primary/30 text-xs font-bold uppercase tracking-widest text-primary">
               <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-              Live 5% Tax Calculation Engine • FC 27
+              Live 5% EA Tax Engine • FC 27 &amp; FUT
             </div>
             <h1 className="text-4xl sm:text-6xl font-black font-headline tracking-tight uppercase leading-tight">
-              FC 27 <span className="text-primary italic">TAX CALCULATOR</span>
+              EA <span className="text-primary italic">TAX CALCULATOR</span>
             </h1>
             <p className="text-base sm:text-lg text-gray-300 font-medium leading-relaxed">
-              Calculate EA&apos;s 5% transfer market tax, net profit,
-              break-even sell price, and profit margins with surgical accuracy.
+              Free 5% EA transfer market tax calculator for EA Sports FC 27 &amp; Ultimate Team. Calculate net coins received, profit margins, and exact break-even sell price for any flip.
             </p>
           </div>
 
           {/* ── INTERACTIVE CALCULATOR ──────────────────────────── */}
           <TaxCalculatorComponent />
+
+          {/* ── QUICK 5-ROW BREAK-EVEN REFERENCE TABLE ──────────── */}
+          <section
+            aria-labelledby="ea-tax-breakeven-table"
+            className="p-6 sm:p-8 rounded-3xl bg-white/[0.02] border border-white/10 backdrop-blur-xl space-y-5"
+          >
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/[0.07] pb-4">
+              <div>
+                <h2
+                  id="ea-tax-breakeven-table"
+                  className="text-lg sm:text-xl font-black text-white uppercase tracking-tight"
+                >
+                  EA 5% Tax Formula &amp; Break-Even Table
+                </h2>
+                <p className="text-xs sm:text-sm text-gray-400 mt-1">
+                  Quick-reference tax deductions and minimum break-even sell prices across common FUT &amp; FC 27 coin tiers.
+                </p>
+              </div>
+              <span className="text-xs font-mono font-bold text-primary bg-primary/10 px-3 py-1 rounded-full border border-primary/20 self-start sm:self-auto">
+                Flat 5% EA Tax
+              </span>
+            </div>
+
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 font-mono text-xs sm:text-sm">
+              <div className="p-3.5 rounded-xl bg-black/40 border border-white/[0.07] text-center text-gray-200">
+                <span className="text-gray-400">Net Received = </span>
+                <span className="text-primary font-bold">Sell Price × 0.95</span>
+              </div>
+              <div className="p-3.5 rounded-xl bg-black/40 border border-white/[0.07] text-center text-gray-200">
+                <span className="text-gray-400">Break-Even Sell Price = </span>
+                <span className="text-primary font-bold">Buy Price ÷ 0.95</span>
+              </div>
+            </div>
+
+            <div className="overflow-x-auto">
+              <table className="w-full text-left border-collapse text-sm">
+                <thead>
+                  <tr className="border-b border-white/[0.07] text-xs font-bold uppercase tracking-wider text-gray-400">
+                    <th className="py-3 px-3">Coin Price</th>
+                    <th className="py-3 px-3">5% EA Tax (on Sale)</th>
+                    <th className="py-3 px-3">Net Coins Received (× 0.95)</th>
+                    <th className="py-3 px-3">Break-Even Sell Price (÷ 0.95)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-white/[0.04] font-mono text-xs sm:text-sm">
+                  {[
+                    { price: "1,000", tax: "−50", net: "950", breakEven: "1,053" },
+                    { price: "10,000", tax: "−500", net: "9,500", breakEven: "10,527" },
+                    { price: "50,000", tax: "−2,500", net: "47,500", breakEven: "52,632" },
+                    { price: "100,000", tax: "−5,000", net: "95,000", breakEven: "105,264" },
+                    { price: "1,000,000", tax: "−50,000", net: "950,000", breakEven: "1,052,632" },
+                  ].map((row) => (
+                    <tr key={row.price} className="hover:bg-white/[0.02] transition-colors">
+                      <td className="py-3 px-3 font-bold text-white">{row.price}</td>
+                      <td className="py-3 px-3 text-red-400">{row.tax}</td>
+                      <td className="py-3 px-3 text-primary font-bold">{row.net}</td>
+                      <td className="py-3 px-3 text-gray-200 font-semibold">{row.breakEven}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="text-xs text-gray-400 leading-relaxed">
+              Note: EA rounds transfer market listing prices up to the nearest valid price step (for example 50, 100, 250, or 1,000 coins depending on the card&apos;s price bracket).
+            </p>
+          </section>
 
           {/* ── HOW THE 5% TAX WORKS ────────────────────────────── */}
           <section aria-labelledby="how-tax-works">
@@ -360,55 +426,6 @@ export default function TaxCalculatorPage() {
                   Net Received = Sell Price × 0.95 &nbsp;|&nbsp; Break-Even
                   Sell = Buy Price ÷ 0.95
                 </p>
-              </div>
-            </div>
-
-            {/* AEO / GEO Quick Reference Tax Table */}
-            <div className="mt-8 p-6 sm:p-8 rounded-3xl bg-white/[0.02] border border-white/10 backdrop-blur-xl space-y-4">
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-white/[0.07] pb-4">
-                <div>
-                  <h3 className="text-base sm:text-lg font-bold text-white uppercase tracking-tight">
-                    FC 27 Transfer Market Tax Reference Table
-                  </h3>
-                  <p className="text-xs text-gray-400 mt-1">
-                    Quick-reference deductions and break-even thresholds across common FC 27 coin tiers.
-                  </p>
-                </div>
-                <span className="text-xs font-mono font-bold text-primary bg-primary/10 px-3 py-1 rounded-full border border-primary/20 self-start sm:self-auto">
-                  Flat 5.0% Tax
-                </span>
-              </div>
-
-              <div className="overflow-x-auto">
-                <table className="w-full text-left border-collapse text-sm">
-                  <thead>
-                    <tr className="border-b border-white/[0.07] text-xs font-bold uppercase tracking-wider text-gray-400">
-                      <th className="py-3 px-3">Gross Sell Price</th>
-                      <th className="py-3 px-3">5% EA Tax</th>
-                      <th className="py-3 px-3">Net Coins Received</th>
-                      <th className="py-3 px-3">Break-Even Buy Ceiling</th>
-                    </tr>
-                  </thead>
-                  <tbody className="divide-y divide-white/[0.04] font-mono text-xs sm:text-sm">
-                    {[
-                      { gross: "10,000", tax: "−500", net: "9,500", maxBuy: "9,500" },
-                      { gross: "25,000", tax: "−1,250", net: "23,750", maxBuy: "23,750" },
-                      { gross: "50,000", tax: "−2,500", net: "47,500", maxBuy: "47,500" },
-                      { gross: "100,000", tax: "−5,000", net: "95,000", maxBuy: "95,000" },
-                      { gross: "250,000", tax: "−12,500", net: "237,500", maxBuy: "237,500" },
-                      { gross: "500,000", tax: "−25,000", net: "475,000", maxBuy: "475,000" },
-                      { gross: "1,000,000", tax: "−50,000", net: "950,000", maxBuy: "950,000" },
-                      { gross: "2,000,000", tax: "−100,000", net: "1,900,000", maxBuy: "1,900,000" },
-                    ].map((row, idx) => (
-                      <tr key={idx} className="hover:bg-white/[0.02] transition-colors">
-                        <td className="py-3 px-3 font-bold text-white">{row.gross}</td>
-                        <td className="py-3 px-3 text-red-400">{row.tax}</td>
-                        <td className="py-3 px-3 text-primary font-bold">{row.net}</td>
-                        <td className="py-3 px-3 text-gray-300">{row.maxBuy}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
               </div>
             </div>
           </section>
@@ -762,12 +779,20 @@ export default function TaxCalculatorPage() {
                 {/* CTA buttons */}
                 <div className="flex flex-col sm:flex-row gap-3 justify-center pt-2">
                   <Link
-                    href="/fc27-fut-snipe-bot"
+                    href="/register"
                     className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-primary text-black font-black text-sm uppercase tracking-wide hover:brightness-110 transition-all shadow-[0_0_30px_rgba(204,255,0,0.2)]"
                   >
                     Start 2-Day Free Trial
                     <ArrowRight className="w-4 h-4" />
                   </Link>
+                  <a
+                    href="https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white/[0.05] border border-primary/30 text-primary font-bold text-sm uppercase tracking-wide hover:bg-primary/10 transition-all"
+                  >
+                    Add to Chrome
+                  </a>
                   <Link
                     href="/fc27-fut-sniping-bot-autobuyer-features"
                     className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-white/[0.05] border border-white/10 text-white font-bold text-sm uppercase tracking-wide hover:bg-white/10 transition-all"

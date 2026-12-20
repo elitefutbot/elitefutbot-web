@@ -4,24 +4,22 @@ import { fifaSnipeBotData } from "@/data/competitors/fifasnipebot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FIFA Snipe Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "fifasnipebot.com vs Elite FUT SNIPER: Redirect & Comparison",
   },
   description:
-    "FIFA snipe bot guide: five checks before you buy, and how Elite FUT SNIPER compares. fifasnipebot.com now redirects to Baker's Bot.",
+    "fifasnipebot.com now redirects to Baker's Bot. See what changed and compare it with Elite FUT SNIPER (€19.90/yr Chrome Web Store extension, 2-day free trial).",
   keywords: [
-    "fifa snipe bot",
     "fifasnipebot",
     "fifasnipebot.com",
+    "fifasnipebot redirect",
+    "fifasnipebot alternative",
     "fifa snipe bot review",
-    "fifa sniping bot",
-    "ea fc snipe bot",
-    "ea fc 27 autobuyer",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/fifasnipebot-vs-elitefutbot" },
   openGraph: {
-    title: "FIFA Snipe Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "fifasnipebot.com vs Elite FUT SNIPER: Redirect & Comparison",
     description:
-      "FIFA snipe bot guide: five checks before you buy, and how Elite FUT SNIPER compares. fifasnipebot.com now redirects to Baker's Bot.",
+      "fifasnipebot.com now redirects to Baker's Bot. See what changed and compare it with Elite FUT SNIPER (€19.90/yr Chrome Web Store extension, 2-day free trial).",
     url: "https://www.elitefutbot.com/fifasnipebot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FIFA Snipe Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "fifasnipebot.com vs Elite FUT SNIPER: Redirect & Comparison",
     description:
-      "FIFA snipe bot guide: five checks before you buy, and how Elite FUT SNIPER compares. fifasnipebot.com now redirects to Baker's Bot.",
+      "fifasnipebot.com now redirects to Baker's Bot. See what changed and compare it with Elite FUT SNIPER (€19.90/yr Chrome Web Store extension, 2-day free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

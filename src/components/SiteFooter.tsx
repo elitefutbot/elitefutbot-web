@@ -106,12 +106,21 @@ export default function SiteFooter() {
           {/* Links Grid */}
           <div className="md:col-span-8 grid grid-cols-2 sm:grid-cols-4 gap-8">
             <nav className="space-y-6" aria-labelledby="footer-sbc">
-              <h2 id="footer-sbc" className="text-white font-black text-xs uppercase tracking-[0.2em] font-headline">SBC Solving</h2>
+              <h2 id="footer-sbc" className="text-white font-black text-xs uppercase tracking-[0.2em] font-headline">SBC &amp; Tools</h2>
               <ul className="space-y-2 text-sm font-medium">
-                <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/sbc-solver">SBC Solutions</Link></li>
-                <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/ai-sbc-solver">AI SBC Engine</Link></li>
+                <li>
+                  <a
+                    className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5"
+                    href="https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Chrome Web Store
+                  </a>
+                </li>
+                <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/ai-sbc-solver">AI SBC Solver (Beta)</Link></li>
                 <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/tools/sniping-guide">Sniping Guide</Link></li>
-                <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/tools/tax-calculator">Tax Calculator</Link></li>
+                <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/tools/tax-calculator">EA Tax Calculator</Link></li>
               </ul>
             </nav>
 
@@ -120,8 +129,8 @@ export default function SiteFooter() {
               <ul className="space-y-2 text-sm font-medium">
                 <li>
                   <Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none flex items-center justify-between py-1.5 group" href="/fc27-fut-snipe-bot">
-                    <span>FC 27 Snipe Bot</span>
-                    <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-primary/10 text-primary border border-primary/20">v1.0.20</span>
+                    <span>FC 27 Autobuyer Guide</span>
+                    <span className="text-[10px] font-mono font-bold px-1.5 py-0.5 rounded bg-primary/10 text-primary border border-primary/20">v1.0.23</span>
                   </Link>
                 </li>
                 <li>
@@ -139,6 +148,7 @@ export default function SiteFooter() {
             <nav className="space-y-6" aria-labelledby="footer-comparisons">
               <h2 id="footer-comparisons" className="text-white font-black text-xs uppercase tracking-[0.2em] font-headline">Top Comparisons</h2>
               <ul className="space-y-2 text-sm font-medium">
+                <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/bakers-bot-vs-elitefutbot">vs Baker&apos;s Bot</Link></li>
                 <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/futgenie-vs-elitefutbot">vs FUTGenie</Link></li>
                 <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/fcenhancer-vs-elitefutbot">vs FC27 Enhancer</Link></li>
                 <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/futcloud-vs-elitefutbot">vs FUTCloud</Link></li>
@@ -146,7 +156,6 @@ export default function SiteFooter() {
                 <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/steviessniper-vs-elitefutbot">vs Stevie&apos;s Sniper</Link></li>
                 <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/futtbot-vs-elitefutbot">vs Futtbot</Link></li>
                 <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/utsniper-vs-elitefutbot">vs UTSniper</Link></li>
-                <li><Link className="text-gray-400 hover:text-primary transition-colors focus-visible:text-primary focus-visible:outline-none block py-1.5" href="/futrich-vs-elitefutbot">vs FUTRich</Link></li>
                 <li><Link className="text-primary hover:underline transition-colors focus-visible:text-primary focus-visible:outline-none block py-1 font-bold text-xs" href="/tools/comparison-guide">View All Comparisons &rarr;</Link></li>
               </ul>
             </nav>

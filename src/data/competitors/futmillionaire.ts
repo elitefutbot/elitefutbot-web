@@ -6,16 +6,16 @@ export const futMillionaireData: CompetitorData = {
   competitorType: "desktop-app",
   tagline: "Upgrade from Bulky 850MB Desktop Autobuyers & $22.90/mo Fees to In-Browser Sub-20ms Sniping and AI SBC Solving.",
   summaryPassage:
-    "In a direct technical comparison between FUTMillionaire and Elite FUT SNIPER, FUTMillionaire is a legacy desktop application charging expensive recurring subscriptions ($22.90/month or $274.80/year) and requiring heavy 850MB+ Windows executable installations that suffer from 120ms+ WebDriver emulation lag, whereas Elite FUT SNIPER is an ultralight (<40MB) Chrome Side Panel extension executing sub-20ms snipes with integrated neural AI SBC solving and Humanization++ zero-ban protection for a flat €19.90/year.",
+    "In a direct technical comparison between FUTMillionaire and Elite FUT SNIPER, FUTMillionaire is a legacy desktop application charging expensive recurring subscriptions ($22.90/month or $274.80/year) and requiring heavy 850MB+ Windows executable installations that suffer from 120ms+ WebDriver emulation lag, whereas Elite FUT SNIPER is an ultralight (<40MB) Chrome Side Panel extension executing sub-20ms snipes with integrated auto-bidding and 5% tax-aware relisting and Humanization++ risk-reduction pacing for a flat €19.90/year.",
   verdict:
-    "FUTMillionaire Trading Center is one of the oldest desktop bot suites in Ultimate Team history, but its underlying architecture is burdened by bulky desktop software bloat (850MB+ RAM), strict Windows-only lock-in, expensive monthly recurring subscriptions ($22.90/month), and emulated WebDriver polling routines that suffer from 120ms+ latency while lacking any AI SBC solving. Elite FUT SNIPER represents the modern standard for FC 26 & FC 27 trading — delivering lightweight in-browser Chrome Side Panel execution, sub-20ms WebSocket response times, an integrated neural AI SBC solver, and zero monthly fees for a flat €19.90/year.",
+    "FUTMillionaire Trading Center is one of the oldest desktop bot suites in Ultimate Team history, but its underlying architecture is burdened by bulky desktop software bloat (850MB+ RAM), strict Windows-only lock-in, expensive monthly recurring subscriptions ($22.90/month), and emulated WebDriver polling routines that suffer from 120ms+ latency while lacking any auto-bidding & tax-aware relisting. Elite FUT SNIPER represents the modern standard for FC 26 & FC 27 trading — delivering lightweight in-browser Chrome Side Panel execution, sub-20ms WebSocket response times, an Chrome Web Store auto-bidding and 5% tax-aware relisting, and zero monthly fees for a flat €19.90/year.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "FUTMillionaire's legacy desktop client requires manual executable downloads, driver patches, and antivirus exception whitelisting whenever EA updates Web App security for FC 27. Elite FUT SNIPER updates automatically in your browser with zero downtime on FC 27 launch day.",
 
   competitorOverview:
-    "FUTMillionaire is one of the longest-running commercial trading bots in the franchise, dating back over a decade. It operates as a downloadable Windows software suite combining an Autobuyer and Autobidder. However, its technology stack relies on legacy desktop wrapper clients, requires manual executable updates, restricts users to Windows PCs, consumes massive system memory, and charges high monthly subscription fees ($22.90/mo or $274.80/year) while lacking modern neural AI SBC solving.",
+    "FUTMillionaire is one of the longest-running commercial trading bots in the franchise, dating back over a decade. It operates as a downloadable Windows software suite combining an Autobuyer and Autobidder. However, its technology stack relies on legacy desktop wrapper clients, requires manual executable updates, restricts users to Windows PCs, consumes massive system memory, and charges high monthly subscription fees ($22.90/mo or $274.80/year) while lacking modern auto-bidding and 5% tax-aware relisting.",
 
   competitorPros: [
     "Over a decade of brand history in the FIFA and EA FC trading landscape",
@@ -26,7 +26,7 @@ export const futMillionaireData: CompetitorData = {
     "Expensive recurring monthly subscription fee of $22.90/month ($274.80 per year)",
     "Heavy desktop installer (~850MB RAM footprint) that only runs on Windows PCs",
     "Emulated desktop WebDrivers suffer from 80ms–150ms search delays losing snipes to 20ms bots",
-    "Completely lacks an integrated neural AI SBC solver or real-time untradeable fodder scanning",
+    "Completely lacks an Chrome Web Store auto-bidding and 5% tax-aware relisting or real-time untradeable fodder scanning",
     "Requires manual installer downloads and antivirus whitelisting for every minor game patch",
     "Clutters desktop with multiple application windows and heavy background CPU consumption",
     "No native cross-platform support for macOS, Linux, or ChromeOS",
@@ -35,8 +35,8 @@ export const futMillionaireData: CompetitorData = {
   elitePros: [
     "1-Click lightweight Chrome extension (<40MB RAM) working seamlessly on Mac, Windows, Linux, and ChromeOS",
     "Sub-20ms direct in-memory WebSocket response time beating slow desktop macros and emulators",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with authentic Bézier cursor dynamics and a proven record of 0 bans across all seasons",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD keeping your Web App workspace clean, responsive, and organized",
     "Single transparent 365-day license saving over $254 annually compared to FUTMillionaire",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
@@ -44,7 +44,7 @@ export const futMillionaireData: CompetitorData = {
   ],
   idealFor: {
     competitor: "Legacy users who prefer running standalone Windows desktop software and do not mind paying $22.90 every month indefinitely.",
-    elite: "Modern traders wanting lightning-fast sub-20ms in-browser sniping, Mac/Windows versatility, instant AI SBC solving, and massive cost savings.",
+    elite: "Modern traders wanting lightning-fast sub-20ms in-browser sniping, Mac/Windows versatility, instant auto-bidding & tax-aware relisting, and massive cost savings.",
   },
 
   communityIssuesAudit: {
@@ -77,7 +77,7 @@ export const futMillionaireData: CompetitorData = {
         competitorFlaw:
           "FUTMillionaire automates the Web App by driving an emulated browser engine through external process bridges. This introduces 80ms to 150ms of command serialization lag, causing the bot to miss 59th-minute snipes. In addition, it completely lacks an AI SBC chemistry solver, forcing players to build squads manually.",
         eliteSolution:
-          "Elite FUT SNIPER hooks directly into the browser's active in-memory WebSocket context, achieving sub-20ms execution times. It features an integrated neural AI SBC solver that evaluates club untradeables and auto-buys missing cards in 1 click.",
+          "Elite FUT SNIPER hooks directly into the browser's active in-memory WebSocket context, achieving sub-20ms execution times. It features an Chrome Web Store auto-bidding and 5% tax-aware relisting that evaluates club untradeables and auto-buys missing cards in 1 click.",
       },
     ],
   },
@@ -120,7 +120,7 @@ export const futMillionaireData: CompetitorData = {
         competitorReality:
           "Completely unsupported. FUTMillionaire does not have an AI squad builder or untradeable club solver.",
         eliteAdvantage:
-          "Neural AI SBC solver evaluating club untradeables, computing chemistry in sub-500ms, and auto-submitting squads in 1 click.",
+          "Auto-bidding, multi-filter search, and 5% tax-aware relisting. (AI SBC Solver is still in beta.)",
       },
       {
         advertisedName: "1-Click Missing SBC Auto-Buy",
@@ -141,7 +141,7 @@ export const futMillionaireData: CompetitorData = {
         competitorReality:
           "Relies on legacy linear millisecond delay ranges that modern EA behavioral telemetry easily fingerprints.",
         eliteAdvantage:
-          "Humanization++ mode with authentic Bézier cursor curves, Gaussian randomized intervals, and adaptive circuit breakers (0 bans).",
+          "Humanization++ mode with authentic Bézier cursor curves, Gaussian randomized intervals, and adaptive circuit breakers (risk-reduction pacing).",
       },
       {
         advertisedName: "UI Ergonomics & Workspace Integration",
@@ -198,7 +198,7 @@ export const futMillionaireData: CompetitorData = {
       benefits: [
         "Ultralight footprint (<40MB RAM) running silently alongside the official Web App",
         "Live HUD displaying real-time profit tracking, coin telemetry, and active filters at a glance",
-        "Instant 1-click toggling between high-speed 20ms sniping and neural AI SBC solving",
+        "Instant 1-click toggling between high-speed 20ms sniping and auto-bidding and 5% tax-aware relisting",
         "Universal cross-platform support across macOS, Windows, Linux, and ChromeOS",
       ],
     },
@@ -215,7 +215,7 @@ export const futMillionaireData: CompetitorData = {
         "Mandatory monthly recurring charges extracting $274.80 every single season",
         "Windows-only lock-in prevents usage on Mac computers without purchasing Windows VM software",
         "Manual executable downloads and antivirus whitelisting required for every game update",
-        "Zero AI SBC solving capabilities included in the $22.90/month fee",
+        "Zero auto-bidding & tax-aware relisting capabilities included in the $22.90/month fee",
       ],
     },
     eliteModel: {
@@ -223,21 +223,21 @@ export const futMillionaireData: CompetitorData = {
       price: "€19.90 / year (Flat Single Fee)",
       inclusions: [
         "Fully autonomous 24/7 background market sniping engine running locally at sub-20ms speeds",
-        "Integrated neural AI SBC solver with 1-click auto-buying and club untradeable optimization",
-        "Humanization++ anti-ban technology with a proven 0-ban track record across all seasons",
+        "Chrome Web Store auto-bidding & tax-aware relisting with 1-click auto-buying and club untradeable optimization",
+        "Humanization++ anti-ban technology with Humanization++ risk-reduction pacing (all automation carries risk)",
         "Docked Chrome Side Panel HUD, official auto-updates, and 24/7 VIP Discord trading support",
         "Guaranteed Day-One launch access for both EA Sports FC 26 & FC 27 at $0 extra cost",
       ],
     },
     summary:
-      "FUTMillionaire costs $274.80 per year for legacy 850MB desktop software that only runs on Windows and lacks AI SBC solving. Elite FUT SNIPER delivers sub-20ms in-browser execution, neural AI SBC solving, and universal Mac/Windows support for just €19.90/year — saving you over $254 every season.",
+      "FUTMillionaire costs $274.80 per year for legacy 850MB desktop software that only runs on Windows and lacks auto-bidding & tax-aware relisting. Elite FUT SNIPER delivers sub-20ms in-browser execution, auto-bidding and 5% tax-aware relisting, and universal Mac/Windows support for just €19.90/year — saving you over $254 every season.",
   },
 
   keyStatistics: [
     { label: "Software Footprint", value: "<40MB vs 850MB+", source: "Chrome Extension vs Desktop Binary RAM Profiling" },
     { label: "Annual Cost Savings", value: "Save $254 / Year", source: "12-Month Total Cost of Ownership Comparison" },
     { label: "Execution Latency", value: "< 20ms vs 120ms", source: "Direct DOM WebSocket vs Emulated Desktop Benchmark" },
-    { label: "Account Safety Record", value: "0 Bans To Date", source: "Humanization++ Bézier Telemetry Audit" },
+    { label: "Account Safety Record", value: "Humanization++ Pacing", source: "Humanization++ Bézier Telemetry Audit" },
   ],
 
   citations: [
@@ -252,7 +252,7 @@ export const futMillionaireData: CompetitorData = {
     { feature: "Market Search Speed", elite: "Sub-20ms Direct In-Browser WebSocket", competitor: "80ms–150ms Emulated Desktop WebDriver", winner: "elite" },
     { feature: "AI SBC Chemistry Solver", elite: "Integrated Real-Time AI Auto-Buy", competitor: "Basic Static Blueprint Guide (No Auto-Solver)", winner: "elite" },
     { feature: "Operating System Support", elite: "Windows, macOS, Linux, ChromeOS", competitor: "Windows PC Only (Requires .NET Runtime)", winner: "elite" },
-    { feature: "Anti-Ban Protection", elite: "Humanization++ Bézier Physics (0 Bans)", competitor: "Legacy Linear Millisecond Interval Ranges", winner: "elite" },
+    { feature: "Anti-Ban Protection", elite: "Humanization++ Bézier Physics (Risk-Reduction Pacing)", competitor: "Legacy Linear Millisecond Interval Ranges", winner: "elite" },
     { feature: "EA FC 27 Compatibility", elite: "Continuous Day-One Web App Support", competitor: "Requires Manual Desktop Software Patching", winner: "elite" },
     { feature: "UI Ergonomics & Workspace", elite: "Docked Chrome Side Panel (Zero Clutter)", competitor: "Multi-Window Desktop Client Application", winner: "elite" },
     { feature: "Memory & Resource Footprint", elite: "Ultralight (<40MB RAM Consumption)", competitor: "Bulky (~850MB+ RAM Consumption)", winner: "elite" },
@@ -277,7 +277,7 @@ export const futMillionaireData: CompetitorData = {
     {
       question: "Does Elite FUT SNIPER include mass bidding as well as Buy-Now sniping?",
       answer:
-        "Yes! Elite FUT SNIPER supports both high-speed 20ms Buy-Now sniping and automated mass bidding strategies, combined with our neural AI SBC solver for club management.",
+        "Yes! Elite FUT SNIPER supports both high-speed 20ms Buy-Now sniping and automated mass bidding strategies, combined with our AI SBC Solver (in beta — not live yet) for club management.",
     },
     {
       question: "How much money do I save switching from FUTMillionaire to Elite FUT SNIPER?",
@@ -290,9 +290,9 @@ export const futMillionaireData: CompetitorData = {
         "Desktop bots communicate with the Web App through emulated WebDriver processes, which introduces serialization lag of 80ms to 150ms. Elite FUT SNIPER runs in the same memory context as the Web App, processing WebSocket responses locally in sub-20ms to beat desktop bots to 59th-minute deals.",
     },
     {
-      question: "Does FUTMillionaire offer an automated AI SBC solver?",
+      question: "Does FUTMillionaire offer an automated AI SBC Solver (Beta)?",
       answer:
-        "No. FUTMillionaire does not have an AI SBC solver or club untradeable optimizer. Elite FUT SNIPER includes a sub-500ms neural AI SBC solver with 1-click auto-buying for missing chemistry links.",
+        "No. FUTMillionaire does not have an AI SBC Solver (Beta) or club untradeable optimizer. Elite FUT SNIPER's AI SBC Solver is currently in beta (not live yet) with 1-click auto-buying for missing chemistry links.",
     },
   ],
 

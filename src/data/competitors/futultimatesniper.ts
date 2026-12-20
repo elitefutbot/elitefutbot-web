@@ -30,8 +30,8 @@ export const futUltimateSniperData: CompetitorData = {
   elitePros: [
     "Official 1-click Chrome Web Store verified installation with automated background updates",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables",
-    "Humanization++ mode with randomized Bézier mouse dynamics and a verified record of 0 bans to date",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App canvas completely unobstructed",
     "Transparent flat €19.90 365-day access license with all 11 modules included and zero monthly fees",
     "24/7 VIP Discord community with direct access to lead engine architects, open 7 days a week",

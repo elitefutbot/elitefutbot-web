@@ -30,8 +30,8 @@ export const eafcSniperData: CompetitorData = {
   elitePros: [
     "Unified 365-day license (€19.90) covering both EA Sports FC 26 and FC 27 with zero seasonal re-buy fees",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Built-in neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with authentic Bézier mouse dynamics and a proven record of 0 bans across all seasons",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the Web App completely unobstructed and responsive",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
     "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",

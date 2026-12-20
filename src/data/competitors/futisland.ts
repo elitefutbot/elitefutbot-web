@@ -5,16 +5,16 @@ export const futIslandData: CompetitorData = {
   competitorName: "FUT ISLAND",
   competitorType: "extension",
   tagline: "FUT ISLAND Offers Monthly and One-Time Plans With a 24-Hour Trial. Elite FUT SNIPER Is One Yearly License.",
-  summaryPassage: "FUT ISLAND (futisland.com) is an EA FC 27 sniping automation Chrome extension with custom filters, an auto bidder, an AI SBC solver, bulk listing and relisting, FUT.GG and FUTBIN price checks and alerts. Standard is £9.99 a month or £29.99 one-time, Premium is £16.99 a month or £49.99 one-time, with a 24-hour trial (48 hours if you connect Discord). Elite FUT SNIPER is a Chrome extension for €19.90/year with a free 2-day trial.",
+  summaryPassage: "FUT ISLAND (futisland.com) is an EA FC 27 sniping automation Chrome extension with custom filters, an auto bidder, an AI SBC Solver (Beta), bulk listing and relisting, FUT.GG and FUTBIN price checks and alerts. Standard is £9.99 a month or £29.99 one-time, Premium is £16.99 a month or £49.99 one-time, with a 24-hour trial (48 hours if you connect Discord). Elite FUT SNIPER is a Chrome extension for €19.90/year with a free 2-day trial.",
   verdict: "FUT ISLAND has a similar feature set (sniping, bidding, listing) and an SBC solver, with two tiers and both monthly and one-time pricing. Elite FUT SNIPER has one plan at €19.90 a year and a free 2-day trial. Compare the tier you would need with Elite's single price.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
+  modifiedDate: "2026-12-21",
   fc27SupportNote: "FUT ISLAND's site is built around EA FC 27 only. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
 
-  competitorOverview: "FUT ISLAND is an EAFC 27 sniping automation tool for the Ultimate Team web app, installed from the Chrome Web Store. Its site lists transfer market sniping with custom filters, an auto bidder, an AI SBC solver, bulk listing and relisting, FUT.GG and FUTBIN price checks and audio or mobile alerts. Prices are shown in GBP, with EUR, USD and PLN selectors. Standard is £9.99 monthly (cancel any time) or £29.99 one-time. Premium is £16.99 monthly or £49.99 one-time. Both are listed as valid until 15.09.2027. It offers a 24-hour trial with no card, or 48 hours if you connect Discord first.",
+  competitorOverview: "FUT ISLAND is an EAFC 27 sniping automation tool for the Ultimate Team web app, installed from the Chrome Web Store. Its site lists transfer market sniping with custom filters, an auto bidder, an AI SBC Solver (Beta), bulk listing and relisting, FUT.GG and FUTBIN price checks and audio or mobile alerts. Prices are shown in GBP, with EUR, USD and PLN selectors. Standard is £9.99 monthly (cancel any time) or £29.99 one-time. Premium is £16.99 monthly or £49.99 one-time. Both are listed as valid until 15.09.2027. It offers a 24-hour trial with no card, or 48 hours if you connect Discord first.",
 
   competitorPros: [
-    "Auto bidder, bulk relisting and an AI SBC solver",
+    "Auto bidder, bulk relisting and an AI SBC Solver (Beta)",
     "Chrome Web Store install",
     "24-hour trial, 48 hours with Discord",
     "Monthly (cancel any time) or one-time plans",
@@ -29,15 +29,15 @@ export const futIslandData: CompetitorData = {
   elitePros: [
     "Isolated Chrome Side Panel HUD docking seamlessly beside the Web App with 0% DOM interference",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that evaluates club untradeables and auto-buys in sub-500ms",
-    "Humanization++ mode featuring authentic Bézier curve physics and Gaussian jitter (0 bans to date)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Parallel multi-filter engine monitoring 15+ player targets simultaneously in one continuous loop",
     "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",
     "Single transparent €19.90/year license covering both EA FC 26 and FC 27 with 24/7 VIP Discord support",
     "Runs client-side in your own Chrome session",
   ],
   idealFor: {
-    "competitor": "Traders who want monthly or one-time options and an AI SBC solver.",
+    "competitor": "Traders who want monthly or one-time options and an AI SBC Solver (Beta).",
     "elite": "Traders who want one plan, one yearly price and a free trial without a tier choice."
   },
 
@@ -90,7 +90,7 @@ export const futIslandData: CompetitorData = {
       },
       {
         "advertisedName": "SBC solver",
-        "competitorReality": "AI SBC Solver.",
+        "competitorReality": "AI SBC Solver (Beta).",
         "eliteAdvantage": "See Elite's feature page for current SBC status."
       },
       {
@@ -197,7 +197,7 @@ export const futIslandData: CompetitorData = {
     {
       "feature": "SBC solver",
       "elite": "See Elite's feature page",
-      "competitor": "AI SBC Solver",
+      "competitor": "AI SBC Solver (Beta)",
       "winner": "tie"
     },
     {
@@ -227,7 +227,7 @@ export const futIslandData: CompetitorData = {
     },
     {
       "question": "Does FUT ISLAND have an SBC solver?",
-      "answer": "Yes. Its site lists an AI SBC Solver."
+      "answer": "Yes. Its site lists an AI SBC Solver (Beta)."
     },
     {
       "question": "Does FUT ISLAND have a free trial?",

@@ -29,10 +29,10 @@ export const futMakerData: CompetitorData = {
   elitePros: [
     "Lightweight footprint, running inside Chrome's Side Panel",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute snipes",
-    "Integrated neural AI SBC solver that evaluates club untradeables and solves chemistry in sub-500ms",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "100% cross-platform compatibility across macOS (Apple Silicon M1-M4 & Intel), Windows, Linux, and ChromeOS",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
-    "Humanization++ mode with Gaussian micro-jitter and authentic Bézier cursor physics (0 bans across all seasons)",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Official 1-click Chrome Web Store install with automatic background updates and €19.90 flat license",
   ],
   idealFor: {

@@ -30,8 +30,8 @@ export const sniperBotItaliaData: CompetitorData = {
   elitePros: [
     "Universal multi-language support working flawlessly across Italian, English, Spanish, German, French, and all Web App locales",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with authentic Bézier mouse dynamics and a proven record of 0 bans across all seasons",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the Web App completely unobstructed and responsive",
     "Official Chrome Web Store verification with automatic zero-click background updates",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",

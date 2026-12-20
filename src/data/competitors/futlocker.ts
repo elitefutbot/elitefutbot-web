@@ -29,10 +29,10 @@ export const futLockerData: CompetitorData = {
   elitePros: [
     "Sub-20ms direct protocol WebSocket execution that captures cards the exact millisecond they are listed",
     "Flat €19.90 all-inclusive 365-day license covering all 11 modules and both EA FC 26 and FC 27",
-    "Integrated neural AI SBC solver that analyzes club untradeables, solves chemistry in sub-500ms, and auto-submits",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Docked Chrome Side Panel HUD keeping your workspace alongside the Web App with zero viewport clutter",
     "100% autonomous hands-free trading loops with automated batch repricing and EA tax margins",
-    "Humanization++ engine with authentic Bézier curves and Gaussian jitter with an unbroken 0-ban track record",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Free VIP Discord trading community with daily filter presets, market alerts, and 24/7 architect support",
   ],
   idealFor: {

@@ -30,8 +30,8 @@ export const fc26SnipingBotData: CompetitorData = {
   elitePros: [
     "Unified multi-season license (€19.90/yr) covering both EA Sports FC 26 and FC 27 with zero upgrade fees",
     "Sub-20ms direct in-memory WebSocket response time capturing competitive 59th-minute deals",
-    "Integrated neural AI SBC solver solving complex chemistry in sub-500ms using club untradeables",
-    "Humanization++ mode with Gaussian randomized micro-jitter and authentic Bézier cursor physics (0 bans across all seasons)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
     "Concurrent multi-filter engine scanning 15+ player targets simultaneously in a single session",
     "Real-time Futbin price integration with dynamic profit margins and automated 5% EA tax deduction",

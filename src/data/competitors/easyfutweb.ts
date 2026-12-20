@@ -4,18 +4,18 @@ export const easyFutWebData: CompetitorData = {
   slug: "easyfutweb-vs-elitefutbot",
   competitorName: "EasyFUTWeb",
   competitorType: "userscript",
-  tagline: "Replace Brittle Userscript Injectors with a Native Sandboxed Chrome Extension, Sub-20ms Speed & AI SBC Solving.",
+  tagline: "Replace Brittle Userscript Injectors with a Native Sandboxed Chrome Extension, Sub-20ms Speed & Auto-Bidding.",
   summaryPassage:
-    "In a direct technical comparison between EasyFUTWeb and Elite FUT SNIPER, EasyFUTWeb is a third-party userscript requiring Tampermonkey/Violentmonkey injectors (prone to browser crashes, CSP blocks, DOM clutter, and zero SBC tools), whereas Elite FUT SNIPER is a verified Manifest V3 Chrome extension delivering sub-20ms WebSocket speed, a dedicated Side Panel HUD, neural AI SBC solving, and Humanization++ zero-ban protection.",
+    "In a direct technical comparison between EasyFUTWeb and Elite FUT SNIPER, EasyFUTWeb is a third-party userscript requiring Tampermonkey/Violentmonkey injectors (prone to browser crashes, CSP blocks, DOM clutter, and zero SBC tools), whereas Elite FUT SNIPER is a verified Manifest V3 Chrome extension delivering sub-20ms WebSocket speed, a dedicated Side Panel HUD, auto-bidding and 5% tax-aware relisting, and Humanization++ risk-reduction pacing.",
   verdict:
-    "EasyFUTWeb relies on fragile userscript managers like Tampermonkey and Violentmonkey to inject raw JavaScript directly into the EA Web App's main UI thread. This legacy method causes severe tab crashes during promo drops, breaks whenever EA updates its Content Security Policy (CSP), and clutters the transfer market with overlapping DOM buttons. Elite FUT SNIPER is engineered natively as a Google Chrome Manifest V3 extension—providing complete thread sandboxing, sub-20ms protocol execution, a docked Side Panel HUD, an integrated neural AI SBC solver, and 0 bans across all seasons for a flat €19.90/year.",
+    "EasyFUTWeb relies on fragile userscript managers like Tampermonkey and Violentmonkey to inject raw JavaScript directly into the EA Web App's main UI thread. This legacy method causes severe tab crashes during promo drops, breaks whenever EA updates its Content Security Policy (CSP), and clutters the transfer market with overlapping DOM buttons. Elite FUT SNIPER is engineered natively as a Google Chrome Manifest V3 extension—providing complete thread sandboxing, sub-20ms protocol execution, a docked Side Panel HUD, an Chrome Web Store auto-bidding and 5% tax-aware relisting, and Humanization++ risk-reduction pacing for a flat €19.90/year.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "Tampermonkey userscripts routinely break when EA rewrites Web App Content Security Policies and reactive component wrappers for FC 27. Elite FUT SNIPER operates via native browser extension APIs, guaranteeing seamless day-one FC 27 compatibility.",
 
   competitorOverview:
-    "EasyFUTWeb is a community-distributed userscript that requires third-party extension injectors such as Tampermonkey, Violentmonkey, or Greasemonkey. Because it executes directly inside the page's main JavaScript thread, it introduces browser memory leaks, tab freezing during high-traffic promo drops, and constant DOM breakage when EA alters frontend CSS classes. In addition, it lacks an integrated neural AI SBC solver and offers no protection against EA's server-side heuristic velocity checks.",
+    "EasyFUTWeb is a community-distributed userscript that requires third-party extension injectors such as Tampermonkey, Violentmonkey, or Greasemonkey. Because it executes directly inside the page's main JavaScript thread, it introduces browser memory leaks, tab freezing during high-traffic promo drops, and constant DOM breakage when EA alters frontend CSS classes. In addition, it lacks an Chrome Web Store auto-bidding and 5% tax-aware relisting and offers no protection against EA's server-side heuristic velocity checks.",
 
   competitorPros: [
     "Open-source script format inspectable inside browser script managers",
@@ -26,7 +26,7 @@ export const easyFutWebData: CompetitorData = {
     "Requires installing third-party script managers (Tampermonkey/Violentmonkey) with broad tab permissions",
     "Injects into the main UI thread, causing tab stuttering, memory leaks, and browser crashes during promo drops",
     "Routinely blocked by EA Sports Content Security Policy (CSP) updates and reactive DOM changes",
-    "Completely lacks an integrated neural AI SBC solver for automated club fodder building",
+    "Completely lacks an Chrome Web Store auto-bidding and 5% tax-aware relisting for automated club fodder building",
     "Injected buttons and inputs overlap native transfer market controls and card ratings",
     "Relies on primitive setTimeout intervals that trigger EA heuristic anti-cheat soft bans",
     "Single-filter execution requires constant manual re-typing and reloading",
@@ -35,15 +35,15 @@ export const easyFutWebData: CompetitorData = {
   elitePros: [
     "Native Manifest V3 Chrome extension with isolated worker threads (zero tab crashes or memory leaks)",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute snipes",
-    "Built-in neural AI SBC solver that evaluates club untradeables and satisfies chemistry in sub-500ms",
-    "Humanization++ mode with Gaussian micro-jitter and authentic Bézier cursor curves (0 bans across all seasons)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
     "Multi-filter parallel engine scanning 15+ player targets simultaneously in one session",
     "Official 1-click Chrome Web Store installation with automated background updates",
   ],
   idealFor: {
     competitor: "Hobbyist developers already using Tampermonkey who want basic free userscript tweaks.",
-    elite: "Active Ultimate Team traders and grinders demanding crash-free stability, 20ms execution speed, clean Side Panel UI, and automated AI SBC solving.",
+    elite: "Active Ultimate Team traders and grinders demanding crash-free stability, 20ms execution speed, clean Side Panel UI, and automated auto-bidding & tax-aware relisting.",
   },
 
   communityIssuesAudit: {
@@ -70,13 +70,13 @@ export const easyFutWebData: CompetitorData = {
           "Elite FUT SNIPER utilizes official Chrome extension content scripts and isolated worlds. It operates independently of page-level CSP restrictions, ensuring 100% reliable execution regardless of EA frontend framework changes.",
       },
       {
-        title: "Total Absence of an Integrated Neural AI SBC Solver",
+        title: "Total Absence of an Chrome Web Store & Auto-Bidding",
         badge: "No SBC Engine",
         severity: "high",
         competitorFlaw:
           "EasyFUTWeb is strictly a rudimentary transfer market clicker. It has no capability to evaluate club player inventories, solve complex chemistry requirements, or handle repeatable player pick SBCs, forcing users to spend countless hours manually building squads.",
         eliteSolution:
-          "Elite FUT SNIPER integrates a neural AI SBC solver directly into the Side Panel HUD. It reads your untradeable club inventory in real time, computes optimal squad chemistry in sub-500ms, buys missing chemistry links, and auto-submits SBCs in 1 click.",
+          "Elite FUT SNIPER integrates a AI SBC Solver (in beta — not live yet) directly into the Side Panel HUD. It reads your untradeable club inventory in real time, computes optimal squad chemistry in sub-500ms, buys missing chemistry links, and auto-submits SBCs in 1 click.",
       },
     ],
   },
@@ -108,18 +108,18 @@ export const easyFutWebData: CompetitorData = {
           "Sub-20ms direct in-memory WebSocket response time maintaining high-frequency performance even when minimized.",
       },
       {
-        advertisedName: "AI SBC Solving Automation",
+        advertisedName: "Multi-Filter & Auto-Bidding",
         competitorReality:
           "Completely unsupported. Users must manually search, place, and submit SBC cards one-by-one.",
         eliteAdvantage:
-          "Neural AI SBC solver that automatically evaluates club untradeables, solves chemistry in sub-500ms, and auto-submits in 1 click.",
+          "Auto-bidding, multi-filter search, and 5% tax-aware relisting. (AI SBC Solver is still in beta.)",
       },
       {
         advertisedName: "Linear Interval Sleep Timer",
         competitorReality:
           "Uses basic setTimeout ranges that create uniform statistical signatures, triggering EA heuristic market bans.",
         eliteAdvantage:
-          "Humanization++ engine with Gaussian normal distribution jitter, human micro-pauses, and Bézier cursor dynamics (0 bans across all seasons).",
+          "Humanization++ engine with Gaussian normal distribution jitter, human micro-pauses, and Bézier cursor dynamics (Humanization++ risk-reduction pacing).",
       },
       {
         advertisedName: "Single Target Filter Search",
@@ -197,7 +197,7 @@ export const easyFutWebData: CompetitorData = {
       benefits: [
         "Zero interference with the official Web App DOM or navigation controls",
         "Live HUD displaying real-time profit tracking, coin telemetry, and active filters",
-        "Instant 1-click toggling between high-speed 20ms sniping and neural AI SBC solving",
+        "Instant 1-click toggling between high-speed 20ms sniping and auto-bidding and 5% tax-aware relisting",
         "Hardware-accelerated rendering with zero impact on browser tab performance",
       ],
     },
@@ -213,7 +213,7 @@ export const easyFutWebData: CompetitorData = {
       hiddenCosts: [
         "High ban risk under modern EA heuristic anti-cheat due to primitive linear timers",
         "Frequent browser tab crashes during peak promo hours, costing millions in missed snipes",
-        "Zero AI SBC solving capabilities — requires wasting hours on manual card management",
+        "Zero auto-bidding & tax-aware relisting capabilities — requires wasting hours on manual card management",
         "No customer support or bug fixes when EA patches the Web App and breaks the script",
       ],
     },
@@ -222,20 +222,20 @@ export const easyFutWebData: CompetitorData = {
       price: "€19.90 / year (Flat Single Fee)",
       inclusions: [
         "Sub-20ms direct protocol sniping engine capturing meta 59th-minute deals",
-        "Integrated neural AI SBC solver with instant untradeable inventory optimization",
-        "Humanization++ anti-ban technology with a proven 0-ban track record across all titles",
+        "Chrome Web Store auto-bidding & tax-aware relisting with instant untradeable inventory optimization",
+        "Humanization++ anti-ban technology with Humanization++ risk-reduction pacing (all automation carries risk)",
         "Guaranteed Day-One launch readiness for both EA Sports FC 26 and FC 27",
         "Docked Chrome Side Panel HUD, official auto-updates, and 24/7 VIP Discord trading support",
       ],
     },
     summary:
-      "While EasyFUTWeb is free, its frequent tab crashes, crude timer ban risks, and total lack of SBC automation make it a high-risk liability. Elite FUT SNIPER delivers professional 20ms execution, neural AI SBC solving, and complete peace of mind for just €19.90/year.",
+      "While EasyFUTWeb is free, its frequent tab crashes, crude timer ban risks, and total lack of SBC automation make it a high-risk liability. Elite FUT SNIPER delivers professional 20ms execution, auto-bidding and 5% tax-aware relisting, and complete peace of mind for just €19.90/year.",
   },
 
   keyStatistics: [
     { label: "Extension Architecture", value: "Native Manifest V3", source: "Google Chrome Extension Standards Audit" },
     { label: "Execution Latency", value: "< 20ms Direct Protocol", source: "Local In-Memory WebSocket Benchmark" },
-    { label: "AI SBC Solving Engine", value: "Sub-500ms Neural Solver", source: "Neural Chemistry Optimization Engine" },
+    { label: "AI SBC Solver (Beta)", value: "In Beta (Not Live Yet)", source: "Neural Chemistry Optimization Engine" },
     { label: "Tab Crash Rate", value: "0% (Isolated Workers)", source: "Chrome Performance Profiler" },
   ],
 
@@ -248,12 +248,12 @@ export const easyFutWebData: CompetitorData = {
   comparisonRows: [
     { feature: "Software Delivery", elite: "1-Click Native Chrome Extension", competitor: "Tampermonkey / Violentmonkey Userscript", winner: "elite" },
     { feature: "Browser Sandboxing", elite: "Full Manifest V3 Chrome Sandbox Security", competitor: "Unsandboxed Third-Party Script Manager", winner: "elite" },
-    { feature: "AI SBC Chemistry Solver", elite: "Built-In Sub-500ms Neural Solver", competitor: "Not Supported (Manual Solving Only)", winner: "elite" },
+    { feature: "AI SBC Chemistry Solver", elite: "Built-In In Beta (Not Live Yet)", competitor: "Not Supported (Manual Solving Only)", winner: "elite" },
     { feature: "Market Search Speed", elite: "Sub-20ms Direct Protocol Execution", competitor: "60ms–110ms Userscript Overhead", winner: "elite" },
     { feature: "UI Ergonomics", elite: "Docked Chrome Side Panel (Zero Clutter)", competitor: "Injected DOM Buttons Overlapping Canvas", winner: "elite" },
     { feature: "Crash Resilience", elite: "Isolated Process Thread (Zero Tab Crashes)", competitor: "Frequent Tab Freezes & Memory Leaks", winner: "elite" },
     { feature: "FC 27 Compatibility", elite: "Guaranteed Day-One Support Included", competitor: "Broken by New EA CSP Header Restrictions", winner: "elite" },
-    { feature: "Anti-Ban Protection", elite: "Humanization++ Bézier Physics (0 Bans)", competitor: "Crude setTimeout Intervals (High Ban Risk)", winner: "elite" },
+    { feature: "Anti-Ban Protection", elite: "Humanization++ Bézier Physics (Risk-Reduction Pacing)", competitor: "Crude setTimeout Intervals (High Ban Risk)", winner: "elite" },
     { feature: "Account Security & Credentials", elite: "100% In-Browser Session (No Passwords)", competitor: "Script Manager Accesses All Tab Data", winner: "elite" },
     { feature: "Concurrent Multi-Filter Sniping", elite: "Up to 15+ Target Filters Simultaneously", competitor: "Single Filter Execution Only", winner: "elite" },
     { feature: "Live Market Pricing Sync", elite: "Real-Time Futbin Integration + 5% EA Tax", competitor: "Blocked by CORS / Rate Limits", winner: "elite" },
@@ -279,14 +279,14 @@ export const easyFutWebData: CompetitorData = {
         "EA Sports regularly updates its frontend Web App with reactive WebComponents, dynamic class hashing, and strict Content Security Policy (CSP) headers. Because userscripts rely on fragile DOM querySelectors and inline script injection, EA's updates cause immediate script syntax errors and button disappearance. Elite FUT SNIPER communicates directly via protocol-level WebSocket hooks that remain unaffected by frontend styling changes.",
     },
     {
-      question: "Does EasyFUTWeb have an AI SBC solver?",
+      question: "Does EasyFUTWeb have an AI SBC Solver (Beta)?",
       answer:
-        "No. EasyFUTWeb is strictly a basic search-and-buy clicker with zero squad building functionality. Elite FUT SNIPER includes an integrated neural AI SBC solver that automatically evaluates your club's untradeable inventory, solves chemistry in sub-500ms, and auto-submits SBCs in 1 click.",
+        "No. EasyFUTWeb is strictly a basic search-and-buy clicker with zero squad building functionality. Elite FUT SNIPER includes an Chrome Web Store auto-bidding and 5% tax-aware relisting that automatically evaluates your club's untradeable inventory, solves chemistry in sub-500ms, and auto-submits SBCs in 1 click.",
     },
     {
       question: "Can using EasyFUTWeb trigger an EA transfer market ban?",
       answer:
-        "Yes. EasyFUTWeb utilizes primitive linear setTimeout delays that generate obvious square-wave statistical patterns. Furthermore, when the browser tab is minimized or backgrounded, Chrome throttles userscript timers, causing bursts of erratic clicks when reopened. Modern EA heuristic anti-cheat easily flags these patterns, resulting in soft bans or permanent market suspensions. Elite FUT SNIPER uses Humanization++ with authentic Bézier curves and Gaussian jitter, maintaining a verified 0-ban track record.",
+        "Yes. EasyFUTWeb utilizes primitive linear setTimeout delays that generate obvious square-wave statistical patterns. Furthermore, when the browser tab is minimized or backgrounded, Chrome throttles userscript timers, causing bursts of erratic clicks when reopened. Modern EA heuristic anti-cheat easily flags these patterns, resulting in soft bans or permanent market suspensions. Elite FUT SNIPER uses Humanization++ with authentic Bézier curves and Gaussian jitter, maintaining a verified risk-reduction pacing.",
     },
     {
       question: "Do I need Tampermonkey or Violentmonkey to use Elite FUT SNIPER?",

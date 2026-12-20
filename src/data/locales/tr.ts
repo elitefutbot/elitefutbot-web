@@ -20,7 +20,7 @@ export const trLocale: LocaleDictionary = {
     meta: {
       title: "EA FC 27 FUT Sniping Botu ve Autobuyer | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper, #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot ve Ultimate Team autobuyer'dır (FC 27 uyumlu). 0 transfer pazarı banı ve ücretsiz deneme.",
+        "Elite FUT Sniper, EA FC 27 FUT için Web App sniping botu ve autobuyer eklentisidir. Chrome Web Store'da mevcut, 2 günlük ücretsiz denemeyle.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, fc 27 coin kasma botu, ea fc 27 autobuyer türkçe, fc 27 sniping botu, fifa 27 autobuyer, chrome eklentisi autobuyer, kkg çözücü yapay zeka, fc27 oyuncu alma botu",
       ogTitle: "EA FC 27 FUT Sniping Botu ve Autobuyer | Elite FUT Sniper",
@@ -99,19 +99,19 @@ export const trLocale: LocaleDictionary = {
           title: "Otomatik Teklif Motoru",
           description: "Süresi dolmak üzere olan transfer pazarı açık artırmalarına otomatik teklif verin. Belirlenen tavan sınırlarla kartları piyasa fiyatının altında kazanın.",
           iconName: "TrendingUp",
-          badge: "Yeni v1.0.20",
+          badge: "Yeni v1.0.23",
         },
         {
           title: "Çoklu Filtre Arama",
           description: "Birden fazla aramayı aynı anda yürütün: Ülke/Milliyet, Kulüp, Lig, Pozisyon, Kalite (Altın/Gümüş/Bronz), Nadirlik (TOTW, Promos, İkonlar), reytingler ve sarf malzemeleri.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Sarf Malzemeleri ve Kimya Stilleri",
           description: "Sarf malzemelerini doğrudan filtreleyin (Avcı, Gölge, Pozisyon Değiştirici, Sözleşmeler) veya uygulanan kimya stilleriyle karlı kartları anında yakalayın.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Reyting ve Nadirlik Hassasiyeti",
@@ -366,7 +366,7 @@ export const trLocale: LocaleDictionary = {
         },
         {
           q: "Nasıl kurulur? Chrome Web Store'da var mı?",
-          a: "Chrome Web Store'da listelenmiyor. Hesap panelinizden bir ZIP dosyası indirir, Chrome'da Geliştirici Modu'nu açar ve paketlenmemiş uzantı olarak yüklersiniz. elitefutbot.com/install adresindeki adım adım rehber yaklaşık 2 dakika sürer.",
+          a: "Evet, Elite FUT SNIPER doğrudan Chrome Web Store'da mevcuttur (tek tıkla kurulum ve otomatik güncellemeler). elitefutbot.com/install adresindeki adım adım rehber yaklaşık 2 dakika sürer.",
         },
         {
           q: "Yine de banlanabilir miyim?",

@@ -6,11 +6,11 @@ export const easySbcData: CompetitorData = {
   competitorType: "web-app",
   tagline: "Move Beyond Static External SBC Blueprints: 1-Click In-Browser AI Solving, Auto-Buy Fodder & 20ms Sniping.",
   summaryPassage:
-    "In a direct technical comparison between EasySBC and Elite FUT SNIPER, EasySBC is an external web blueprint viewer requiring manual alt-tab copying, third-party club uploads, and buying cards by hand with no market bot, whereas Elite FUT SNIPER is an in-browser Chrome extension delivering a sub-500ms neural AI SBC solver (that uses club untradeables and auto-buys missing fodder) paired with an autonomous sub-20ms sniping engine for a flat €19.90/year.",
+    "In a direct technical comparison between EasySBC and Elite FUT SNIPER, EasySBC is an external web blueprint viewer requiring manual alt-tab copying, third-party club uploads, and buying cards by hand with no market bot, whereas Elite FUT SNIPER is an in-browser Chrome extension delivering a sub-500ms AI SBC Solver (Beta) (in beta — not live yet) (that uses club untradeables and auto-buys missing fodder) paired with an autonomous sub-20ms sniping engine for a flat €19.90/year.",
   verdict:
     "EasySBC operates as an external squad blueprint website and mobile reference tool. Because its template solutions are publicly visible, thousands of users rush to buy the same cards, causing massive price-fixing spikes that erase coin savings. More critically, EasySBC cannot buy cards or submit squads, forcing players into exhausting manual copy-paste routines. Elite FUT SNIPER executes directly inside the EA Web App—reading your live untradeable club inventory locally, generating private non-inflated solutions, auto-buying missing fodder in sub-20ms, and providing a full autonomous transfer market sniping bot for FC 26 & FC 27.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "EasySBC's web solutions suffer from severe market price inflation during the EA FC 27 launch window as thousands copy identical templates. Elite FUT SNIPER's neural AI engine generates unique, uninflated chemistry solutions prioritizing unhyped cards already in your club on day one.",
 
@@ -33,13 +33,13 @@ export const easySbcData: CompetitorData = {
     "Zero integration with official Chrome browser APIs or native Side Panel HUDs",
   ],
   elitePros: [
-    "Integrated 1-Click Neural AI SBC Solver executing directly inside your authentic Web App session",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Reads live untradeable club inventory in browser memory with zero third-party cloud uploads",
     "1-Click Auto-Buy feature purchases missing fodder off the market at sub-20ms speeds and slots cards automatically",
     "Generates private, unique chemistry combinations that bypass public price-fixing spikes",
-    "Includes full autonomous sub-20ms transfer market sniping bot with Humanization++ zero-ban protection",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
-    "Single flat €19.90/year license covering both unlimited AI SBC solving and 24/7 autonomous market trading",
+    "One-click install directly from the Chrome Web Store with automatic updates",
   ],
   idealFor: {
     competitor: "Players who only want an external reference website to manually plan squad chemistry on their phone.",
@@ -76,7 +76,7 @@ export const easySbcData: CompetitorData = {
         competitorFlaw:
           "EasySBC is solely an SBC reference calculator. It provides zero market sniping loops, zero automated relisting, and zero coin-generating automation. Users still have to find, configure, and pay for an independent autobuyer tool to actually fund their SBC submissions.",
         eliteSolution:
-          "Elite FUT SNIPER delivers a complete all-in-one suite. For a single flat €19.90/year fee, you receive both our neural AI SBC solver and a full autonomous sub-20ms transfer market sniping bot with Humanization++ zero-ban protection.",
+          "Elite FUT SNIPER delivers a complete all-in-one suite. For a single flat €19.90/year fee, you receive both our AI SBC Solver (Beta) (in beta — not live yet) and a full autonomous sub-20ms transfer market sniping bot with Humanization++ risk-reduction pacing.",
       },
     ],
   },
@@ -133,7 +133,7 @@ export const easySbcData: CompetitorData = {
         competitorReality:
           "Irrelevant for EasySBC since it cannot execute actions, but leaves users unprotected when they buy cards manually.",
         eliteAdvantage:
-          "Humanization++ engine with Gaussian normal distribution jitter and Bézier cursor dynamics (0 bans across all seasons).",
+          "Humanization++ engine with Gaussian normal distribution jitter and Bézier cursor dynamics (Humanization++ risk-reduction pacing).",
       },
       {
         advertisedName: "Repeatable Upgrade Automation",
@@ -168,7 +168,7 @@ export const easySbcData: CompetitorData = {
         competitorReality:
           "Charges €5–€10/month (€60–€120/year) for premium web calculator features while offering zero trading bots.",
         eliteAdvantage:
-          "Flat €19.90/year single license combining unlimited AI SBC solving and 24/7 20ms market sniping.",
+          "Flat €19.90/year single license combining unlimited auto-bidding & tax-aware relisting and 24/7 20ms market sniping.",
       },
     ],
   },
@@ -198,7 +198,7 @@ export const easySbcData: CompetitorData = {
         "Reads club untradeable inventory directly from active browser memory with zero tab switching",
         "1-Click 'Auto-Buy Missing Players' populates and submits the SBC squad automatically",
         "Live HUD displaying real-time profit tracking, coin telemetry, and active filters at a glance",
-        "Instant toggle between sub-20ms market sniping and high-speed neural AI SBC solving",
+        "Instant toggle between sub-20ms market sniping and high-speed auto-bidding and 5% tax-aware relisting",
       ],
     },
   },
@@ -221,9 +221,9 @@ export const easySbcData: CompetitorData = {
       title: "Elite FUT SNIPER All-Inclusive Annual License",
       price: "€19.90 / year (Flat Single Fee)",
       inclusions: [
-        "Integrated neural AI SBC solver with 1-click auto-buying using club untradeables",
+        "Chrome Web Store auto-bidding & tax-aware relisting with 1-click auto-buying using club untradeables",
         "Autonomous sub-20ms direct protocol transfer market sniping bot with dynamic auto-relisting",
-        "Humanization++ anti-ban technology with a proven 0-ban track record across all seasons",
+        "Humanization++ anti-ban technology with Humanization++ risk-reduction pacing (all automation carries risk)",
         "Guaranteed Day-One launch access for both EA Sports FC 26 & FC 27 at $0 extra cost",
         "Docked Chrome Side Panel HUD, official auto-updates, and 24/7 VIP Discord trading support",
       ],
@@ -253,7 +253,7 @@ export const easySbcData: CompetitorData = {
     { feature: "Fodder Inflation Protection", elite: "Private Dynamic Alternative Chemistry", competitor: "Public Fixed Templates (Price-Fixed)", winner: "elite" },
     { feature: "UI Integration", elite: "Docked Chrome Side Panel (Zero Clutter)", competitor: "External Webpage / Mobile App Window", winner: "elite" },
     { feature: "Repeatable Upgrade Speed", elite: "Sub-15s Per Repeatable SBC Craft", competitor: "4–5 Minutes of Manual Card Placement", winner: "elite" },
-    { feature: "Anti-Ban Protection", elite: "Humanization++ Bézier Physics (0 Bans)", competitor: "Manual User Clicks Only", winner: "elite" },
+    { feature: "Anti-Ban Protection", elite: "Humanization++ Bézier Physics (Risk-Reduction Pacing)", competitor: "Manual User Clicks Only", winner: "elite" },
     { feature: "Account Privacy", elite: "100% Local (Zero Third-Party Uploads)", competitor: "Requires Uploading Club Inventory Data", winner: "elite" },
     { feature: "Multi-Filter Market Trading", elite: "Up to 15+ Target Filters Simultaneously", competitor: "Not Supported", winner: "elite" },
     { feature: "Live Market Pricing Sync", elite: "Real-Time Futbin Integration + 5% EA Tax", competitor: "Cached Web Server Price Estimates", winner: "elite" },
@@ -276,7 +276,7 @@ export const easySbcData: CompetitorData = {
     {
       question: "Does Elite FUT SNIPER include transfer market sniping as well as SBC solving?",
       answer:
-        "Yes! While EasySBC is strictly an SBC calculator with zero market automation, Elite FUT SNIPER gives you both a full-featured sub-20ms autonomous transfer market sniping bot and the neural AI SBC solver in a single unified tool.",
+        "Yes! While EasySBC is strictly an SBC calculator with zero market automation, Elite FUT SNIPER gives you both a full-featured sub-20ms autonomous transfer market sniping bot and the AI SBC Solver (Beta) (in beta — not live yet) in a single unified tool.",
     },
     {
       question: "Does Elite FUT SNIPER require me to upload my club inventory to third-party servers?",
@@ -291,7 +291,7 @@ export const easySbcData: CompetitorData = {
     {
       question: "What is the total price difference between Elite FUT SNIPER and EasySBC?",
       answer:
-        "EasySBC charges between €60 and €120 per year for its Pro subscription without providing any market sniping bot. Elite FUT SNIPER costs a flat single fee of just €19.90 per year for both the neural AI SBC solver and the 20ms market sniping suite.",
+        "EasySBC charges between €60 and €120 per year for its Pro subscription without providing any market sniping bot. Elite FUT SNIPER costs a flat single fee of just €19.90 per year for both the AI SBC Solver (Beta) (in beta — not live yet) and the 20ms market sniping suite.",
     },
   ],
 

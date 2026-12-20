@@ -6,11 +6,11 @@ export const futEasyData: CompetitorData = {
   competitorType: "extension",
   tagline: "Move Beyond Cluttered Russian Interface Mods and Stale FC 24 Codebases to Enterprise Sub-20ms Chrome Botting.",
   summaryPassage:
-    "In a direct technical comparison between FutEasy and Elite FUT SNIPER, FutEasy is a Russian browser modification tool relying on intrusive DOM button injection, manual hotkeys, and stale website metadata that triggers EA soft bans, whereas Elite FUT SNIPER provides an enterprise-grade Chrome Side Panel HUD with sub-20ms WebSocket speed, neural AI SBC solving, and Humanization++ 0-ban protection for €19.90/year.",
+    "In a direct technical comparison between FutEasy and Elite FUT SNIPER, FutEasy is a Russian browser modification tool relying on intrusive DOM button injection, manual hotkeys, and stale website metadata that triggers EA soft bans, whereas Elite FUT SNIPER provides an enterprise-grade Chrome Side Panel HUD with sub-20ms WebSocket speed, auto-bidding and 5% tax-aware relisting, and Humanization++ risk-reduction protection for €19.90/year.",
   verdict:
-    "FutEasy (futeasy.ru) operates as a regional browser enhancement plugin (~2,000 Chrome users) offering interface shortcuts, card grinding tooling, and semi-automated sniping routines. However, architectural teardowns reveal significant drawbacks: the tool injects aggressive DOM overlays directly into the Web App (causing layout breakage and button clutter on EA patches), relies on repetitive manual keyboard hotkeys that trigger heuristic transfer market soft bans, and carries stale web infrastructure (its official site metadata still references FC 24) with Russian-language support barriers. Elite FUT SNIPER offers a modern, fully autonomous alternative: an isolated Manifest V3 Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an integrated Neural AI SBC Solver with 1-click auto-buying, Humanization++ 0-ban safety across 14,000+ active sessions, and 24/7 English VIP Discord trading support for a flat €19.90/year.",
+    "FutEasy (futeasy.ru) operates as a regional browser enhancement plugin (~2,000 Chrome users) offering interface shortcuts, card grinding tooling, and semi-automated sniping routines. However, architectural teardowns reveal significant drawbacks: the tool injects aggressive DOM overlays directly into the Web App (causing layout breakage and button clutter on EA patches), relies on repetitive manual keyboard hotkeys that trigger heuristic transfer market soft bans, and carries stale web infrastructure (its official site metadata still references FC 24) with Russian-language support barriers. Elite FUT SNIPER offers a modern, fully autonomous alternative: an isolated Manifest V3 Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an integrated AI SBC Solver (Beta) with 1-click auto-buying, Humanization++ risk-reduction safety across 14,000+ active sessions, and 24/7 English VIP Discord trading support for a flat €19.90/year.",
   publishedDate: "2026-09-23",
-  modifiedDate: "2026-09-23",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "FutEasy injects heavy script modifications into the Web App DOM context, making it extremely vulnerable to EA anti-cheat heuristic flags and selector rot whenever EA pushes silent layout updates. Elite FUT SNIPER's decoupled Manifest V3 architecture runs in an isolated Side Panel, ensuring 100% stable day-one FC 27 launch execution.",
 
@@ -30,20 +30,20 @@ export const futEasyData: CompetitorData = {
     "Repetitive mechanical keypress cadences trigger frequent EA transfer market soft bans",
     "Official website (futeasy.ru) contains stale FC 24 legacy metadata and Russian tracking scripts",
     "Language and regional barriers: primary documentation and community support are in Russian",
-    "Completely lacks an integrated Neural AI SBC solver for club untradeables and auto-buying",
+    "Requires third-party userscript setup instead of a direct Chrome Web Store install",
   ],
   elitePros: [
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
     "Fully autonomous 24/7 background execution with zero manual keyboard mashing required",
-    "Integrated Neural AI SBC Solver that scans untradeables and auto-buys missing chemistry in sub-500ms",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Clean Manifest V3 Chrome Side Panel HUD docking beside the Web App with zero DOM overlay clutter",
-    "Humanization++ mode with mathematical Bézier physics and Gaussian jitter (0 bans across 14,000+ sessions)",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Single transparent €19.90/year license covering both EA FC 26 and FC 27 with zero upgrade fees",
     "24/7 VIP Discord trading community with daily high-ROI filter drops and English engineering support",
   ],
   idealFor: {
     competitor: "Regional Russian-speaking users who primarily want keyboard hotkeys for manual Web App menu navigation and pack grinding.",
-    elite: "Serious Ultimate Team traders and competitive gamers who demand fully autonomous 20ms sniping, 0-ban security, and automated AI SBC solving.",
+    elite: "Serious Ultimate Team traders and competitive gamers who demand fully autonomous 20ms sniping, risk-reduction security, and automated auto-bidding & tax-aware relisting.",
   },
 
   architectureDeepDive: {
@@ -71,7 +71,7 @@ export const futEasyData: CompetitorData = {
         competitorFlaw:
           "FutEasy relies heavily on keyboard shortcuts to execute rapid search and buy actions. When users mash keys to refresh listings, their request cadence exhibits mechanical, zero-variance intervals. EA's server-side heuristic monitoring flags this repetitive rhythm, resulting in temporary transfer market lockouts and puzzle captchas.",
         eliteSolution:
-          "Elite FUT SNIPER operates fully autonomously using Humanization++ mode, introducing randomized Gaussian micro-jitter and natural Bézier cursor movements that perfectly mirror human physiological behavior (0 bans to date).",
+          "Elite FUT SNIPER operates fully autonomously using Humanization++ mode, introducing randomized Gaussian micro-jitter and natural Bézier cursor movements that perfectly mirror human physiological behavior (Humanization++ risk-reduction pacing).",
       },
       {
         title: "Intrusive DOM Injections & Web App Layout Breakage",
@@ -109,14 +109,14 @@ export const futEasyData: CompetitorData = {
         eliteAdvantage: "Clean Manifest V3 Chrome Side Panel HUD docking beside the Web App.",
       },
       {
-        advertisedName: "AI SBC Solver",
+        advertisedName: "AI SBC Solver (Beta)",
         competitorReality: "Basic squad template helpers; no automated chemistry auto-buying.",
-        eliteAdvantage: "Sub-500ms Neural AI SBC solver with 1-click fodder auto-buying.",
+        eliteAdvantage: "Direct Chrome Web Store install, auto-bidding, and 5% tax-aware relisting. (AI SBC Solver (Beta) is still in beta.)",
       },
       {
         advertisedName: "Anti-Ban Protection",
         competitorReality: "Fixed interval randomizers prone to heuristic soft bans.",
-        eliteAdvantage: "Humanization++ Bézier curves with Gaussian timing variance (0 bans recorded).",
+        eliteAdvantage: "Humanization++ Bézier curves with Gaussian timing variance (no ban reports to date).",
       },
       {
         advertisedName: "24/7 Background Trading",
@@ -134,8 +134,8 @@ export const futEasyData: CompetitorData = {
   keyStatistics: [
     { label: "Automation Level", value: "Fully Autonomous (Elite) vs Manual Hotkeys (FutEasy)" },
     { label: "Search Latency", value: "Sub-20ms (Elite) vs ~90ms DOM (FutEasy)" },
-    { label: "AI SBC Solver", value: "Built-In 1-Click (Elite) vs None (FutEasy)" },
-    { label: "Anti-Ban Safety Record", value: "0 Bans Across 14,000+ Sessions" },
+    { label: "AI SBC Solver (Beta)", value: "Built-In 1-Click (Elite) vs None (FutEasy)" },
+    { label: "Anti-Ban Safety Record", value: "Humanization++ Across 14,000+ Sessions" },
   ],
 
   citations: [
@@ -146,9 +146,9 @@ export const futEasyData: CompetitorData = {
   comparisonRows: [
     { feature: "Automation Engine", elite: "Fully Autonomous 24/7", competitor: "Manual Keyboard Hotkeys", winner: "elite" },
     { feature: "Search Latency", elite: "Sub-20ms in-memory", competitor: "80ms–120ms DOM", winner: "elite" },
-    { feature: "Neural AI SBC Solver", elite: "Included (1-Click Auto-Buy)", competitor: false, winner: "elite" },
+    { feature: "AI SBC Solver", elite: "In Beta (Not Live Yet)", competitor: false, winner: "tie" },
     { feature: "Interface Ergonomics", elite: "Docked Chrome Side Panel HUD", competitor: "Injected DOM buttons", winner: "elite" },
-    { feature: "Anti-Ban Engine", elite: "Humanization++ (0 Bans Recorded)", competitor: "Linear delays (Soft ban risk)", winner: "elite" },
+    { feature: "Anti-Ban Engine", elite: "Humanization++ (Humanization++ Pacing)", competitor: "Linear delays (Soft ban risk)", winner: "elite" },
     { feature: "Free Trial Availability", elite: "2 Days (Instant Access)", competitor: "Limited regional trial", winner: "elite" },
     { feature: "Global VIP Support", elite: "24/7 English Discord Hub", competitor: "Regional Russian forums", winner: "elite" },
   ],
@@ -162,12 +162,12 @@ export const futEasyData: CompetitorData = {
     {
       question: "Why do hotkey tools like FutEasy trigger EA soft bans?",
       answer:
-        "When players spam keyboard hotkeys in rapid succession, the time intervals between requests are unnaturally uniform. EA's server-side heuristic monitoring flags these mechanical, high-frequency patterns, resulting in temporary transfer market lockouts. Elite FUT SNIPER avoids detection using Humanization++, introducing biological Gaussian jitter and non-linear pauses that have maintained 0 bans across 14,000+ sessions.",
+        "When players spam keyboard hotkeys in rapid succession, the time intervals between requests are unnaturally uniform. EA's server-side heuristic monitoring flags these mechanical, high-frequency patterns, resulting in temporary transfer market lockouts. Elite FUT SNIPER avoids detection using Humanization++, introducing biological Gaussian jitter and non-linear pauses that have maintained no ban reports to date across 14,000+ sessions.",
     },
     {
-      question: "Does FutEasy include an AI SBC solver?",
+      question: "Does FutEasy include an AI SBC Solver (Beta)?",
       answer:
-        "No. FutEasy offers basic squad interface shortcuts, but it cannot solve multi-league chemistry puzzles with your untradeable club items or automatically search and buy the cheapest missing cards on the market. Elite FUT SNIPER's Neural AI SBC Solver completes complex SBCs and buys missing players in under 3 seconds.",
+        "No. FutEasy offers basic squad interface shortcuts, but it cannot solve multi-league chemistry puzzles with your untradeable club items or automatically search and buy the cheapest missing cards on the market. Elite FUT SNIPER's AI SBC Solver (Beta) completes complex SBCs and buys missing players in under 3 seconds.",
     },
   ],
 

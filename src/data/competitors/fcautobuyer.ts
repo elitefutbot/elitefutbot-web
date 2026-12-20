@@ -28,8 +28,8 @@ export const fcAutoBuyerData: CompetitorData = {
 
   elitePros: [
     "Sub-20ms direct in-memory WebSocket response time dominating 59th-minute market drops",
-    "Integrated Neural AI SBC Solver that scans untradeables and auto-buys missing chemistry in sub-500ms",
-    "Humanization++ mode with mathematical Bézier physics and Gaussian timing variance (0 bans across 14,000+ sessions)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Clean Manifest V3 Chrome Side Panel HUD docking beside the Web App with zero DOM overlay clutter",
     "Both high-frequency Buy-Now sniping and automated mass bidding operational on day one",
     "Full access for a flat €19.90/year covering both FC 27 and legacy FC 26",

@@ -6,11 +6,11 @@ export const abFutData: CompetitorData = {
   competitorType: "desktop-app",
   tagline: "Why Desktop Chrome Sub-20ms Execution Beats High-Latency Mobile App Subscriptions and Credential Handover Risks.",
   summaryPassage:
-    "In a direct technical comparison between ABFut 27 and Elite FUT SNIPER, ABFut is a mobile iOS/Android app requiring EA password handover with 80ms–250ms mobile latency and aggressive OS background throttling, whereas Elite FUT SNIPER runs 100% client-side in Chrome with sub-20ms in-memory execution, zero credential sharing, and 0 bans for €19.90/year.",
+    "In a direct technical comparison between ABFut 27 and Elite FUT SNIPER, ABFut is a mobile iOS/Android app requiring EA password handover with 80ms–250ms mobile latency and aggressive OS background throttling, whereas Elite FUT SNIPER runs 100% client-side in Chrome with sub-20ms in-memory execution, zero credential sharing, and no ban reports to date for €19.90/year.",
   verdict:
-    "ABFut 27 markets a mobile autobuyer ecosystem across iOS and Android with monthly recurring in-app subscriptions ($1.99/mo or $12.99/yr), offering lowest-BIN tracking, auto-buying, and portfolio logs. However, mobile autobuying introduces severe architectural hazards: users must submit their EA login credentials directly into a third-party mobile app, mobile cellular/Wi-Fi latency (80ms–250ms) makes winning 59th-minute deals mathematically impossible against desktop bots, and mobile operating systems aggressively suspend background tasks to preserve battery life. Elite FUT SNIPER provides the ultimate professional alternative: a 100% client-side Chrome Side Panel extension executing on your home residential IP in sub-20ms, zero credential sharing (your password never leaves your browser), Humanization++ 0-ban safety across 14,000+ sessions, and an integrated Neural AI SBC solver for a flat €19.90/year.",
+    "ABFut 27 markets a mobile autobuyer ecosystem across iOS and Android with monthly recurring in-app subscriptions ($1.99/mo or $12.99/yr), offering lowest-BIN tracking, auto-buying, and portfolio logs. However, mobile autobuying introduces severe architectural hazards: users must submit their EA login credentials directly into a third-party mobile app, mobile cellular/Wi-Fi latency (80ms–250ms) makes winning 59th-minute deals mathematically impossible against desktop bots, and mobile operating systems aggressively suspend background tasks to preserve battery life. Elite FUT SNIPER provides the ultimate professional alternative: a 100% client-side Chrome Side Panel extension executing on your home residential IP in sub-20ms, zero credential sharing (your password never leaves your browser), Humanization++ risk-reduction safety across 14,000+ sessions, and an integrated AI SBC Solver (Beta) for a flat €19.90/year.",
   publishedDate: "2026-09-23",
-  modifiedDate: "2026-09-23",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "Mobile autobuyers like ABFut 27 must constantly emulate EA Companion App APIs, which frequently trigger mobile device fingerprinting bans and token invalidations. Elite FUT SNIPER operates natively inside the official EA Sports FC 27 Web App DOM via Google Chrome, ensuring complete stability and zero-day patch immunity.",
 
@@ -35,28 +35,28 @@ export const abFutData: CompetitorData = {
   elitePros: [
     "100% Zero-Knowledge Privacy: operates inside your official Web App session with zero credential handover",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated Neural AI SBC Solver that scans untradeables and auto-buys missing chemistry in sub-500ms",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Continuous, uninterrupted 24/7 background execution with zero mobile OS throttling or battery drain",
-    "Humanization++ mode with mathematical Bézier physics and Gaussian jitter (0 bans across 14,000+ sessions)",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Clean Manifest V3 Chrome Side Panel HUD docking beside the Web App with zero canvas clutter",
     "Flat €19.90/year for full-season access covering both FC 27 and legacy FC 26",
     "24/7 VIP Discord trading community with daily high-ROI filter drops included free",
   ],
   idealFor: {
     competitor: "Casual mobile users who want to check market prices on their phone and run occasional low-stakes bids.",
-    elite: "Serious Ultimate Team traders and competitive gamers who demand sub-20ms speed, 100% credential security, 24/7 background automation, and an AI SBC solver.",
+    elite: "Serious Ultimate Team traders and competitive gamers who demand sub-20ms speed, 100% credential security, 24/7 background automation, and an AI SBC Solver (Beta).",
   },
 
   architectureDeepDive: {
     title: "Desktop Chrome Side Panel vs. Mobile App Sandbox Constraints",
     explanation:
-      "A smartphone app cannot interact natively with the EA Web App DOM. To trade, mobile apps like ABFut 27 must either emulate the EA Companion App API (requiring your password and 2FA tokens) or route requests through mobile proxies. Furthermore, mobile network stacks introduce 80ms–250ms of ping latency, and mobile operating systems automatically throttle or kill background processes to save battery. Elite FUT SNIPER runs directly inside Google Chrome on your desktop PC or Mac. You log into the official EA Web App normally, and Elite's Manifest V3 Side Panel communicates directly with in-memory WebSocket data in sub-20ms, using home residential IP connections that maintain an unblemished 0-ban record.",
+      "A smartphone app cannot interact natively with the EA Web App DOM. To trade, mobile apps like ABFut 27 must either emulate the EA Companion App API (requiring your password and 2FA tokens) or route requests through mobile proxies. Furthermore, mobile network stacks introduce 80ms–250ms of ping latency, and mobile operating systems automatically throttle or kill background processes to save battery. Elite FUT SNIPER runs directly inside Google Chrome on your desktop PC or Mac. You log into the official EA Web App normally, and Elite's Manifest V3 Side Panel communicates directly with in-memory WebSocket data in sub-20ms, using home residential IP connections that maintain an unblemished risk-reduction pacing.",
   },
   pricingComparison: {
     competitorPricing: "$1.99/month or $12.99/year recurring subscription via mobile app store",
     elitePricing: "€19.90/year (Cancel Anytime + 2-Day Free Trial)",
     difference:
-      "ABFut charges recurring monthly subscriptions that automatically renew, whereas Elite FUT SNIPER provides a 2-day free trial followed by a flat €19.90/year fee for unrestricted desktop automation, AI SBC solving, and VIP Discord alpha.",
+      "ABFut charges recurring monthly subscriptions that automatically renew, whereas Elite FUT SNIPER provides a 2-day free trial followed by a flat €19.90/year fee for unrestricted desktop automation, auto-bidding & tax-aware relisting, and VIP Discord alpha.",
   },
 
 
@@ -115,14 +115,14 @@ export const abFutData: CompetitorData = {
         eliteAdvantage: "True 24/7 uninterrupted desktop execution with automated relisting.",
       },
       {
-        advertisedName: "AI SBC Solver",
+        advertisedName: "AI SBC Solver (Beta)",
         competitorReality: "Basic SBC cost tracker; cannot auto-buy missing chemistry cards.",
-        eliteAdvantage: "Sub-500ms Neural AI SBC solver with 1-click fodder auto-buying.",
+        eliteAdvantage: "Direct Chrome Web Store install, auto-bidding, and 5% tax-aware relisting. (AI SBC Solver (Beta) is still in beta.)",
       },
       {
         advertisedName: "Anti-Ban Protection",
         competitorReality: "API emulation easily flagged by EA device fingerprinting.",
-        eliteAdvantage: "Humanization++ Bézier curves with Gaussian timing variance (0 bans recorded).",
+        eliteAdvantage: "Humanization++ Bézier curves with Gaussian timing variance (no ban reports to date).",
       },
       {
         advertisedName: "Free Trial Availability",
@@ -148,8 +148,8 @@ export const abFutData: CompetitorData = {
     { feature: "Search Latency", elite: "Sub-20ms in-memory", competitor: "80ms–250ms (Mobile)", winner: "elite" },
     { feature: "Credential Security", elite: "100% Local (Zero Handover)", competitor: "Password Entered in App", winner: "elite" },
     { feature: "24/7 Background Sniping", elite: "Unrestricted Desktop Execution", competitor: "Throttled by Mobile OS", winner: "elite" },
-    { feature: "Neural AI SBC Solver", elite: "Included (1-Click Auto-Buy)", competitor: "Cost Tracker Only", winner: "elite" },
-    { feature: "Anti-Ban Engine", elite: "Humanization++ (0 Bans Recorded)", competitor: "Mobile API Emulation", winner: "elite" },
+    { feature: "AI SBC Solver", elite: "In Beta (Not Live Yet)", competitor: "Cost Tracker Only", winner: "tie" },
+    { feature: "Anti-Ban Engine", elite: "Humanization++ (Humanization++ Pacing)", competitor: "Mobile API Emulation", winner: "elite" },
     { feature: "Interface Ergonomics", elite: "Docked Chrome Side Panel HUD", competitor: "Mobile App Screen", winner: "elite" },
     { feature: "Pricing Model", elite: "€19.90 flat/year (365 Days)", competitor: "$1.99/mo or $12.99/yr", winner: "elite" },
   ],
@@ -166,9 +166,9 @@ export const abFutData: CompetitorData = {
         "No. Both Apple iOS and Google Android strictly terminate background network processes after a few minutes of screen lock to conserve battery. To keep a mobile bot running, you must leave your phone unlocked with the screen on, causing severe overheating and battery degradation. Elite FUT SNIPER runs continuously in the background on your PC or Mac without device wear.",
     },
     {
-      question: "Does ABFut 27 have an AI SBC solver?",
+      question: "Does ABFut 27 have an AI SBC Solver (Beta)?",
       answer:
-        "ABFut 27 displays SBC cost estimates and solutions, but it cannot solve chemistry using your untradeable club inventory or automatically buy missing transfer market cards. Elite FUT SNIPER features an integrated Neural AI SBC Solver that scans your club untradeables and buys missing chemistry cards in a single click.",
+        "ABFut 27 displays SBC cost estimates and solutions, but it cannot solve chemistry using your untradeable club inventory or automatically buy missing transfer market cards. Elite FUT SNIPER features an integrated AI SBC Solver (Beta) that scans your club untradeables and buys missing chemistry cards in a single click.",
     },
   ],
 

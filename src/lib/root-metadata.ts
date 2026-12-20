@@ -4,13 +4,13 @@ import type { Metadata } from "next";
 export const rootMetadata: Metadata = {
   metadataBase: new URL('https://www.elitefutbot.com'),
   title: {
-    default: "EA FC 27 FUT Sniping Bot & Autobuyer | Elite FUT Sniper",
+    default: "EA FC 27 Sniping Bot & FUT Autobuyer | Elite FUT Sniper",
     template: "%s | Elite FUT SNIPER"
   },
-  description: "Elite FUT Sniper is the #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot & Ultimate Team autobuyer (FC 27 compatible). 0 Transfer market bans & free trial.",
+  description: "Elite FUT Sniper is an EA FC 27 sniping bot, FUT snipe bot & Ultimate Team autobuyer Chrome extension. Install from Chrome Web Store with a 2-day free trial.",
   openGraph: {
-    title: "EA FC 27 FUT Sniping Bot & Autobuyer | Elite FUT Sniper",
-    description: "Elite FUT Sniper is the #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot & Ultimate Team autobuyer (FC 27 compatible). 0 Transfer market bans & free trial.",
+    title: "EA FC 27 Sniping Bot & FUT Autobuyer | Elite FUT Sniper",
+    description: "Elite FUT Sniper is an EA FC 27 sniping bot, FUT snipe bot & Ultimate Team autobuyer Chrome extension. Install from Chrome Web Store with a 2-day free trial.",
     url: "https://www.elitefutbot.com/",
     siteName: "Elite FUT SNIPER",
     images: [
@@ -18,7 +18,7 @@ export const rootMetadata: Metadata = {
         url: "https://www.elitefutbot.com/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Elite FUT Sniper - EA FC 27 FUT Sniping Bot & Autobuyer",
+        alt: "Elite FUT Sniper - EA FC 27 Sniping Bot & FUT Autobuyer",
         type: "image/png",
       }
     ],
@@ -27,8 +27,8 @@ export const rootMetadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EA FC 27 FUT Sniping Bot & Autobuyer | Elite FUT Sniper",
-    description: "Elite FUT Sniper is the #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot & Ultimate Team autobuyer (FC 27 compatible). 0 Transfer market bans & free trial.",
+    title: "EA FC 27 Sniping Bot & FUT Autobuyer | Elite FUT Sniper",
+    description: "Elite FUT Sniper is an EA FC 27 sniping bot, FUT snipe bot & Ultimate Team autobuyer Chrome extension. Install from Chrome Web Store with a 2-day free trial.",
     images: ["https://www.elitefutbot.com/og-image.png"],
     creator: "@FutSnipeBot",
   },

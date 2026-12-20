@@ -690,7 +690,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               </div>
               <div>
                 <blockquote className="text-base sm:text-lg text-gray-200 leading-relaxed font-medium">
-                  Elite FUT SNIPER has the highest conversion rate I have ever seen in the FIFA &amp; FC 27 trading niche. The instant daily payouts have never missed a beat, and my Discord members love it because the 100% local Chrome extension keeps their EA accounts completely safe with zero bans.
+                  Elite FUT SNIPER has the highest conversion rate I have ever seen in the FIFA &amp; FC 27 trading niche. The instant daily payouts have never missed a beat, and my Discord members love the 1-click Chrome Web Store install and 100% local pacing.
                 </blockquote>
                 <div className="mt-5 text-xs text-gray-300 font-bold uppercase tracking-widest flex flex-wrap items-center gap-2.5">
                   <span className="text-white font-black text-sm">Matt D.</span>
@@ -776,14 +776,14 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
             </p>
           </div>
 
-          {/* Card 3: AI SBC Solver */}
+          {/* Card 3: Chrome Web Store + Free Trial */}
           <div className="bg-[#111111] border border-white/10 rounded-[2.5rem] p-8 sm:p-10 group hover:border-primary/40 transition-colors shadow-md">
             <div className="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/25 flex items-center justify-center text-primary mb-6">
               <Bot className="w-7 h-7" />
             </div>
-            <h3 className="text-2xl font-bold text-white mb-3">AI SBC Solver Included</h3>
+            <h3 className="text-2xl font-bold text-white mb-3">Chrome Web Store + 2-Day Trial</h3>
             <p className="text-gray-300 text-sm leading-relaxed font-medium">
-              Features the world&apos;s first in-browser AI SBC Solver that automatically calculates cheapest combinations and buys them with 1 click. Massive perceived value.
+              1-click install directly from the Chrome Web Store with a free 2-day trial (no card required) — frictionless onboarding that turns clicks into active subscribers.
             </p>
           </div>
 

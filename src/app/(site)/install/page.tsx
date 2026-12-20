@@ -123,7 +123,7 @@ const FAQS = [
   },
   {
     q: "Can this installation cause my EA account to be banned?",
-    a: "Elite FUT SNIPER runs 100% locally in your Chrome browser sandbox under Manifest V3. It never sends your EA account password or credentials to external servers. Its built-in Humanization++ engine uses Gaussian randomized request intervals, Bezier curve mouse movements, and automatic cooldown cycles, resulting in 0 bans recorded across all verified seasons.",
+    a: "Elite FUT SNIPER runs 100% locally in your Chrome browser sandbox under Manifest V3. It never sends your EA account password or credentials to external servers. Its built-in Humanization++ engine uses Gaussian randomized request intervals, Bezier curve mouse movements, and automatic cooldown cycles designed to reduce detection risk (no ban reports to date, though all automation carries risk under EA's terms).",
   },
   {
     q: "Does it work with Brave, Edge, Opera, or Vivaldi?",

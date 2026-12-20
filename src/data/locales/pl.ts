@@ -20,7 +20,7 @@ export const plLocale: LocaleDictionary = {
     meta: {
       title: "EA FC 27 FUT Sniping Bot i Autobuyer | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper to #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot i autobuyer Ultimate Team (kompatybilny z FC 27). 0 banów na rynku i darmowy okres próbny.",
+        "Elite FUT Sniper to bot do snajpienia i autobuyer EA FC 27 FUT do Web App. Dostępny w Chrome Web Store z 2-dniowym darmowym okresem próbnym.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, bot do snajpienia fc 27, autobuyer ea fc 27 polski, bot do zarabiania coinsow, fifa 27 autobuyer, rozszerzenie chrome autobuyer, rozwiazywanie sbc ai, snajpowanie kart fc27",
       ogTitle: "EA FC 27 FUT Sniping Bot i Autobuyer | Elite FUT Sniper",
@@ -99,19 +99,19 @@ export const plLocale: LocaleDictionary = {
           title: "Silnik Auto-Licytacji",
           description: "Automatycznie składaj konkurencyjne oferty na kończących się aukcjach. Wygrywaj karty poniżej wartości rynkowej ze ścisłymi limitami ofert.",
           iconName: "TrendingUp",
-          badge: "Nowość v1.0.20",
+          badge: "Nowość v1.0.23",
         },
         {
           title: "Wyszukiwanie Wielo-Filtrowe",
           description: "Prowadź wiele zapytań jednocześnie: Kraj/Narodowość, Klub, Liga, Pozycja, Jakość (Złote/Srebrne/Brązowe), Rzadkość (TOTW, Promos, Ikony), overall i jednorazowe.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Karty Jednorazowe i Style Gry",
           description: "Filtruj karty jednorazowe bezpośrednio (Myśliwy, Cień, Zmiany pozycji, Kontrakty) lub karty z nałożonymi stylami chemii dla natychmiastowego zysku.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Precyzja Ratingu i Rzadkości",
@@ -366,7 +366,7 @@ export const plLocale: LocaleDictionary = {
         },
         {
           q: "Jak to zainstalować? Czy jest w Chrome Web Store?",
-          a: "Nie ma go w Chrome Web Store. Pobierasz plik ZIP z panelu swojego konta, włączasz tryb programisty w Chrome i ładujesz rozszerzenie jako nierozpakowane. Instrukcja krok po kroku na elitefutbot.com/install zajmuje około 2 minut.",
+          a: "Tak, Elite FUT SNIPER jest dostępny bezpośrednio w Chrome Web Store (instalacja jednym kliknięciem z automatycznymi aktualizacjami). Poradnik krok po kroku na elitefutbot.com/install zajmuje około 2 minut.",
         },
         {
           q: "Czy nadal mogę dostać bana?",

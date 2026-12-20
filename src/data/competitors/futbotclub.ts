@@ -25,8 +25,8 @@ export const futBotClubData: CompetitorData = {
   elitePros: [
     "Runs locally in your own Chrome session",
     "Sub-20ms direct in-memory WebSocket response time that wins competitive meta 59th-minute deals",
-    "Built-in neural AI SBC solver that automatically evaluates club untradeables and solves chemistry in sub-500ms",
-    "Humanization++ mode with authentic Bézier cursor dynamics and a proven record of 0 bans across all seasons",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Runs locally in your browser, so it does not depend on a shared server",
     "Docked Chrome Side Panel HUD keeping your Web App workspace clean, responsive, and uncluttered",
     "Flat €19.90/year single license with guaranteed day-one access for both EA Sports FC 26 and FC 27",

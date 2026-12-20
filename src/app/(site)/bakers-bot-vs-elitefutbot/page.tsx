@@ -4,27 +4,24 @@ import { bakersBotData } from "@/data/competitors/bakers-bot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Baker's Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Baker's Bot vs Elite FUT SNIPER: Pricing, SBC Solver & Review",
   },
   description:
-    "Honest Baker's Bot vs Elite FUT SNIPER review: sub-20ms speed, 0 bans, clean Side Panel HUD & AI SBC solver for EA FC 27.",
+    "Compare Baker's Bot (£25.50/yr + £9.99/mo Pro, live SBC solver, no trial) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store extension, 2-day free trial).",
   keywords: [
     "baker's bot",
     "bakers bot",
     "bakers-bot.com",
     "bakers bot alternative",
+    "bakers bot pricing",
     "bakers bot vs elitefutbot",
-    "bakers bot ban",
-    "fc 26 sniping bot",
-    "fc 27 sniping bot",
-    "fut autobuyer",
-    "ai sbc solver",
+    "bakers bot review",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/bakers-bot-vs-elitefutbot" },
   openGraph: {
-    title: "Baker's Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Baker's Bot vs Elite FUT SNIPER: Pricing, SBC Solver & Review",
     description:
-      "Honest Baker's Bot vs Elite FUT SNIPER review: sub-20ms speed, 0 bans, clean Side Panel HUD & AI SBC solver for EA FC 27.",
+      "Compare Baker's Bot (£25.50/yr + £9.99/mo Pro, live SBC solver, no trial) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store extension, 2-day free trial).",
     url: "https://www.elitefutbot.com/bakers-bot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Baker's Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Baker's Bot vs Elite FUT SNIPER: Pricing, SBC Solver & Review",
     description:
-      "Honest Baker's Bot vs Elite FUT SNIPER review: sub-20ms speed, 0 bans, clean Side Panel HUD & AI SBC solver for EA FC 27.",
+      "Compare Baker's Bot (£25.50/yr + £9.99/mo Pro, live SBC solver, no trial) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store extension, 2-day free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

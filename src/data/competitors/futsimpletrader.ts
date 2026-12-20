@@ -29,9 +29,9 @@ export const futSimpleTraderData: CompetitorData = {
 
   elitePros: [
     "Sub-20ms in-memory WebSocket reaction pipeline capturing 59th-minute deals before polling bots",
-    "Humanization++ anti-detection engine with cubic Bézier curves and Gaussian dwell times (verified 0 bans across all seasons)",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Native Chrome Side Panel HUD (Manifest V3) leaving 100% of the Web App DOM clean, responsive, and uncluttered",
-    "Integrated Neural AI SBC Solver that scans club untradeables and auto-buys missing chemistry cards in 1 click",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Real-time Futbin API valuation overlay with automatic 5% EA tax deduction — zero wasteful Web App search queries",
     "Unlimited 24/7 background execution with intelligent fatigue cycles — no arbitrary 5-hour runtime limits",
     "All-inclusive licensing with zero feature paywalls — all 11 modules, VIP Discord trade alerts, and FC 27 day-one support included",

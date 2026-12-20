@@ -28,8 +28,8 @@ export const eafcSnipingBotData: CompetitorData = {
 
   elitePros: [
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that evaluates club untradeables and auto-buys in sub-500ms",
-    "Humanization++ mode with authentic Bézier curve mouse dynamics and Gaussian jitter (0 bans to date)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Isolated Chrome Side Panel HUD docking cleanly alongside the Web App with zero canvas clutter",
     "Generous 2-day free trial with instant activation and no credit card required",
     "Single transparent €19.90/year license covering both EA FC 26 and FC 27 with 24/7 VIP Discord support",

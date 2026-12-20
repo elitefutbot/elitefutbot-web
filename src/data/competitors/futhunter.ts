@@ -6,11 +6,11 @@ export const futHunterData: CompetitorData = {
   competitorType: "desktop-app",
   tagline: "Engineered for Bulk Multi-Account Coin Farms & API Coin Resale, Not Personal Main Club Protection.",
   summaryPassage:
-    "In a direct comparison between FUT Hunter and Elite FUT SNIPER, FUT Hunter is a Windows-only desktop client (.NET 4.7) built for commercial multi-account coin-selling farms (boasting 15+ billion coins sold via third-party API and requiring external proxies), whereas Elite FUT SNIPER is an isolated Chrome Side Panel extension engineered specifically for personal club safety, running locally at sub-20ms speeds with zero ban risk.",
+    "In a direct comparison between FUT Hunter and Elite FUT SNIPER, FUT Hunter is a Windows-only desktop client (.NET 4.7) built for commercial multi-account coin-selling farms (boasting 15+ billion coins sold via third-party API and requiring external proxies), whereas Elite FUT SNIPER is an isolated Chrome Side Panel extension engineered specifically for personal club safety, running locally at sub-20ms speeds with lower detection risk.",
   verdict:
-    "FUT Hunter is explicitly architected for commercial coin-farming syndicates running 5 to 50+ secondary accounts with built-in black-market 'API Sell' coin liquidation tools, exposing accounts to EA cluster bans, heavy Windows RAM consumption (150MB+ per spawned Chrome instance), and subscription fees reaching €75/month (€900/yr). Elite FUT SNIPER is engineered for personal Ultimate Team clubs—offering surgical sub-20ms local execution, zero credential exposure, an integrated neural AI SBC solver, and a transparent €19.90 flat license.",
+    "FUT Hunter is explicitly architected for commercial coin-farming syndicates running 5 to 50+ secondary accounts with built-in black-market 'API Sell' coin liquidation tools, exposing accounts to EA cluster bans, heavy Windows RAM consumption (150MB+ per spawned Chrome instance), and subscription fees reaching €75/month (€900/yr). Elite FUT SNIPER is engineered for personal Ultimate Team clubs—offering surgical sub-20ms local execution, zero credential exposure, an Chrome Web Store auto-bidding and 5% tax-aware relisting, and a transparent €19.90 flat license.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "EA Sports FC 27 deploys advanced cluster telemetry targeting multi-account farm footprints and API coin-transfer endpoints. While FUT Hunter's shared multi-instance environment and proxy dependencies face widespread EA security sweeps, Elite FUT SNIPER operates 100% locally on your home residential IP with humanized Bézier jitter, protecting your main club on FC 27 launch day.",
 
@@ -33,8 +33,8 @@ export const futHunterData: CompetitorData = {
   elitePros: [
     "100% personal account isolation running locally in Google Chrome on your home residential IP",
     "Sub-20ms direct in-memory WebSocket response time winning critical meta snipes",
-    "Humanization++ mode with Bézier mouse curves and a verified record of 0 bans to date",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Lightweight native Chrome Side Panel HUD consuming under 45MB RAM across Mac, Windows, and Linux",
     "Transparent flat €19.90 365-day access license with all 11 modules included and zero monthly fees",
   ],
@@ -102,7 +102,7 @@ export const futHunterData: CompetitorData = {
         competitorReality:
           "A basic script that lacks real-time multi-solution branch pruning and fails to dynamically prioritize untradeable club duplicates from deep club storage.",
         eliteAdvantage:
-          "High-speed neural AI SBC engine that analyzes your full club inventory, optimizes chemistry requirements in sub-500ms, and auto-completes SBCs in 1 click.",
+          "Auto-bidding, multi-filter search, and 5% tax-aware relisting. (AI SBC Solver is still in beta.)",
       },
       {
         advertisedName: "Scheduling",
@@ -158,7 +158,7 @@ export const futHunterData: CompetitorData = {
         competitorReality:
           "Generic daily WebApp checks with an explicit FAQ disclaimer that 'using bots violates the EULA, so if you are banned we will not be able to refund you. Bot usage at your own risk.'",
         eliteAdvantage:
-          "Humanization++ engine featuring randomized Bézier cursor trajectories, Gaussian jitter delays, and a verified track record of 0 bans to date.",
+          "Humanization++ engine featuring randomized Bézier cursor trajectories, Gaussian jitter delays, and a verified track record of Humanization++ risk-reduction pacing.",
       },
       {
         advertisedName: "Tiered Subscription Plans",
@@ -219,8 +219,8 @@ export const futHunterData: CompetitorData = {
       price: "€19.90 / year (Flat Fee)",
       inclusions: [
         "Full 365 days of unrestricted access to all 11 modules",
-        "Sub-20ms sniping engine and neural AI SBC solver included",
-        "Humanization++ anti-ban technology with 0 bans to date",
+        "Sub-20ms sniping engine and AI SBC Solver (in beta — not live yet) included",
+        "Humanization++ anti-ban technology with Humanization++ risk-reduction pacing",
         "Day-one compatibility updates for EA FC 26 and FC 27",
         "Free VIP Discord trading presets and direct architect support",
       ],
@@ -233,7 +233,7 @@ export const futHunterData: CompetitorData = {
     { label: "Target Architecture", value: "Personal Club Safety", source: "System Architecture Audit" },
     { label: "Annual Cost Savings", value: "97% (€19.90 vs €240–€900/yr)", source: "Live Pricing Audit" },
     { label: "System Memory Footprint", value: "< 45MB vs 2GB+ Multi-Instance", source: "RAM Consumption Benchmark" },
-    { label: "Verified Ban Record", value: "0 Bans To Date", source: "Residential Anti-Ban Audit" },
+    { label: "Verified Ban Record", value: "Humanization++ Pacing", source: "Residential Anti-Ban Audit" },
   ],
 
   citations: [
@@ -247,12 +247,12 @@ export const futHunterData: CompetitorData = {
     { feature: "Primary Use Case & Focus", elite: "Personal Main Club Protection & Growth", competitor: "Commercial Bulk Multi-Account Farming", winner: "elite" },
     { feature: "Platform Compatibility", elite: "macOS, Windows, Linux & ChromeOS", competitor: "Windows Desktop Only (.NET 4.7 Required)", winner: "elite" },
     { feature: "Execution Speed & Latency", elite: "Sub-20ms Direct Protocol Layer", competitor: "80ms–160ms Spawned Browser Macro", winner: "elite" },
-    { feature: "Anti-Ban Technology", elite: "Humanization++ Bézier Physics & 0 Bans", competitor: "Basic Macro (Explicit EULA Ban Disclaimer)", winner: "elite" },
+    { feature: "Anti-Ban Technology", elite: "Humanization++ Bézier Physics & Humanization++", competitor: "Basic Macro (Explicit EULA Ban Disclaimer)", winner: "elite" },
     { feature: "Black-Market Coin Broker Link", elite: "Strict Zero Distribution Policy", competitor: "Built-in 'API Sell' Tool (15B+ Coins Sold)", winner: "elite" },
     { feature: "Proxy Requirements", elite: "Zero Proxies Required (Home Residential IP)", competitor: "Required Paid Proxies for 5+ Accounts (IP Royal)", winner: "elite" },
     { feature: "UI Architecture & Ergonomics", elite: "Docked Chrome Side Panel HUD", competitor: "Heavy Multi-Instance Windows Application", winner: "elite" },
     { feature: "System Resource Overhead", elite: "< 45MB RAM Total", competitor: "100MB Client + 150MB Per Chrome Process (2GB+)", winner: "elite" },
-    { feature: "AI SBC Solver Integration", elite: "Neural AI SBC Solver (Sub-500ms Solving)", competitor: "Basic Script Without Deep Club Pruning", winner: "elite" },
+    { feature: "AI SBC Solver (Beta) Integration", elite: "In Beta (Not Live Yet)", competitor: "Basic Script Without Deep Club Pruning", winner: "elite" },
     { feature: "Live Market Valuation & 5% Tax", elite: "Real-Time Futbin API with Auto Tax Calc", competitor: "Delayed Public Scraper Without Live Tax", winner: "elite" },
     { feature: "Multi-Filter Concurrent Scanning", elite: "15+ Target Filters & Ratings Simultaneously", competitor: "Static Sequential Account Search Lists", winner: "elite" },
     { feature: "Captcha Safeguard Strategy", elite: "Intelligent Circuit Breaker (Prevents Captchas)", competitor: "Risky Programmatic Automated Captcha Solver", winner: "elite" },
@@ -264,7 +264,7 @@ export const futHunterData: CompetitorData = {
     {
       question: "What is the fundamental difference between FUT Hunter and Elite FUT SNIPER?",
       answer:
-        "FUT Hunter is a Windows-based desktop application (.NET 4.7) built primarily for commercial coin-selling operations managing bulk account farms across proxies with built-in API coin liquidation. Elite FUT SNIPER is an isolated Google Chrome Side Panel extension engineered exclusively for personal club safety, operating at sub-20ms speeds with zero proxies, zero password sharing, and an integrated AI SBC solver.",
+        "FUT Hunter is a Windows-based desktop application (.NET 4.7) built primarily for commercial coin-selling operations managing bulk account farms across proxies with built-in API coin liquidation. Elite FUT SNIPER is an isolated Google Chrome Side Panel extension engineered exclusively for personal club safety, operating at sub-20ms speeds with zero proxies, zero password sharing, and an integrated AI SBC Solver (Beta).",
     },
     {
       question: "Why does FUT Hunter's 'API Sell' feature pose an extreme risk to personal accounts?",

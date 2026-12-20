@@ -29,9 +29,9 @@ export const remxData: CompetitorData = {
 
   elitePros: [
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated Neural AI SBC Solver that scans untradeables and auto-buys missing chemistry in sub-500ms",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Daily curated high-ROI sniping filters included 100% free within the single flat license",
-    "Humanization++ mode with mathematical Bézier physics and Gaussian jitter (0 bans across 14,000+ sessions)",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Clean Manifest V3 Chrome Side Panel HUD docking beside the Web App with zero DOM overlay clutter",
     "Generous 2-day free trial with instant activation and no credit card required",
     "Flat €19.90/year for full-season access covering both FC 27 and legacy FC 26",

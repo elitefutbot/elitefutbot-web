@@ -4,13 +4,15 @@ import { LayoutGrid, Zap, Calculator, BookOpen, ArrowRight, CheckCircle2, Shield
 
 export const metadata: Metadata = {
   title: {
-    absolute: "AI SBC Solver: Auto-Fill FC 27 SBCs in 3s | Elite FUT Bot",
+    absolute: "AI SBC Solver (Beta Waitlist) | Elite FUT Bot",
   },
-  description: "The ultimate AI SBC Solver for EA FC 27. Auto-fill any Squad Building Challenge in 3 seconds using untradeable club players. Start your 2-day free trial!",
+  description:
+    "Our FC 27 AI SBC Solver is currently in development (beta waitlist — not live yet). Join Discord for early beta updates or use our live Chrome Web Store sniping bot today.",
   alternates: { canonical: "https://www.elitefutbot.com/ai-sbc-solver" },
   openGraph: {
-    title: "AI SBC Solver: Auto-Fill FC 27 SBCs in 3s | Elite FUT Bot",
-    description: "Automate EA FC Squad Building Challenges in 1 click. Uses your untradeable club inventory first. 2-day free trial.",
+    title: "AI SBC Solver (Beta Waitlist) | Elite FUT Bot",
+    description:
+      "Upcoming FC 27 AI SBC Solver — currently in beta development and not live yet. Join Discord for beta waitlist updates.",
     url: "https://www.elitefutbot.com/ai-sbc-solver",
     siteName: "Elite FUT SNIPER",
     type: "website",
@@ -18,8 +20,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI SBC Solver: Auto-Fill FC 27 SBCs in 3s | Elite FUT Bot",
-    description: "Automate any EA FC SBC with 33/33 chemistry.",
+    title: "AI SBC Solver (Beta Waitlist) | Elite FUT Bot",
+    description: "Upcoming FC 27 AI SBC Solver — currently in beta development (not live yet).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   }
 };
@@ -92,12 +94,12 @@ const STATS = [
 
 const ENGINES = [
   {
-    href: "/sbc-solver",
+    href: "/",
     icon: LayoutGrid,
-    title: "SBC SOLUTIONS CATALOG",
-    sub: "Live Challenge Directory",
-    badge: "SOLUTIONS",
-    desc: "Browse every active FC 27 & FC 26 SBC, estimated coin costs, and preview cheapest AI solutions."
+    title: "LIVE FC 27 SNIPING BOT",
+    sub: "Available Now on Chrome Web Store",
+    badge: "LIVE NOW",
+    desc: "Auto-sniping, auto-bidding, multi-filter search, and 5% tax-aware relisting with a 2-day free trial."
   },
   {
     href: "https://discord.gg/Rkb9nF6WG6",
@@ -121,7 +123,7 @@ const ENGINES = [
     title: "SNIPING & SAFETY GUIDE",
     sub: "Anti-Detection Setup",
     badge: "GUIDE",
-    desc: "Learn humanized request delays and stealth configuration to keep your account 100% safe."
+    desc: "Learn humanized request delays and stealth configuration designed to reduce detection risk (all automation carries risk)."
   }
 ];
 
@@ -151,17 +153,19 @@ export default function AISBCSolverHubPage() {
           <div className="relative rounded-3xl p-8 sm:p-12 border border-primary/40 bg-gradient-to-br from-primary/10 via-card/80 to-card/90 backdrop-blur-xl shadow-[0_0_50px_rgba(204,255,0,0.15)] text-center space-y-6 overflow-hidden">
             <div className="absolute top-0 left-0 transform -translate-x-4 -translate-y-4 w-32 h-32 bg-primary/20 rounded-full blur-2xl pointer-events-none"></div>
 
-            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary text-dark font-black text-xs uppercase tracking-widest animate-pulse">
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400 text-dark font-black text-xs uppercase tracking-widest">
               <span className="w-2 h-2 rounded-full bg-dark"></span>
-              RELEASING SOON • FREE BETA PHASE
+              IN DEVELOPMENT • BETA WAITLIST (NOT LIVE YET)
             </div>
 
             <h1 className="text-4xl sm:text-6xl font-black font-headline tracking-tight uppercase max-w-4xl mx-auto leading-tight">
-              AI <span className="text-primary italic mr-3">SBC SOLVER</span> FOR FC 27 &amp; FC 26
+              AI <span className="text-primary italic mr-3">SBC SOLVER</span> (BETA WAITLIST)
             </h1>
 
             <p className="text-gray-300 text-base sm:text-lg max-w-2xl mx-auto font-medium leading-relaxed">
-              The world&apos;s most advanced AI Squad Building Challenge automation engine. Solves any SBC in 3 seconds using your club inventory to guarantee 33/33 chemistry.
+              Our AI Squad Building Challenge solver is currently in development and is <strong className="text-white">not yet released</strong>. Join our Discord waitlist for beta updates — or install our live{" "}
+              <Link href="/" className="text-primary hover:underline">EA FC 27 sniping bot</Link>{" "}
+              from the Chrome Web Store today.
             </p>
 
             {/* High-Impact CTA Box */}

@@ -94,7 +94,7 @@ export default function ComparisonHubClient() {
         {[
           { label: "Search Velocity", value: "< 20ms", sub: "vs 150–350ms cloud lag" },
           { label: "EA Password Risk", value: "0 Handover", sub: "100% local client sandbox" },
-          { label: "Anti-Ban Safety", value: "0 Bans", sub: "Humanization++ Bézier curves" },
+          { label: "Anti-Ban Pacing", value: "Human++", sub: "Bézier curves & Gaussian jitter" },
           { label: "FC 27 Ready", value: "Day-One", sub: "365-day forward compatibility" },
         ].map((stat) => (
           <div
@@ -224,7 +224,7 @@ export default function ComparisonHubClient() {
               <span>Anti-Ban Guarantee</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-white font-headline uppercase">
-              Why Elite FUT SNIPER Has 0 Bans vs All Competitors
+              How Humanization++ Reduces Detection Risk vs Cloud Bots
             </h2>
             <p className="text-gray-200 text-sm leading-relaxed font-normal">
               Most competitor tools either route requests through flagged cloud datacenter IP addresses or send repetitive, linear timing requests. Elite FUT SNIPER operates 100% locally on your personal residential IP with <strong className="text-white">Humanization++ mode</strong> — generating authentic Bézier mouse curve dynamics, randomized micro-jitter, and realistic human dwell times.

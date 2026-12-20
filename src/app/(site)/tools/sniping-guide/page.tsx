@@ -461,7 +461,7 @@ export default function SnipingGuidePage() {
                   { val: "+36% to +90%", label: "verified net ROI flips" },
                   { val: "6 Filter Presets", label: "ready to plug & play" },
                   { val: "5% EA Tax", label: "auto-calculated in every call" },
-                  { val: "14,000+", label: "0-ban bot sessions" },
+                  { val: "Human++", label: "risk-reduction pacing" },
                 ].map((s) => (
                   <div key={s.label} className="text-center">
                     <span className="font-black text-primary font-mono">{s.val}</span>{" "}
@@ -1220,7 +1220,7 @@ export default function SnipingGuidePage() {
             <div className="text-center mb-12">
               <SectionBadge text="Anti-Detection Safety Protocols" />
               <h2 id="safety-protocols" className="text-3xl sm:text-4xl font-black uppercase tracking-tight">
-                Zero Bans: <span className="text-primary">Safe FUT Sniping Bot &amp; Trading Rules</span>
+                Risk Reduction: <span className="text-primary">Safer FUT Sniping Bot &amp; Trading Rules</span>
               </h2>
               <p className="text-gray-400 mt-3 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
                 14,000+ Elite FUT SNIPER sessions completed with zero transfer market bans. Here&apos;s exactly why — and what you must never skip.
@@ -1334,7 +1334,7 @@ export default function SnipingGuidePage() {
               </Link>
             </div>
             <p className="text-xs text-gray-600">
-              No credit card required · Instant activation · 0 transfer market bans across 14,000+ sessions
+              No credit card required · Instant Chrome Web Store install · 2-day free trial
             </p>
           </section>
 

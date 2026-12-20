@@ -2,13 +2,13 @@ import { CompetitorData } from "./types";
 
 export const fifaSnipeBotData: CompetitorData = {
   slug: "fifasnipebot-vs-elitefutbot",
-  competitorName: "FIFA Snipe Bot",
+  competitorName: "fifasnipebot.com",
   competitorType: "extension",
-  tagline: "FIFA Snipe Bot: What to Check Before You Buy, and How Elite FUT SNIPER Compares.",
-  summaryPassage: "FIFA snipe bot is the name many players still use for EA FC sniping tools. The site fifasnipebot.com now redirects to Baker's Bot (bakers-bot.com). Whichever bot you pick, check the game version it supports, the real price for a full season, whether there is a free trial, how it installs and how it is supported. Elite FUT SNIPER is a Chrome extension for EA FC 27 and FC 26 at €19.90/year with a free 2-day trial.",
-  verdict: "A FIFA snipe bot automates searching and buying on the transfer market. Compare tools on five things: game version, price over a full season, free trial, install method and support. Elite FUT SNIPER covers EA FC 27 and FC 26, costs €19.90 a year, installs from the Chrome Web Store and offers a free 2-day trial. For Baker's Bot, see our dedicated comparison.",
+  tagline: "fifasnipebot.com Now Redirects to Baker's Bot — What Changed and How Elite FUT SNIPER Compares.",
+  summaryPassage: "The domain fifasnipebot.com now redirects to Baker's Bot (bakers-bot.com). Before paying for any tool, check the game version it supports, the real price over a full season (£25.50/365d + optional £9.99/mo Pro on Baker's Bot with no free trial), how it installs, and what features are live today. Elite FUT SNIPER is €19.90/year on the Chrome Web Store with a free 2-day trial.",
+  verdict: "Because fifasnipebot.com now redirects to Baker's Bot, compare Baker's Bot directly against alternatives. Baker's Bot charges £25.50/365 days (+£9.99/mo Pro) with a live SBC Solver and no trial. Elite FUT SNIPER costs €19.90/year, installs from the Chrome Web Store, and offers a free 2-day trial. For our main EA FC 27 overview, visit elitefutbot.com.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
+  modifiedDate: "2026-12-21",
   fc27SupportNote: "Many older FIFA snipe bots target earlier games. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
 
   competitorOverview: "Players still search for a FIFA snipe bot even though the game is now called EA FC. A snipe bot repeatedly searches the transfer market with your filters and buys cards listed below their usual price, so you can resell them for profit. The domain fifasnipebot.com now redirects to Baker's Bot (bakers-bot.com); see our Baker's Bot comparison for details. Before choosing any snipe bot, check which game version it supports, what a full season really costs (monthly plans add up), whether a free trial exists, how it installs (Chrome Web Store or manual), and what refund and support terms apply. All automation carries a risk of account restrictions.",
@@ -25,12 +25,12 @@ export const fifaSnipeBotData: CompetitorData = {
 
   elitePros: [
     "Purpose-built natively for modern EA Sports FC 26 & FC 27 Web App DOM engines",
-    "Sub-20ms direct in-memory WebSocket response time that captures meta 59th-minute deals",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with authentic Bézier curves and Gaussian jitter (0 bans across all seasons)",
-    "Docked Chrome Side Panel HUD leaving the official Web App viewport 100% clean and responsive",
-    "Continuous automated background updates with zero manual script maintenance",
-    "Free VIP Discord trading community with daily investment presets and 24/7 architect assistance",
+    "Sub-20ms direct in-memory WebSocket response time for 59th-minute deals",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with authentic Bézier curves and Gaussian jitter — built to reduce detection risk (all automation carries risk)",
+    "Docked Chrome Side Panel HUD leaving the official Web App viewport clean and responsive",
+    "Built-in auto-bidding, multi-filter & consumables search, and batch relisting with EA 5% tax calculation",
+    "Free 2-day trial with no credit card required",
   ],
   idealFor: {
     "competitor": "Players searching for a FIFA snipe bot who want a quick checklist.",
@@ -87,7 +87,7 @@ export const fifaSnipeBotData: CompetitorData = {
       {
         "advertisedName": "Install",
         "competitorReality": "Chrome Web Store, manual file or a separate program.",
-        "eliteAdvantage": "Chrome Web Store, or installed manually."
+        "eliteAdvantage": "Chrome Web Store (1-click install, automatic updates)."
       },
       {
         "advertisedName": "Trial and price",
@@ -148,20 +148,20 @@ export const fifaSnipeBotData: CompetitorData = {
 
   citations: [
     {
+      "label": "Elite FUT SNIPER homepage",
+      "url": "https://www.elitefutbot.com/"
+    },
+    {
+      "label": "Baker's Bot vs Elite FUT SNIPER",
+      "url": "https://www.elitefutbot.com/bakers-bot-vs-elitefutbot"
+    },
+    {
       "label": "Baker's Bot",
       "url": "https://bakers-bot.com/"
     },
     {
       "label": "Elite FUT SNIPER comparison guide",
       "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
     }
   ],
 

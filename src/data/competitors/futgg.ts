@@ -27,8 +27,8 @@ export const futGgData: CompetitorData = {
   elitePros: [
     "Active in-browser automation suite executing autonomous snipes in sub-20ms intervals",
     "Integrated real-time Futbin price feeds and 5% EA transfer tax deductions overlaid directly on cards",
-    "Neural AI SBC solver that evaluates club untradeables, solves chemistry in sub-500ms, and auto-buys in 1 click",
-    "Humanization++ mode with Gaussian micro-jitter and authentic Bézier cursor physics (0 bans across all seasons)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
     "Single flat €19.90/year license covering both FC 26 and FC 27 with day-one support",

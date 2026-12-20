@@ -20,7 +20,7 @@ export const arLocale: LocaleDictionary = {
     meta: {
       title: "بوت سنايب EA FC 27 FUT وأوتوبايير | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper هو #1 بوت سنايب EA FC 27 FUT Sniping Bot و FUT FIFA Snipe Bot وأوتوبايير ألتيميت تيم (متوافق مع FC 27). 0 حظر في سوق الانتقالات وتجربة مجانية.",
+        "Elite FUT Sniper هو بوت سنايب وأوتوبايير EA FC 27 FUT لتطبيق الويب. متاح مباشرة على Chrome Web Store مع تجربة مجانية لمدة يومين.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, بوت سنايب fc 27, اوتوبايير فيفا 27, تجارة كوينز fc 27, بوت شراء لاعبين تلقائي, روبوت سوق الانتقالات التيميت تيم, حل تحديات sbc, سكريبت سنايب فيفا, برنامج تجميع كوينز fc27",
       ogTitle: "بوت سنايب EA FC 27 FUT وأوتوبايير | Elite FUT Sniper",
@@ -99,19 +99,19 @@ export const arLocale: LocaleDictionary = {
           title: "محرك المزايدة التلقائية",
           description: "يضع مزايدات تنافسية تلقائياً على المزادات التي توشك على الانتهاء. اربح الكروت بأقل من قيمتها السوقية بسقوف صارمة.",
           iconName: "TrendingUp",
-          badge: "جديد v1.0.20",
+          badge: "جديد v1.0.23",
         },
         {
           title: "بحث متعدد الفلاتر",
           description: "نفّذ عدة عمليات بحث في وقت واحد: الدولة/الجنسية، النادي، الدوري، المركز، الجودة (ذهبي/فضي/برونزي)، الندرة (TOTW، العروض، الأيقونات)، التقييمات والمستهلكات.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "المستهلكات وأنماط التناغم",
           description: "صفِّ المستهلكات مباشرة (الصياد، الظل، تغيير المركز، العقود) أو كروت اللاعبين ذات أنماط التناغم المطبقة لتحقيق أرباح فورية.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "دقة التقييمات والندرة",
@@ -368,7 +368,7 @@ export const arLocale: LocaleDictionary = {
         },
         {
           q: "كيف أثبّته؟ وهل هو متوفر في Chrome Web Store؟",
-          a: "غير مدرج في Chrome Web Store. تنزّل ملف ZIP من لوحة حسابك، وتفعّل وضع المطور في Chrome، ثم تحمّله كإضافة غير مضغوطة. الدليل خطوة بخطوة على elitefutbot.com/install يستغرق حوالي دقيقتين.",
+          a: "نعم، Elite FUT SNIPER متوفر مباشرةً على متجر Chrome Web Store (تثبيت بنقرة واحدة مع تحديثات تلقائية). الدليل خطوة بخطوة على elitefutbot.com/install يستغرق نحو دقيقتين.",
         },
         {
           q: "هل ما زال من الممكن حظري؟",

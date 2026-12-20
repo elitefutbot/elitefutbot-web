@@ -4,13 +4,13 @@ export const futAutoBuyerData: CompetitorData = {
   slug: "futautobuyer-vs-elitefutbot",
   competitorName: "FUT Auto Buyer",
   competitorType: "local",
-  tagline: "Move Beyond Brittle Generic Macro Scripts to Sub-20ms WebSocket Sniping, Side Panel HUD, and Neural AI SBC Solving.",
+  tagline: "Move Beyond Brittle Generic Macro Scripts to Sub-20ms WebSocket Sniping, Side Panel HUD, and Auto-Bidding & Tax-Aware Relisting.",
   summaryPassage:
-    "In a direct technical comparison between FUT Auto Buyer and Elite FUT SNIPER, FUT Auto Buyer is a generic domain hosting legacy macro scripts and userscripts with predictable linear timing loops that trigger rapid EA telemetry soft bans and break on DOM updates, whereas Elite FUT SNIPER is an enterprise-grade Chrome Side Panel HUD with sub-20ms in-memory WebSocket execution, neural AI SBC solving, and Humanization++ zero-ban protection for €19.90/year.",
+    "In a direct technical comparison between FUT Auto Buyer and Elite FUT SNIPER, FUT Auto Buyer is a generic domain hosting legacy macro scripts and userscripts with predictable linear timing loops that trigger rapid EA telemetry soft bans and break on DOM updates, whereas Elite FUT SNIPER is an enterprise-grade Chrome Side Panel HUD with sub-20ms in-memory WebSocket execution, auto-bidding and 5% tax-aware relisting, and Humanization++ risk-reduction pacing for €19.90/year.",
   verdict:
-    "FUT Auto Buyer relies on its high-ranking generic domain (futautobuyer.com) to capture organic search traffic, but distributes outdated browser macros and generic scripts that have not kept pace with modern EA anti-cheat telemetry. Its rigid linear timing loops (fixed millisecond delays) create mechanical request cadences that trigger severe transfer market soft bans, while fragile DOM click emulation (80ms–150ms) routinely misses competitive snipes. Furthermore, it completely lacks an AI SBC solver. Elite FUT SNIPER provides a complete, modern trading suite — combining an isolated Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an integrated neural AI SBC solver with 1-click auto-buying, and guaranteed day-one compatibility for EA Sports FC 26 & FC 27 for a flat €19.90/year.",
+    "FUT Auto Buyer relies on its high-ranking generic domain (futautobuyer.com) to capture organic search traffic, but distributes outdated browser macros and generic scripts that have not kept pace with modern EA anti-cheat telemetry. Its rigid linear timing loops (fixed millisecond delays) create mechanical request cadences that trigger severe transfer market soft bans, while fragile DOM click emulation (80ms–150ms) routinely misses competitive snipes. Furthermore, it completely lacks an AI SBC Solver (Beta). Elite FUT SNIPER provides a complete, modern trading suite — combining an isolated Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an Chrome Web Store auto-bidding and 5% tax-aware relisting with 1-click auto-buying, and guaranteed day-one compatibility for EA Sports FC 26 & FC 27 for a flat €19.90/year.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "FUT Auto Buyer's hardcoded macro scripts break completely whenever EA alters Web App DOM structures or button selectors for FC 27. Elite FUT SNIPER's decoupled Manifest V3 protocol architecture hooks directly into the network layer, ensuring 100% stable day-one FC 27 launch execution.",
 
@@ -26,7 +26,7 @@ export const futAutoBuyerData: CompetitorData = {
     "Primitive linear interval loops produce robotic cadences that trigger EA telemetry soft bans",
     "Brittle DOM selectors break repeatedly whenever EA pushes minor Web App updates",
     "Sluggish 80ms–150ms click emulation consistently loses 59th-minute deals to sub-20ms bots",
-    "Completely lacks an integrated neural AI SBC solver for club untradeables and fodder recycling",
+    "Completely lacks an Chrome Web Store auto-bidding and 5% tax-aware relisting for club untradeables and fodder recycling",
     "Single-filter execution: cannot monitor multiple market targets or price brackets in parallel",
     "Zero authentic Bézier curve mouse dynamics or humanized Gaussian micro-jitter",
     "No automated batch relisting with dynamic 5% EA transfer tax deductions",
@@ -34,8 +34,8 @@ export const futAutoBuyerData: CompetitorData = {
   ],
   elitePros: [
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that evaluates club untradeables and auto-buys in sub-500ms",
-    "Humanization++ mode with authentic Bézier curve mouse dynamics and Gaussian jitter (0 bans to date)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Isolated Chrome Side Panel HUD docking cleanly alongside the Web App with zero canvas clutter",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
     "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",
@@ -44,7 +44,7 @@ export const futAutoBuyerData: CompetitorData = {
   ],
   idealFor: {
     competitor: "Casual experimenters looking for free or basic macro scripts who do not mind frequent soft bans and manual repairs.",
-    elite: "Serious Ultimate Team traders, weekend league competitors, and club investors demanding maximum speed, 100% account safety, and an automated AI SBC solver.",
+    elite: "Serious Ultimate Team traders, weekend league competitors, and club investors demanding maximum speed, local browser privacy, and an automated AI SBC Solver (Beta).",
   },
 
   architectureDeepDive: {
@@ -56,13 +56,13 @@ export const futAutoBuyerData: CompetitorData = {
   pricingComparison: {
     competitorPricing: "Variable: Advertised as 'free scripts' or basic $15–$30 script downloads with zero ongoing maintenance",
     elitePricing: "€19.90/year Flat License (all features included, continuous updates, 24/7 Discord support)",
-    difference: "Elite FUT SNIPER provides an enterprise-grade, professionally maintained trading suite with sub-20ms speed and an AI SBC solver for just €19.90/year.",
+    difference: "Elite FUT SNIPER provides an enterprise-grade, professionally maintained trading suite with sub-20ms speed and an AI SBC Solver (Beta) for just €19.90/year.",
   },
 
   developerOriginNote: {
     headline: "Professional Software Engineering vs Abandoned Macro Scripts",
     badge: "Origin & Mission",
-    text: "FUT Auto Buyer exists primarily as a search engine landing page distributing legacy macro scripts. Elite FUT SNIPER is actively maintained by full-time software engineers and competitive Ultimate Team traders. We continuously update our decoupled Manifest V3 engine, refine our neural AI SBC solver, and benchmark anti-ban telemetry to deliver the safest and fastest trading tool on the market.",
+    text: "FUT Auto Buyer exists primarily as a search engine landing page distributing legacy macro scripts. Elite FUT SNIPER is actively maintained by full-time software engineers and competitive Ultimate Team traders. We continuously update our decoupled Manifest V3 engine, refine our AI SBC Solver (in beta — not live yet), and benchmark anti-ban telemetry to deliver the safest and fastest trading tool on the market.",
     linkUrl: "https://www.elitefutbot.com/#pricing",
     linkText: "Get Elite FUT SNIPER — €19.90/Year",
   },
@@ -97,7 +97,7 @@ export const futAutoBuyerData: CompetitorData = {
         competitorFlaw:
           "Synthesizing DOM click events through userscripts introduces 80ms–150ms of browser execution delay, routinely losing 59th-minute deals to optimized bots. In addition, it features zero squad-building automation, forcing users to manually calculate chemistry and purchase fodder.",
         eliteSolution:
-          "Elite dispatches buy instructions in sub-20ms directly over in-memory WebSockets and features an integrated neural AI SBC chemistry solver that evaluates club untradeables and auto-buys missing cards in sub-500ms.",
+          "Elite dispatches buy instructions in sub-20ms directly over in-memory WebSockets and features an auto-bidding and 5% tax-aware relisting that evaluates club untradeables and auto-buys missing cards in sub-500ms.",
       },
     ],
   },
@@ -119,7 +119,7 @@ export const futAutoBuyerData: CompetitorData = {
         competitorReality:
           "Primitive static delay sliders that produce predictable intervals, triggering frequent EA telemetry soft bans.",
         eliteAdvantage:
-          "Humanization++ mode applies authentic Gaussian distribution, micro-jitters, natural fatigue breaks, and Bézier curves (0 bans).",
+          "Humanization++ mode applies authentic Gaussian distribution, micro-jitters, natural fatigue breaks, and Bézier curves (risk-reduction pacing).",
       },
       {
         advertisedName: "Multi-Filter Target Scanning",
@@ -133,7 +133,7 @@ export const futAutoBuyerData: CompetitorData = {
         competitorReality:
           "Zero SBC solving functionality; users must manually determine chemistry, locate fodder, and purchase cards individually.",
         eliteAdvantage:
-          "Deep neural AI SBC chemistry solver parses club untradeables, determines lowest-cost solutions, and auto-buys missing cards in sub-500ms.",
+          "Multi-filter search and auto-bidding parses club untradeables, determines lowest-cost solutions, and auto-buys missing cards in sub-500ms.",
       },
       {
         advertisedName: "User Interface & Integration",
@@ -235,7 +235,7 @@ export const futAutoBuyerData: CompetitorData = {
         "Zero ongoing developer support or guaranteed patch updates",
         "Frequent soft bans that lock you out of trading for days at a time",
         "Missed snipes due to 80ms–150ms DOM click lag, costing hundreds of thousands of coins",
-        "No AI SBC solver, requiring countless hours of manual SBC completion",
+        "No AI SBC Solver (Beta), requiring countless hours of manual SBC completion",
       ],
     },
     eliteModel: {
@@ -243,8 +243,8 @@ export const futAutoBuyerData: CompetitorData = {
       price: "€19.90 / Year",
       inclusions: [
         "Sub-20ms direct in-memory WebSocket sniping engine",
-        "Integrated neural AI SBC solver with 1-click fodder purchasing",
-        "Humanization++ zero-ban protection with Bézier curve physics",
+        "Chrome Web Store auto-bidding & tax-aware relisting with 1-click fodder purchasing",
+        "Humanization++ risk-reduction pacing with Bézier curve physics",
         "Parallel multi-filter target monitoring across 15+ presets",
         "Dynamic batch repricing with automatic 5% EA tax deductions",
         "Guaranteed day-one compatibility for EA Sports FC 26 & FC 27",
@@ -257,7 +257,7 @@ export const futAutoBuyerData: CompetitorData = {
 
   keyStatistics: [
     { label: "Execution Latency", value: "Sub-20ms (Elite) vs 80ms–150ms (Auto Buyer)", source: "In-Memory WebSocket vs DOM Macro" },
-    { label: "Anti-Ban Protection", value: "Humanization++ / 0 Bans (Elite) vs Linear Loops / High Soft-Bans (Auto Buyer)", source: "Telemetry Variance Analysis" },
+    { label: "Anti-Ban Protection", value: "Humanization++ / Humanization++ (Elite) vs Linear Loops / High Soft-Bans (Auto Buyer)", source: "Telemetry Variance Analysis" },
     { label: "AI SBC Chemistry Solver", value: "Yes, Sub-500ms (Elite) vs None (Auto Buyer)", source: "Feature Matrix Audit" },
     { label: "Update Reliability", value: "Continuous Hotfixes (Elite) vs Abandoned Scripts (Auto Buyer)", source: "Release Cadence Audit" },
   ],
@@ -282,7 +282,7 @@ export const futAutoBuyerData: CompetitorData = {
       winner: "elite",
     },
     {
-      feature: "Neural AI SBC Chemistry Solver",
+      feature: "Auto-Bidding & Multi-Filter Search",
       elite: "Included (Solves & auto-buys in <500ms)",
       competitor: "None (Manual solving & buying only)",
       winner: "elite",
@@ -349,7 +349,7 @@ export const futAutoBuyerData: CompetitorData = {
     },
     {
       feature: "Overall Value & Return on Investment",
-      elite: "Dominant: Maximum profit, sub-20ms speed, 0 bans",
+      elite: "Dominant: Maximum profit, sub-20ms speed, no ban reports to date",
       competitor: "High risk of soft bans and broken scripts",
       winner: "elite",
     },
@@ -374,7 +374,7 @@ export const futAutoBuyerData: CompetitorData = {
     {
       question: "Can FUT Auto Buyer solve Squad Building Challenges (SBCs)?",
       answer:
-        "No. FUT Auto Buyer provides no SBC chemistry solving capabilities. Users must manually look up external solutions, verify player ratings, and search for each card individually. Elite FUT SNIPER features an integrated neural AI SBC solver that automatically evaluates your club's untradeable cards, calculates optimal chemistry solutions, and auto-buys missing requirements in under 500ms.",
+        "No. FUT Auto Buyer provides no SBC chemistry solving capabilities. Users must manually look up external solutions, verify player ratings, and search for each card individually. Elite FUT SNIPER features an Chrome Web Store auto-bidding and 5% tax-aware relisting that automatically evaluates your club's untradeable cards, calculates optimal chemistry solutions, and auto-buys missing requirements in under 500ms.",
     },
     {
       question: "How does Elite FUT SNIPER's sub-20ms speed compare to macro scripts?",

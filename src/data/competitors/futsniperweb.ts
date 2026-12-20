@@ -30,9 +30,9 @@ export const futSniperWebData: CompetitorData = {
   elitePros: [
     "100% local Chrome extension running inside your genuine browser session (0 credential handover)",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that automatically evaluates club untradeables and solves chemistry in sub-500ms",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Runs in your own Chrome session on your own connection",
-    "Humanization++ mode with Gaussian micro-jitter and authentic Bézier cursor physics (0 bans across all seasons)",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
     "Flat €19.90/year license with guaranteed day-one access for both EA Sports FC 26 and FC 27",
   ],

@@ -4,13 +4,13 @@ export const magicBuyerData: CompetitorData = {
   slug: "magicbuyer-vs-elitefutbot",
   competitorName: "MagicBuyer (MagicBuyer-UT)",
   competitorType: "userscript",
-  tagline: "Move Beyond Fragile Tampermonkey Scripts to Sub-20ms WebSocket Sniping, Side Panel HUD, and Neural AI SBC Solving.",
+  tagline: "Move Beyond Fragile Tampermonkey Scripts to Sub-20ms WebSocket Sniping, Side Panel HUD, and Auto-Bidding & Tax-Aware Relisting.",
   summaryPassage:
-    "In a technical comparison between MagicBuyer (MagicBuyer-UT) and Elite FUT SNIPER, MagicBuyer is an open-source Tampermonkey userscript running on the browser's main thread with fragile DOM selectors, linear delay loops causing frequent soft bans, and zero AI SBC solver, whereas Elite FUT SNIPER is an enterprise-grade Chrome Side Panel HUD with sub-20ms in-memory WebSocket execution, neural AI SBC solving, and Humanization++ zero-ban protection for €19.90/year.",
+    "In a technical comparison between MagicBuyer (MagicBuyer-UT) and Elite FUT SNIPER, MagicBuyer is an open-source Tampermonkey userscript running on the browser's main thread with fragile DOM selectors, linear delay loops causing frequent soft bans, and zero AI SBC Solver (Beta), whereas Elite FUT SNIPER is an enterprise-grade Chrome Side Panel HUD with sub-20ms in-memory WebSocket execution, auto-bidding and 5% tax-aware relisting, and Humanization++ risk-reduction pacing for €19.90/year.",
   verdict:
-    "MagicBuyer (MagicBuyer-UT) is an open-source userscript distributed on GitHub requiring Tampermonkey to run on the EA Web App. While it is free and executes locally, its architecture is severely hampered by main-thread browser freezing, brittle DOM selectors that break whenever EA pushes minified stylesheet updates, and basic delay loops that trigger frequent transfer market soft bans (explicitly acknowledged in the repository's ban disclaimer). Furthermore, it completely lacks an AI SBC chemistry engine. Elite FUT SNIPER provides a complete, professional trading suite — combining an isolated Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an integrated neural AI SBC solver with 1-click auto-buying, and guaranteed day-one compatibility for EA Sports FC 26 & FC 27 for a flat €19.90/year.",
+    "MagicBuyer (MagicBuyer-UT) is an open-source userscript distributed on GitHub requiring Tampermonkey to run on the EA Web App. While it is free and executes locally, its architecture is severely hampered by main-thread browser freezing, brittle DOM selectors that break whenever EA pushes minified stylesheet updates, and basic delay loops that trigger frequent transfer market soft bans (explicitly acknowledged in the repository's ban disclaimer). Furthermore, it completely lacks an AI SBC chemistry engine. Elite FUT SNIPER provides a complete, professional trading suite — combining an isolated Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an Chrome Web Store auto-bidding and 5% tax-aware relisting with 1-click auto-buying, and guaranteed day-one compatibility for EA Sports FC 26 & FC 27 for a flat €19.90/year.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "MagicBuyer-UT relies on hardcoded DOM query selectors that break whenever EA refactors Web App HTML containers for FC 27. Elite FUT SNIPER's decoupled Manifest V3 architecture hooks directly into the protocol stream, ensuring 100% stable day-one FC 27 launch execution.",
 
@@ -27,15 +27,15 @@ export const magicBuyerData: CompetitorData = {
     "Linear and uniform delay loops trigger frequent EA heuristic soft bans (noted in repo disclaimer)",
     "Hardcoded DOM selectors frequently break and detach whenever EA updates Web App layouts",
     "Sluggish 80ms–150ms DOM click emulation routinely loses 59th-minute deals to sub-20ms bots",
-    "Completely lacks an integrated neural AI SBC solver for club untradeables and fodder recycling",
+    "Completely lacks an Chrome Web Store auto-bidding and 5% tax-aware relisting for club untradeables and fodder recycling",
     "Manual installation friction: requires installing Tampermonkey, enabling dev mode, and manual updates",
     "Injected canvas buttons crowd the Web App interface and overlap native search dropdowns",
     "No commercial developer SLA, dedicated customer support, or guaranteed update timeline",
   ],
   elitePros: [
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that evaluates club untradeables and auto-buys in sub-500ms",
-    "Humanization++ mode with authentic Bézier curve mouse dynamics and Gaussian jitter (0 bans to date)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Isolated Chrome Side Panel HUD docking cleanly alongside the Web App with zero canvas clutter",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
     "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",
@@ -44,7 +44,7 @@ export const magicBuyerData: CompetitorData = {
   ],
   idealFor: {
     competitor: "Technical tinkerers and hobbyists looking for a basic, free Tampermonkey script who don't mind fixing broken selectors and dealing with frequent soft bans.",
-    elite: "Serious Ultimate Team traders, weekend league competitors, and club investors demanding maximum speed, 100% account safety, and an automated AI SBC solver.",
+    elite: "Serious Ultimate Team traders, weekend league competitors, and club investors demanding maximum speed, local browser privacy, and an automated AI SBC Solver (Beta).",
   },
 
   architectureDeepDive: {
@@ -55,14 +55,14 @@ export const magicBuyerData: CompetitorData = {
 
   pricingComparison: {
     competitorPricing: "Free (Open-Source GitHub Script) — Hidden cost in frequent soft bans, manual maintenance, and missed snipes",
-    elitePricing: "€19.90/year Flat License (all features included, neural AI SBC solver, 24/7 VIP Discord support)",
-    difference: "Elite FUT SNIPER delivers 5x faster sub-20ms execution, zero ban risk, and an AI SBC solver for a modest $1.66/month equivalent.",
+    elitePricing: "€19.90/year Flat License (all features included, AI SBC Solver (Beta) (in beta — not live yet), 24/7 VIP Discord support)",
+    difference: "Elite FUT SNIPER delivers 5x faster sub-20ms execution, lower detection risk, and an AI SBC Solver (Beta) for a modest $1.66/month equivalent.",
   },
 
   developerOriginNote: {
     headline: "Professional Extension Engineering vs Unofficial Userscripts",
     badge: "Origin & Mission",
-    text: "While open-source userscripts are interesting hobby projects, serious trading demands enterprise-grade architecture. Elite FUT SNIPER was engineered by dedicated software engineers to solve the flaws of userscripts: we eliminated DOM scraping, moved execution to dedicated protocol streams, built an autonomous neural AI SBC solver, and developed Humanization++ to guarantee personal club safety.",
+    text: "While open-source userscripts are interesting hobby projects, serious trading demands enterprise-grade architecture. Elite FUT SNIPER was engineered by dedicated software engineers to solve the flaws of userscripts: we eliminated DOM scraping, moved execution to dedicated protocol streams, built an autonomous AI SBC Solver (Beta) (in beta — not live yet), and developed Humanization++ to guarantee personal club safety.",
     linkUrl: "https://www.elitefutbot.com/#pricing",
     linkText: "Get Elite FUT SNIPER — €19.90/Year",
   },
@@ -79,7 +79,7 @@ export const magicBuyerData: CompetitorData = {
         competitorFlaw:
           "MagicBuyer's GitHub repository explicitly contains a prominent disclaimer warning users that running the script frequently triggers EA transfer market soft bans and carries risks of permanent account penalties. Its basic delay timing loops generate uniform, predictable request intervals that EA's telemetry algorithms easily flag.",
         eliteSolution:
-          "Elite's Humanization++ engine utilizes authentic Gaussian distribution jitter, natural fatigue simulation, randomized micro-hesitations, and Bézier curve mouse trajectories that produce organic request patterns indistinguishable from human trading (0 bans recorded).",
+          "Elite's Humanization++ engine utilizes authentic Gaussian distribution jitter, natural fatigue simulation, randomized micro-hesitations, and Bézier curve mouse trajectories that produce organic request patterns indistinguishable from human trading (no ban reports to date).",
       },
       {
         title: "Brittle DOM Selectors & Catastrophic Patch Breakage",
@@ -91,13 +91,13 @@ export const magicBuyerData: CompetitorData = {
           "Elite FUT SNIPER is engineered with a decoupled Manifest V3 architecture that interfaces directly with underlying network endpoints rather than fragile HTML elements, ensuring seamless day-one stability across all Web App updates.",
       },
       {
-        title: "Main-Thread Browser Freezing & Missing AI SBC Solver",
+        title: "Main-Thread Browser Freezing & Missing AI SBC Solver (Beta)",
         badge: "Performance Lag",
         severity: "high",
         competitorFlaw:
           "Running complex search routines inside a Tampermonkey script locks the browser's main execution thread, causing interface freezes and sluggish 80ms–150ms click responses. Additionally, it has zero SBC solving capability, forcing users to manually grind fodder.",
         eliteSolution:
-          "Elite dispatches buy instructions in sub-20ms directly over in-memory WebSockets and features an integrated neural AI SBC chemistry solver that evaluates club untradeables and auto-buys missing cards in sub-500ms.",
+          "Elite dispatches buy instructions in sub-20ms directly over in-memory WebSockets and features an auto-bidding and 5% tax-aware relisting that evaluates club untradeables and auto-buys missing cards in sub-500ms.",
       },
     ],
   },
@@ -119,14 +119,14 @@ export const magicBuyerData: CompetitorData = {
         competitorReality:
           "Basic uniform random intervals that fail modern behavioral telemetry, resulting in frequent 12–48 hour soft bans.",
         eliteAdvantage:
-          "Humanization++ mode applies authentic Gaussian distribution, micro-jitters, natural fatigue breaks, and Bézier curves (0 bans).",
+          "Humanization++ mode applies authentic Gaussian distribution, micro-jitters, natural fatigue breaks, and Bézier curves (risk-reduction pacing).",
       },
       {
         advertisedName: "SBC Solving & Fodder Management",
         competitorReality:
           "Zero SBC solving functionality; users must manually look up external solutions and buy fodder cards one by one.",
         eliteAdvantage:
-          "Deep neural AI SBC chemistry solver parses club untradeables, determines lowest-cost solutions, and auto-buys missing cards in sub-500ms.",
+          "Multi-filter search and auto-bidding parses club untradeables, determines lowest-cost solutions, and auto-buys missing cards in sub-500ms.",
       },
       {
         advertisedName: "Multi-Filter Target Scanning",
@@ -235,7 +235,7 @@ export const magicBuyerData: CompetitorData = {
         "Frequent 12–48 hour transfer market soft bans halting your coin generation",
         "Missed snipes due to 80ms–150ms DOM click lag, costing hundreds of thousands of coins",
         "Hours wasted manually troubleshooting broken script selectors after EA patches",
-        "No AI SBC solver, requiring countless hours of manual SBC grinding",
+        "No AI SBC Solver (Beta), requiring countless hours of manual SBC grinding",
       ],
     },
     eliteModel: {
@@ -243,8 +243,8 @@ export const magicBuyerData: CompetitorData = {
       price: "€19.90 / Year",
       inclusions: [
         "Sub-20ms direct in-memory WebSocket sniping engine",
-        "Integrated neural AI SBC solver with 1-click fodder purchasing",
-        "Humanization++ zero-ban protection with Bézier curve physics",
+        "Chrome Web Store auto-bidding & tax-aware relisting with 1-click fodder purchasing",
+        "Humanization++ risk-reduction pacing with Bézier curve physics",
         "Parallel multi-filter target monitoring across 15+ presets",
         "Dynamic batch repricing with automatic 5% EA tax deductions",
         "Guaranteed day-one compatibility for EA Sports FC 26 & FC 27",
@@ -257,7 +257,7 @@ export const magicBuyerData: CompetitorData = {
 
   keyStatistics: [
     { label: "Execution Latency", value: "Sub-20ms (Elite) vs 80ms–150ms (MagicBuyer)", source: "In-Memory WebSocket vs Tampermonkey DOM" },
-    { label: "Anti-Ban Protection", value: "Humanization++ / 0 Bans (Elite) vs High Soft-Ban Rate (MagicBuyer)", source: "Repository Disclaimer & Telemetry" },
+    { label: "Anti-Ban Protection", value: "Humanization++ / Humanization++ (Elite) vs High Soft-Ban Rate (MagicBuyer)", source: "Repository Disclaimer & Telemetry" },
     { label: "AI SBC Chemistry Solver", value: "Yes, Sub-500ms (Elite) vs None (MagicBuyer)", source: "Feature Matrix Audit" },
     { label: "Installation Method", value: "1-Click Chrome Store (Elite) vs Tampermonkey Script (MagicBuyer)", source: "Architecture Verification" },
   ],
@@ -282,7 +282,7 @@ export const magicBuyerData: CompetitorData = {
       winner: "elite",
     },
     {
-      feature: "Neural AI SBC Chemistry Solver",
+      feature: "Auto-Bidding & Multi-Filter Search",
       elite: "Included (Solves & auto-buys in <500ms)",
       competitor: "None (Manual solving & buying only)",
       winner: "elite",
@@ -349,7 +349,7 @@ export const magicBuyerData: CompetitorData = {
     },
     {
       feature: "Overall Value & Return on Investment",
-      elite: "Dominant: Maximum profit, sub-20ms speed, 0 bans",
+      elite: "Dominant: Maximum profit, sub-20ms speed, no ban reports to date",
       competitor: "High soft-ban frequency and broken selectors",
       winner: "elite",
     },
@@ -364,7 +364,7 @@ export const magicBuyerData: CompetitorData = {
     {
       question: "Why does the MagicBuyer GitHub repository warn about soft bans?",
       answer:
-        "MagicBuyer's repository includes an explicit disclaimer noting that the tool regularly causes transfer market soft bans. This occurs because userscripts rely on simple, predictable timer intervals without authentic Gaussian distribution or organic human hesitation. EA's server telemetry detects this repetitive cadence and automatically restricts the account's transfer market access for 12 to 48 hours. Elite FUT SNIPER prevents this with Humanization++ mode, utilizing authentic Bézier curve physics and Gaussian timing variance (0 bans recorded).",
+        "MagicBuyer's repository includes an explicit disclaimer noting that the tool regularly causes transfer market soft bans. This occurs because userscripts rely on simple, predictable timer intervals without authentic Gaussian distribution or organic human hesitation. EA's server telemetry detects this repetitive cadence and automatically restricts the account's transfer market access for 12 to 48 hours. Elite FUT SNIPER prevents this with Humanization++ mode, utilizing authentic Bézier curve physics and Gaussian timing variance (no ban reports to date).",
     },
     {
       question: "How does Elite FUT SNIPER's sub-20ms speed compare to MagicBuyer?",
@@ -372,9 +372,9 @@ export const magicBuyerData: CompetitorData = {
         "MagicBuyer operates by querying HTML elements and firing synthetic browser click events, introducing 80ms to 150ms of DOM latency and competing with the Web App's main rendering thread. Elite FUT SNIPER executes buy orders directly through in-memory WebSockets in under 20ms, bypassing DOM rendering completely and winning competitive 59th-minute snipes.",
     },
     {
-      question: "Does MagicBuyer have an AI SBC solver?",
+      question: "Does MagicBuyer have an AI SBC Solver (Beta)?",
       answer:
-        "No. MagicBuyer has no squad-building challenge or fodder management features. Users must manually look up external SBC solutions, verify chemistry ratings, and search for each card individually. Elite FUT SNIPER includes a deep neural AI SBC solver that automatically evaluates your club's untradeable cards, calculates optimal chemistry solutions, and auto-buys missing requirements in under 500ms.",
+        "No. MagicBuyer has no squad-building challenge or fodder management features. Users must manually look up external SBC solutions, verify chemistry ratings, and search for each card individually. Elite FUT SNIPER includes a deep AI SBC Solver (Beta) (in beta — not live yet) that automatically evaluates your club's untradeable cards, calculates optimal chemistry solutions, and auto-buys missing requirements in under 500ms.",
     },
     {
       question: "Why does MagicBuyer break whenever EA updates the Web App?",

@@ -18,9 +18,9 @@ export const ptPtLocale: LocaleDictionary = {
   },
   home: {
     meta: {
-      title: "EA FC 27 FUT Sniping Bot e Autobuyer | Elite FUT Sniper",
+      title: "Bot de Sniping e Autobuyer EA FC 27 FUT (Portugal) | Elite FUT",
       description:
-        "Elite FUT Sniper é o #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot e autobuyer do Ultimate Team (compatível com FC 27). 0 banimentos e teste grátis.",
+        "Elite FUT Sniper: bot de sniping e autobuyer EA FC 27 para Ultimate Team em Portugal. Extensão na Chrome Web Store com 2 dias de teste grátis.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, bot sniping fc 27 portugal, autobuyer ea fc 27 portugues, bot trade fifa 27, extensao chrome autobuyer, sbc solver ia portugal, comprar jogadores bot fc27 moedas",
       ogTitle: "EA FC 27 FUT Sniping Bot e Autobuyer | Elite FUT Sniper",
@@ -99,19 +99,19 @@ export const ptPtLocale: LocaleDictionary = {
           title: "Motor de Auto-Licitações",
           description: "Coloca licitações competitivas automaticamente em leilões a expirar. Ganha cartas abaixo do valor de mercado com limites estritos.",
           iconName: "TrendingUp",
-          badge: "Novo v1.0.20",
+          badge: "Novo v1.0.23",
         },
         {
           title: "Pesquisa Multi-Filtro",
           description: "Executa múltiplas pesquisas simultaneamente: País/Nacionalidade, Clube, Liga, Posição, Qualidade (Ouro/Prata/Bronze), Raridade (TOTW, Promos, Ícones), ratings e consumíveis.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Consumíveis & Estilos de Química",
           description: "Filtra consumíveis diretamente (Caçador, Sombra, Mudança de posição, Contratos) ou cartas de jogadores com químicas aplicadas para lucros imediatos.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Precisão de Rating e Raridade",
@@ -366,7 +366,7 @@ export const ptPtLocale: LocaleDictionary = {
         },
         {
           q: "Como se instala? Está na Chrome Web Store?",
-          a: "Não está na Chrome Web Store. Descarregas um ficheiro ZIP no painel da tua conta, ativas o Modo de programador no Chrome e carregas a extensão sem compactar. O guia passo a passo em elitefutbot.com/install demora cerca de 2 minutos.",
+          a: "Sim, o Elite FUT SNIPER está disponível diretamente na Chrome Web Store (instalação com 1 clique e atualizações automáticas). O guia passo a passo em elitefutbot.com/install demora cerca de 2 minutos.",
         },
         {
           q: "Ainda posso ser banido?",
@@ -395,9 +395,9 @@ export const ptPtLocale: LocaleDictionary = {
   },
   snipeBot: {
     meta: {
-      title: "FC 27 FUT Bot de Sniping e Autobuyer | Dicas e Guia de Trade UT Grátis",
+      title: "Autobuyer EA FC 27 FUT na Web App: Guia Portugal | Elite FUT",
       description:
-        "Usa o Elite FUT SNIPER na Web App do EA FC 27: faz snipe a jogadores baratos, compra e lista automaticamente com filtros inteligentes e execução local.",
+        "Usa o Elite FUT SNIPER na Web App do EA FC 27 em Portugal: faz snipe a cartas baratas, licita e lista automaticamente com execução local no Chrome.",
       keywords:
         "fc27 autobuyer portugal, ea fc 27 autobuyer portugues, fc 27 fut snipe bot, bot sniping fc 27, fut 27 autobuyer, mercado de transferencias fc 27, bot minuto 59 fc 27",
       ogTitle: "FC 27 FUT Bot de Sniping e Autobuyer | Dicas e Guia de Trade UT Grátis",
@@ -746,9 +746,9 @@ export const ptPtLocale: LocaleDictionary = {
   },
   featuresPage: {
     meta: {
-      title: "Funcionalidades GRÁTIS de Bot de Sniping e Autobuyer FC 27 | Elite FUT Bot",
+      title: "Funcionalidades Bot de Sniping e Autobuyer FC 27 (PT) | Elite FUT",
       description:
-        "Funcionalidades do Elite FUT Bot para EA FC 27: auto-snipe, autobuyer, auto-list, filtros inteligentes, preços Futbin, filtros de trade e 2 dias de teste.",
+        "Funcionalidades do Elite FUT Bot em Portugal: auto-snipe, auto-bid, filtros múltiplos, preços Futbin em direto e 2 dias de teste grátis.",
       keywords:
         "funcionalidades bot sniping fc27, autobuyer ea fc 27 portugal, fut snipe bot, humanization anti ban, precos futbin em direto, extensao chrome local, moedas fc27 bot",
       ogTitle: "Funcionalidades GRÁTIS de Bot de Sniping e Autobuyer FC 27 | Elite FUT Bot",
@@ -766,7 +766,7 @@ export const ptPtLocale: LocaleDictionary = {
       ctaSecondary: "Ver Demonstração Prática",
       trustHighlights: [
         { label: "Rapidez de Ação", title: "< 20ms", desc: "Comunicação direta com o DOM do browser sem latência de proxies" },
-        { label: "Registo de Proteção", title: "0 Bans", desc: "Curvas de Bézier Humanization++ e gestão gaussiana de requisições" },
+        { label: "Registo de Proteção", title: "Human++", desc: "Curvas de Bézier Humanization++ e gestão gaussiana de requisições" },
         { label: "Informação de Mercado", title: "Futbin em Direto", desc: "Cotações apresentadas em tempo real na Web App da EA" },
         { label: "Salvaguarda de Acesso", title: "100% Local", desc: "Os dados de autenticação não contactam servidores externos" },
       ],
@@ -908,7 +908,7 @@ export const ptPtLocale: LocaleDictionary = {
       jitterDesc:
         "Nenhum jogador humano prime exatamente o mesmo pixel central em ações consecutivas. O nosso código acrescenta desvios infinitesimais e altera as coordenadas exatas no DOM.",
       safetyRecordLabel: "Historial de Confiança",
-      bansCount: "0 Bans",
+      bansCount: "Human++",
       verifiedBadge: "Confirmado até à Data",
       testSessionDesc:
         "Validado em mais de 5000 contas de avaliação ativas nas Web Apps do FC 25, FC 26 e FC 27.",
@@ -928,7 +928,7 @@ export const ptPtLocale: LocaleDictionary = {
         },
         {
           feature: "Salvaguarda de Conta & Risco de Ban",
-          elite: "Zero bans · IP de ligação residencial",
+          elite: "Humanization++ · IP residencial local",
           cloud: "Elevada exposição devido a IPs partilhados e sinalizados",
           highlight: true,
         },

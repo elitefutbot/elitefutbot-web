@@ -25,11 +25,10 @@ interface SitemapEntry {
  * locale registry below (TRANSLATED_SUBPATHS x ACTIVE_LOCALES).
  *
  * After adding a page here, run `npm run sitemap:lastmod` so it gets a date.
- * /volt-velocity is intentionally excluded: it is noindex, and a noindex URL
- * in a sitemap sends Google conflicting signals.
+ * /volt-velocity and /sbc-solver are intentionally excluded: they are noindex,
+ * and a noindex URL in a sitemap sends Google conflicting signals.
  */
 const STATIC_PATHS = [
-  "/sbc-solver",
   "/ai-sbc-solver",
   "/tools/tax-calculator",
   "/tools/sniping-guide",

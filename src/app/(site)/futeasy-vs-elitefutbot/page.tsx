@@ -7,7 +7,7 @@ export const metadata: Metadata = {
     absolute: "FutEasy vs Elite FUT SNIPER: 2026 Review & Comparison",
   },
   description:
-    "FutEasy vs Elite FUT SNIPER review: compare Russian userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, and neural AI SBC solving.",
+    "FutEasy vs Elite FUT SNIPER review: compare userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, auto-bidding, and Chrome Web Store install.",
   keywords: [
     "futeasy",
     "futeasy review",
@@ -17,13 +17,12 @@ export const metadata: Metadata = {
     "ea fc 27 web app shortcuts",
     "fut 27 grinding bot",
     "best ea fc autobuyer 2026",
-    "ai sbc solver extension",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futeasy-vs-elitefutbot" },
   openGraph: {
     title: "FutEasy vs Elite FUT SNIPER: 2026 Review & Comparison",
     description:
-      "FutEasy vs Elite FUT SNIPER review: compare Russian userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, and neural AI SBC solving.",
+      "FutEasy vs Elite FUT SNIPER review: compare userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, auto-bidding, and Chrome Web Store install.",
     url: "https://www.elitefutbot.com/futeasy-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -33,7 +32,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "FutEasy vs Elite FUT SNIPER: 2026 Review & Comparison",
     description:
-      "FutEasy vs Elite FUT SNIPER review: compare Russian userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, and neural AI SBC solving.",
+      "FutEasy vs Elite FUT SNIPER review: compare userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, auto-bidding, and Chrome Web Store install.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

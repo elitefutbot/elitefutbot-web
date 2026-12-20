@@ -28,9 +28,9 @@ export const snipeSenseiData: CompetitorData = {
   elitePros: [
     "Flat €19.90 all-inclusive 365-day license covering all 11 modules and both EA FC 26 and FC 27",
     "Sub-20ms direct protocol WebSocket execution that captures cards before DOM repaints occur",
-    "True integrated neural AI SBC solver that analyzes club untradeables, solves chemistry in sub-500ms, and auto-submits",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Hardware-accelerated Chrome Side Panel HUD leaving the official Web App viewport 100% clean",
-    "Unbroken track record of 0 bans across all seasons engineered specifically for primary club safety",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Instant 1-click Chrome Web Store verified install with continuous automated background updates",
     "Free VIP Discord trading community with daily investment presets, market leak alerts, and 24/7 architect assistance",
   ],

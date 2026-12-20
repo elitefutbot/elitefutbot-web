@@ -76,7 +76,7 @@ export default function BakersBotDeveloperPage() {
         name: "What makes Elite FUT SNIPER architecturally different from legacy cloud bots?",
         acceptedAnswer: {
           '@type': 'Answer',
-          text: "Elite FUT SNIPER was re-architected from scratch to eliminate the fatal flaws of legacy bots: it runs 100% locally as a Manifest V3 Chrome extension (no cloud relays or datacenter IP flags), delivers sub-20ms WebSocket response times (15x faster than cloud proxies), implements authentic cubic Bézier mouse humanization (0 bans recorded across 14,000+ sessions), docks cleanly in Chrome's Side Panel, and includes a neural AI SBC solver.",
+          text: "Elite FUT SNIPER was re-architected from scratch as a 100% local Manifest V3 Chrome extension (installed directly from the Chrome Web Store) with sub-20ms response times, Humanization++ cubic Bézier mouse pacing designed to reduce detection risk (all automation carries risk), and a docked Chrome Side Panel HUD.",
         },
       },
       {
@@ -89,7 +89,7 @@ export default function BakersBotDeveloperPage() {
       },
       {
         '@type': 'Question',
-        name: "Why do legacy cloud bots risk bans while Elite FUT SNIPER has 0 bans recorded?",
+        name: "How does Elite FUT SNIPER's Humanization++ pacing differ from legacy cloud bots?",
         acceptedAnswer: {
           '@type': 'Answer',
           text: "Legacy cloud bots route requests from shared datacenter IP addresses (AWS, Hetzner, DigitalOcean) and use rigid linear timers with synthetic, straight-line clicks that fail EA's biometric telemetry checks. Elite FUT SNIPER runs exclusively on your genuine residential IP and uses cubic Bézier mouse physics with randomized Gaussian micro-delays, generating indistinguishable human telemetry.",
@@ -220,8 +220,8 @@ export default function BakersBotDeveloperPage() {
               <span className="text-[10px] sm:text-xs text-gray-400 uppercase tracking-widest font-semibold block">In-Memory Search Speed</span>
             </div>
             <div className="text-center p-4 rounded-xl bg-black/40 border border-white/5 space-y-1.5 hover:border-primary/30 transition-all">
-              <span className="block text-2xl sm:text-3xl font-black text-primary font-headline">0 Bans</span>
-              <span className="text-[10px] sm:text-xs text-gray-400 uppercase tracking-widest font-semibold block">14,000+ Recorded Sessions</span>
+              <span className="block text-2xl sm:text-3xl font-black text-primary font-headline">Human++</span>
+              <span className="text-[10px] sm:text-xs text-gray-400 uppercase tracking-widest font-semibold block">Risk-Reduction Pacing</span>
             </div>
             <div className="text-center p-4 rounded-xl bg-black/40 border border-white/5 space-y-1.5 hover:border-primary/30 transition-all">
               <span className="block text-2xl sm:text-3xl font-black text-white font-headline">Zero</span>
@@ -429,7 +429,7 @@ export default function BakersBotDeveloperPage() {
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-primary/10 border border-primary/30 text-xs text-primary font-bold">
-                  <strong>The Result:</strong> First-bid priority on every snipe, zero server downtime, and a spotless 0-ban safety record across 14,000+ sessions.
+                  <strong>The Result:</strong> Local browser execution with Humanization++ pacing built to reduce detection risk (no ban reports to date; all automation carries risk).
                 </div>
               </div>
             </div>
@@ -546,7 +546,7 @@ export default function BakersBotDeveloperPage() {
                       Susceptible to EA biometric telemetry patches
                     </td>
                     <td className="p-4 sm:p-5 text-emerald-400 font-bold">
-                      0 Bans Recorded Across 14,000+ Recorded User Sessions
+                      Humanization++ Pacing (No Ban Reports to Date)
                     </td>
                   </tr>
 
@@ -654,7 +654,7 @@ export default function BakersBotDeveloperPage() {
                   Engineering the Next-Gen Elite FUT SNIPER
                 </h3>
                 <p className="text-sm text-gray-200 leading-relaxed font-normal max-w-3xl">
-                  I stepped away completely to build Elite FUT SNIPER from scratch. Designed exclusively as a 100% local Chrome extension (Manifest V3), sub-20ms WebSocket engine, authentic Bézier mouse physics, and an integrated AI SBC solver — with 0 EA passwords shared and 0 bans recorded.
+                  I stepped away completely to build Elite FUT SNIPER from scratch. Designed exclusively as a 100% local Chrome Web Store extension (Manifest V3), sub-20ms WebSocket engine, and authentic Bézier mouse pacing — with zero EA passwords shared and no ban reports to date.
                 </p>
               </div>
             </div>
@@ -706,14 +706,14 @@ export default function BakersBotDeveloperPage() {
                       <ShieldCheck className="w-5 h-5" />
                     </div>
                     <span className="text-[10px] font-mono text-emerald-400 uppercase bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
-                      STEALTH: 0 BANS
+                      STEALTH: HUMAN++
                     </span>
                   </div>
                   <h3 className="text-lg font-bold text-white font-headline uppercase">
                     Humanization++ Bézier Physics &amp; Gaussian Jitter
                   </h3>
                   <p className="text-xs sm:text-sm text-gray-400 leading-relaxed font-normal">
-                    Mouse cursor movements follow authentic mathematical cubic Bézier trajectories with randomized deceleration and click coordinates. Coupled with Gaussian delay micro-pauses (1,200ms–2,800ms), our engine produces natural human telemetry with a verified 0-ban record across all FC titles.
+                    Mouse cursor movements follow authentic mathematical cubic Bézier trajectories with randomized deceleration and click coordinates. Coupled with Gaussian delay micro-pauses (1,200ms–2,800ms), our engine is built to reduce detection risk with no ban reports to date (all automation carries risk under EA&apos;s terms).
                   </p>
                 </div>
                 <div className="pt-3 border-t border-white/5 font-mono text-[11px] text-gray-500">
@@ -756,7 +756,7 @@ export default function BakersBotDeveloperPage() {
                     </span>
                   </div>
                   <h3 className="text-lg font-bold text-white font-headline uppercase">
-                    Neural AI SBC Solver &amp; 1-Click Auto-Buy
+                    AI SBC Solver (Beta — In Development)
                   </h3>
                   <p className="text-xs sm:text-sm text-gray-400 leading-relaxed font-normal">
                     An embedded integer linear programming solver analyzes your untradeable club inventory, computes the mathematically cheapest solution for complex multi-league chemistry requirements in sub-500ms, and automatically purchases missing fodder at market floor in a single click.
@@ -870,7 +870,7 @@ export default function BakersBotDeveloperPage() {
                   <ChevronDown className="w-5 h-5 text-gray-400 group-open:rotate-180 group-open:text-primary transition-transform shrink-0 ml-2" />
                 </summary>
                 <div className="pt-4 text-gray-400 text-sm leading-relaxed font-normal border-t border-white/5 mt-4">
-                  Elite FUT SNIPER was re-architected from scratch to eliminate the fatal flaws of legacy bots: it runs 100% locally as a Manifest V3 Chrome extension (no cloud relays or datacenter IP flags), delivers sub-20ms WebSocket response times (15x faster than cloud proxies), implements authentic cubic Bézier mouse humanization (0 bans recorded across 14,000+ sessions), docks cleanly in Chrome&apos;s Side Panel, and includes a neural AI SBC solver.
+                  Elite FUT SNIPER was re-architected from scratch as a 100% local Manifest V3 Chrome extension (installed directly from the Chrome Web Store) with sub-20ms response times, Humanization++ cubic Bézier mouse pacing designed to reduce detection risk (all automation carries risk), and a docked Chrome Side Panel HUD.
                 </div>
               </details>
 
@@ -886,7 +886,7 @@ export default function BakersBotDeveloperPage() {
 
               <details className="group p-6 rounded-2xl bg-white/[0.02] border border-white/10 hover:border-primary/30 transition-all [&_summary::-webkit-details-marker]:hidden">
                 <summary className="flex items-center justify-between cursor-pointer font-bold text-white text-base sm:text-lg font-headline list-none">
-                  <span>Why do legacy cloud bots risk bans while Elite FUT SNIPER has 0 bans recorded?</span>
+                  <span>How does Elite FUT SNIPER&apos;s Humanization++ pacing differ from legacy cloud bots?</span>
                   <ChevronDown className="w-5 h-5 text-gray-400 group-open:rotate-180 group-open:text-primary transition-transform shrink-0 ml-2" />
                 </summary>
                 <div className="pt-4 text-gray-400 text-sm leading-relaxed font-normal border-t border-white/5 mt-4">
@@ -948,7 +948,7 @@ export default function BakersBotDeveloperPage() {
             </div>
 
             <p className="text-xs font-mono text-gray-500 uppercase tracking-widest pt-2">
-              No Credit Card Required · Instant In-Browser Setup · Verified 0-Ban History
+              No Credit Card Required · Chrome Web Store Install · 2-Day Free Trial
             </p>
           </section>
         </article>

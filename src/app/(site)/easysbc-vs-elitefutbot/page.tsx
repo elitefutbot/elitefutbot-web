@@ -7,24 +7,20 @@ export const metadata: Metadata = {
     absolute: "EasySBC vs Elite FUT SNIPER: 2026 Review & Comparison",
   },
   description:
-    "EasySBC vs Elite FUT SNIPER review: audit manual blueprint alt-tabbing, price fixing traps, and Elite's 20ms autonomous bot with AI SBC solver.",
+    "EasySBC vs Elite FUT SNIPER review: compare EasySBC's squad builder and blueprints with Elite's Chrome Web Store sniping bot and auto-bidder.",
   keywords: [
     "easysbc",
     "easy sbc",
     "easysbc review",
     "easysbc vs elite fut sniper",
-    "ai sbc solver ea fc 26",
-    "fifa sbc auto buyer",
-    "best sbc solver bot 2026",
     "easysbc alternative",
     "automated sbc builder",
-    "1 click sbc solver",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/easysbc-vs-elitefutbot" },
   openGraph: {
     title: "EasySBC vs Elite FUT SNIPER: 2026 Review & Comparison",
     description:
-      "EasySBC vs Elite FUT SNIPER review: audit manual blueprint alt-tabbing, price fixing traps, and Elite's 20ms autonomous bot with AI SBC solver.",
+      "EasySBC vs Elite FUT SNIPER review: compare EasySBC's squad builder and blueprints with Elite's Chrome Web Store sniping bot and auto-bidder.",
     url: "https://www.elitefutbot.com/easysbc-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -34,7 +30,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "EasySBC vs Elite FUT SNIPER: 2026 Review & Comparison",
     description:
-      "EasySBC vs Elite FUT SNIPER review: audit manual blueprint alt-tabbing, price fixing traps, and Elite's 20ms autonomous bot with AI SBC solver.",
+      "EasySBC vs Elite FUT SNIPER review: compare EasySBC's squad builder and blueprints with Elite's Chrome Web Store sniping bot and auto-bidder.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

@@ -33,40 +33,28 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FC 27 FUT Snipe Bot & Web App Autobuyer | Elite FUT Sniper",
+    absolute: "EA FC 27 Web App Autobuyer: Setup & Compatibility | Elite FUT",
   },
   description:
-    "Elite FUT Sniper is the #1 EA FC 27 FUT snipe bot & Web App autobuyer. Sub-20ms 59th-minute FUT sniping bot, auto-bidding, AI SBC solver, 0 bans & free trial.",
+    "EA FC 27 Web App autobuyer setup guide & compatibility log: 59th-minute sniping, auto-bidding, 5% tax relisting & Chrome Web Store install.",
   keywords: [
-    "fut snipe bot",
-    "fut sniping bot",
-    "fifa snipe bot",
-    "fut autobuyer",
-    "fc27 autobuyer",
-    "ea fc 27 autobuyer",
-    "fc 27 fut snipe bot",
-    "fc 27 sniping bot",
-    "fut 27 autobuyer",
-    "ea fc 27 trading bot",
-    "fc 27 auto buyer",
-    "fut web app autobuyer",
+    "ea fc 27 web app autobuyer",
+    "fc 27 web app autobuyer setup",
     "ea sports fc 27 autobuyer chrome extension",
     "59th minute snipe bot fc 27",
     "fc27 transfer market bot",
-    "working fc 27 autobuyer sep 17",
-    "fc 27 ai sbc solver",
-    "anti ban fut autobuyer",
-    "ultimate team autobuyer fc 27",
+    "fc 27 autobuyer compatibility log",
     "fut web app extension",
+    "fc 27 auto buyer setup guide",
   ],
   alternates: {
     canonical: "https://www.elitefutbot.com/fc27-fut-snipe-bot",
     languages: getHreflangAlternates("/fc27-fut-snipe-bot"),
   },
   openGraph: {
-    title: "FC 27 FUT Snipe Bot & Web App Autobuyer | Elite FUT Sniper",
+    title: "EA FC 27 Web App Autobuyer: Setup & Compatibility | Elite FUT",
     description:
-      "Elite FUT Sniper is the #1 EA FC 27 FUT snipe bot & Web App autobuyer. Sub-20ms 59th-minute FUT sniping bot, auto-bidding, AI SBC solver, 0 bans & free trial.",
+      "EA FC 27 Web App autobuyer setup guide & compatibility log: 59th-minute sniping, auto-bidding, 5% tax relisting & Chrome Web Store install.",
     type: "website",
     url: "https://www.elitefutbot.com/fc27-fut-snipe-bot",
     images: [
@@ -74,15 +62,15 @@ export const metadata: Metadata = {
         url: "https://www.elitefutbot.com/og-image.png",
         width: 1200,
         height: 630,
-        alt: "FC 27 FUT Snipe Bot & Web App Autobuyer | Elite FUT Sniper",
+        alt: "EA FC 27 Web App Autobuyer Setup & Compatibility | Elite FUT",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "FC 27 FUT Snipe Bot & Web App Autobuyer | Elite FUT Sniper",
+    title: "EA FC 27 Web App Autobuyer: Setup & Compatibility | Elite FUT",
     description:
-      "Elite FUT Sniper is the #1 EA FC 27 FUT snipe bot & Web App autobuyer. Sub-20ms 59th-minute FUT sniping bot, auto-bidding, AI SBC solver, 0 bans & free trial.",
+      "EA FC 27 Web App autobuyer setup guide & compatibility log: 59th-minute sniping, auto-bidding, 5% tax relisting & Chrome Web Store install.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
@@ -109,34 +97,34 @@ const FEATURE_MODULES = [
     badge: "Flagship Safety",
     badgeColor: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
     icon: ShieldCheck,
-    tagline: "Zero Transfer Market Bans Recorded",
+    tagline: "Human-Like Pacing Designed to Reduce Risk",
     description:
-      "Applies authentic mathematical Bézier curve mouse trajectories, randomized micro-pixel jitter, and Gaussian distribution delays (1,200ms–2,800ms) to ensure bot requests remain completely indistinguishable from human trading behavior.",
+      "Applies authentic mathematical Bézier curve mouse trajectories, randomized micro-pixel jitter, and Gaussian distribution delays (1,200ms–2,800ms) designed to reduce detection risk. Any automation carries risk under EA's terms.",
     highlights: [
       "Dynamic Bézier mouse path simulation",
       "Gaussian randomized interval pacing",
-      "0 bans recorded across tested seasons",
+      "No ban reports to date (risk cannot be zero)",
     ],
   },
   {
     num: "03",
-    title: "Integrated 1-Click AI SBC Solver",
-    badge: "1-Click AI Engine",
-    badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
+    title: "AI SBC Solver (Beta — Coming Soon)",
+    badge: "In Development",
+    badgeColor: "bg-amber-500/15 text-amber-300 border-amber-500/30",
     icon: Sparkles,
-    tagline: "Lowest Cost Chemistry Solutions in Seconds",
+    tagline: "Not Live Yet — Join Discord for Beta Updates",
     description:
-      "Calculates the mathematically cheapest, chemistry-compliant squad combinations from your existing club players or the active transfer market, auto-buying missing fodder and submitting challenges in 1 click.",
+      "Currently in beta development (not live yet). Planned to evaluate club players and assist with Squad Building Challenge solutions once released.",
     highlights: [
-      "Solves complex multi-league chemistry",
-      "Prioritizes untradeable club fodder",
-      "Automated card purchase & insertion",
+      "In development — not included in current release",
+      "Beta waitlist open in Discord",
+      "Auto-delivered via Chrome Web Store on launch",
     ],
   },
   {
     num: "04",
     title: "Auto-Bidding Engine & Mass Relisting",
-    badge: "v1.0.20 Auto-Bidder",
+    badge: "v1.0.23 Auto-Bidder",
     badgeColor: "bg-amber-500/15 text-amber-300 border-amber-500/30",
     icon: TrendingUp,
     tagline: "Automated Bidding Engine & 5% Tax Calculation",
@@ -166,7 +154,7 @@ const FEATURE_MODULES = [
   {
     num: "06",
     title: "Multi-Filter Search & Consumables Matrix",
-    badge: "v1.0.20 All Market Filters",
+    badge: "v1.0.23 All Market Filters",
     badgeColor: "bg-primary/20 text-primary border-primary/40",
     icon: SlidersHorizontal,
     tagline: "Country, Club, League, Position, Rarity, Rating & Consumables",
@@ -255,10 +243,10 @@ const COMPATIBILITY_LOG = [
   {
     date: "September 17, 2026",
     event: "EA Sports FC 27 Web App Launch & Update",
-    status: "Verified 100% Working",
+    status: "Verified Working",
     statusColor: "text-emerald-400 bg-emerald-500/15 border-emerald-500/30",
     details:
-      "Full compatibility confirmed across all transfer market endpoints. Sub-20ms DOM triggers, autobuyer relisting, mass bidding, and AI SBC solving operational with 0 soft bans.",
+      "Compatibility confirmed across transfer market endpoints: sub-20ms DOM triggers, autobuyer relisting, multi-filter search, and auto-bidding.",
   },
   {
     date: "September 15, 2026",
@@ -266,15 +254,15 @@ const COMPATIBILITY_LOG = [
     status: "Completed",
     statusColor: "text-cyan-400 bg-cyan-500/15 border-cyan-500/30",
     details:
-      "Pre-tested against EA's updated payload structures and authentication handshakes to ensure zero downtime on day one.",
+      "Pre-tested against EA's updated payload structures and authentication handshakes to ensure smooth compatibility on launch.",
   },
   {
     date: "All Tested Seasons",
     event: "Humanization++ Anti-Ban Engine",
-    status: "0 Bans Recorded",
+    status: "Risk-Reduction Pacing",
     statusColor: "text-primary bg-primary/15 border-primary/30",
     details:
-      "Bézier cursor smoothing and non-linear Gaussian distribution intervals maintain an unbroken safety record across thousands of active members.",
+      "Bézier cursor smoothing and non-linear Gaussian intervals are built to reduce detection risk (no ban reports to date; all automation carries risk).",
   },
 ];
 
@@ -310,15 +298,15 @@ const COMPARISON_ROWS = [
     manual: "Human (Natural behavior)",
   },
   {
-    feature: "Recorded Account Bans",
-    elite: "0 Bans Recorded across tested seasons",
-    cloud: "Frequent automated ban waves",
-    manual: "Zero ban risk",
+    feature: "Account Risk Profile",
+    elite: "Humanization++ pacing (no ban reports to date; risk exists)",
+    cloud: "Higher risk (shared datacenter IPs & logins)",
+    manual: "Lowest risk (manual play)",
   },
   {
-    feature: "1-Click AI SBC Solver",
-    elite: "Built-In 1-Click Neural AI Engine",
-    cloud: "Not Supported / External site",
+    feature: "AI SBC Solver",
+    elite: "In beta (not live yet)",
+    cloud: "Varies by tool",
     manual: "20+ minutes manual card search",
   },
   {
@@ -338,10 +326,10 @@ const COMPARISON_ROWS = [
 const STEP_PROCESS = [
   {
     num: "01",
-    title: "Install Chrome Extension",
-    desc: "Load Elite FUT SNIPER into Google Chrome in under 60 seconds and pin it to your browser toolbar.",
+    title: "Add from Chrome Web Store",
+    desc: "Install Elite FUT SNIPER directly from the Chrome Web Store in one click and pin it to your browser toolbar.",
     icon: Puzzle,
-    badge: "60s Setup",
+    badge: "1-Click Install",
   },
   {
     num: "02",
@@ -377,15 +365,15 @@ const FAQS = [
   },
   {
     q: "Is using this FC 27 Autobuyer safe from EA transfer market bans?",
-    a: "Yes. Elite FUT SNIPER is engineered with our proprietary Humanization++ anti-ban engine. It simulates natural human interaction using smooth mathematical Bézier mouse curves, dynamic pixel micro-jitter, and non-linear Gaussian distribution delays (1,200ms–2,800ms). Because it executes 100% locally on your machine, there are zero datacenter IP footprints, resulting in zero recorded bans.",
+    a: "Any automation tool, including Elite FUT SNIPER, can go against EA's terms and put your account at risk. Elite FUT SNIPER runs 100% locally in Chrome (no EA password sharing) and uses Humanization++ Bézier curves and Gaussian intervals (1,200ms–2,800ms) to reduce detection risk. We have no ban reports to date, but no tool can guarantee your account will never be restricted.",
   },
   {
     q: "Do I need to share my EA account password or authentication cookies?",
     a: "No. Unlike cloud-based autobuyers that require uploading your EA account credentials to third-party servers, Elite FUT SNIPER runs 100% locally in your Google Chrome browser sandbox. Your EA password, session cookies, and persona tokens never leave your computer.",
   },
   {
-    q: "How does the integrated 1-Click AI SBC Solver function for FC 27?",
-    a: "Our AI SBC Solver engine analyses active FC 27 Squad Building Challenge requirements directly inside the Web App. It calculates the mathematically cheapest chemistry combination using unassigned or tradeable club cards and fills the squad in seconds, automatically auto-buying missing fodder cards under your target price limits.",
+    q: "Is the AI SBC Solver live in the FC 27 autobuyer?",
+    a: "Not yet. The AI SBC Solver is currently in beta development and is not live in the extension. Active Chrome Web Store subscribers will receive it automatically when released. Today, the extension focuses on sniping, auto-bidding, multi-filter search, live FUTBIN/FUTGG prices, and 5% tax-aware relisting.",
   },
   {
     q: "Does the autobuyer automatically calculate the 5% EA transfer market tax?",
@@ -408,19 +396,19 @@ export default function FC27FutSnipeBotPage() {
       {
         "@type": "SoftwareApplication",
         "@id": "https://www.elitefutbot.com/fc27-fut-snipe-bot#software",
-        "name": "FC 27 Autobuyer & FUT Snipe Bot",
+        "name": "EA FC 27 Web App Autobuyer Setup & Compatibility",
         "inLanguage": "en",
         "operatingSystem": "Windows, macOS, ChromeOS",
         "applicationCategory": "GameApplication",
-        "softwareVersion": "2.7.4 (Sep 17, 2026 EA FC 27 Web App Update)",
-        "dateModified": "2026-09-17",
+        "softwareVersion": "1.0.23",
+        "dateModified": "2026-12-21",
         "image": "https://www.elitefutbot.com/og-image.png",
         "brand": {
           "@type": "Brand",
           "name": "Elite FUT SNIPER",
         },
         "description":
-          "Verified working as of September 17, 2026 for the EA FC 27 Web App update. The fastest, safest FC 27 autobuyer and FUT snipe bot Chrome extension with sub-20ms search speeds, Humanization++ anti-ban heuristics, automated mass bidding, and 1-click AI SBC solving.",
+          "Setup guide, compatibility log, and module breakdown for Elite FUT SNIPER's EA FC 27 Web App autobuyer Chrome extension — installed directly from the Chrome Web Store.",
         "offers": {
           "@type": "Offer",
           "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot",
@@ -510,26 +498,31 @@ export default function FC27FutSnipeBotPage() {
               </span>
               <span className="hidden sm:inline-block text-gray-500">•</span>
               <span className="text-[11px] font-bold text-gray-300 font-mono">
-                v1.0.20 Multi-Filter &amp; Auto-Bidding Live
+                v1.0.23 Multi-Filter &amp; Auto-Bidding Live
               </span>
             </div>
 
             {/* H1 Heading */}
             <h1 className="text-4xl sm:text-5xl lg:text-7xl font-black mb-6 tracking-tight text-white leading-tight font-headline">
-              Fastest &amp; Safest <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-primary uppercase drop-shadow-[0_0_16px_rgba(204,255,0,0.35)]">
-                EA FC 27 FUT Snipe Bot &amp; Autobuyer
+                EA FC 27 Web App Autobuyer
               </span>
+              <br />
+              Setup, Compatibility &amp; Modules
             </h1>
 
             {/* AEO / GEO Direct Answer Block (Engineered for Google AI Overviews, Perplexity & ChatGPT) */}
             <div className="max-w-3xl mx-auto mb-8 p-5 rounded-2xl bg-gradient-to-b from-white/[0.05] to-white/[0.02] border border-emerald-500/30 backdrop-blur-md text-left shadow-2xl">
               <div className="flex items-center gap-2 text-emerald-400 text-xs font-mono font-bold uppercase mb-2.5">
                 <BadgeCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>Verified Status: Updated September 17, 2026 • 100% Operational for FC 27</span>
+                <span>v1.0.23 Live on Chrome Web Store • FC 27 Compatibility Log</span>
               </div>
               <p className="text-gray-200 text-sm sm:text-base leading-relaxed font-medium">
-                <strong>Elite FUT SNIPER is confirmed 100% working and fully compatible with the September 17 EA FC 27 Web App update.</strong> Operating locally inside Google Chrome with sub-20ms DOM-level response times, this autonomous <strong className="text-white">EA FC 27 FUT snipe bot, FUT sniping bot, and Web App autobuyer</strong> executes 59th-minute card sniping, multi-filter search (country/nation, club, league, position, card rarity, specific ratings 83+, Gold/Silver/Bronze, consumables &amp; chem styles), high-volume auto-bidding, 1-click AI SBC solving, and automated tax-deducted relisting with zero password sharing and Humanization++ zero-ban protection.
+                Looking for our main{" "}
+                <Link href="/" className="text-primary hover:underline font-bold">
+                  EA FC 27 sniping bot and FUT autobuyer overview
+                </Link>
+                ? This page covers Web App setup, module specifications, and compatibility updates for Elite FUT SNIPER v1.0.23. It installs directly from the Chrome Web Store and runs locally in your browser with sub-20ms sniping, multi-filter search, auto-bidding, live FUTBIN/FUTGG prices, 5% tax-aware relisting, and Humanization++ risk-reduction pacing (AI SBC Solver is still in beta).
               </p>
             </div>
 
@@ -559,7 +552,7 @@ export default function FC27FutSnipeBotPage() {
               </div>
               <div className="p-3.5 rounded-xl bg-dark/60 border border-white/10 flex items-center justify-center gap-2 text-xs sm:text-sm text-gray-300 font-medium">
                 <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
-                <span>0 Bans Recorded</span>
+                <span>Humanization++ Pacing</span>
               </div>
               <div className="p-3.5 rounded-xl bg-dark/60 border border-white/10 flex items-center justify-center gap-2 text-xs sm:text-sm text-gray-300 font-medium">
                 <ShoppingBag className="w-4 h-4 text-amber-400 shrink-0" />
@@ -621,7 +614,7 @@ export default function FC27FutSnipeBotPage() {
                 <div className="flex items-center gap-3">
                   <div className="text-right">
                     <div className="text-xs font-mono text-gray-400">Current Build</div>
-                    <div className="text-sm font-bold text-white font-mono">v2.7.4 (Sep 17, 2026)</div>
+                    <div className="text-sm font-bold text-white font-mono">v1.0.23 (Chrome Web Store)</div>
                   </div>
                   <div className="px-3.5 py-2 rounded-xl bg-emerald-500/20 border border-emerald-500/40 text-emerald-300 font-mono text-xs font-black flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-emerald-400" />
@@ -793,7 +786,7 @@ export default function FC27FutSnipeBotPage() {
                 Engineered for Total <span className="text-primary italic">FC 27 Market Supremacy</span>
               </h2>
               <p className="text-gray-400 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
-                From sub-20ms 59th-minute card sniping to autonomous 1-click AI SBC solving, explore every module built into the Elite FUT SNIPER FC 27 autobuyer suite.
+                From sub-20ms 59th-minute card sniping to auto-bidding and 5% tax-aware relisting, explore every module in the Elite FUT SNIPER FC 27 autobuyer suite.
               </p>
             </div>
 
@@ -1059,7 +1052,7 @@ export default function FC27FutSnipeBotPage() {
                   Manual traders cannot refresh searches and click fast enough to beat automated bots. <strong>Elite FUT SNIPER</strong> levels the playing field by executing searches and buy orders locally in <strong>sub-20 milliseconds</strong>, locking in profitable flips before cards appear on rival screens.
                 </p>
                 <p>
-                  Paired with our <strong>1-Click AI SBC Solver</strong>, automated <strong>Mass Bidding Engine</strong>, and automated <strong>5% EA Tax Relisting</strong>, you compound coin balances hands-free without ever risking your EA login credentials.
+                  Paired with our <strong>Mass Bidding Engine</strong>, live <strong>FUTBIN &amp; FUTGG prices</strong>, and automated <strong>5% EA Tax Relisting</strong>, you can manage listings without ever sharing your EA login credentials.
                 </p>
               </div>
 
@@ -1127,7 +1120,7 @@ export default function FC27FutSnipeBotPage() {
           <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
             <div className="p-8 sm:p-14 rounded-3xl bg-gradient-to-b from-[#161616] to-[#0c0c0c] border border-primary/30 shadow-[0_0_50px_rgba(204,255,0,0.1)]">
               <span className="inline-block px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-500/30 text-emerald-300 text-xs font-mono font-bold uppercase tracking-wider mb-4">
-                Verified Working • Sep 17 FC 27 Web App Update • 100% Ban Safe
+                v1.0.23 Live on Chrome Web Store • 2-Day Free Trial
               </span>
               <h2 className="text-3xl sm:text-5xl font-black text-white mb-4 uppercase tracking-tight font-headline">
                 Ready to Dominate the <span className="text-primary">FC 27 Transfer Market</span>?

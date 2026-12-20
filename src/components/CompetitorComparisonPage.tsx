@@ -111,9 +111,9 @@ const ELEVEN_MODULES: ElevenModuleSpec[] = [
   {
     num: "06",
     name: "Humanization++ Mode (Flagship Stealth)",
-    tagline: "0 Bans Record Across All Seasons",
+    tagline: "Bézier Mouse Physics & Gaussian Jitter",
     icon: MousePointerClick,
-    eliteSpec: "Authentic Bézier mouse curve physics, randomized click coordinates, and human dwell times. Verified 0 bans to date.",
+    eliteSpec: "Authentic Bézier mouse curve physics, randomized click coordinates, and human dwell times — built to reduce detection risk (all automation carries risk).",
     competitorSpec: (compType, compName) => {
       return `Check ${compName}'s own site for how it handles click behavior and anti-detection.`;
     },
@@ -276,7 +276,7 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
   // Generate fallback summary if not explicitly provided
   const summaryText =
     data.summaryPassage ||
-    `In a direct head-to-head comparison between ${data.competitorName} and Elite FUT SNIPER, Elite FUT SNIPER outperforms in search speed (< 20ms local execution), account privacy (zero password sharing), and anti-ban security with Humanization++ (0 transfer market bans to date). While ${data.competitorName} offers ${data.competitorType === "database" ? "card database metrics" : data.competitorType === "userscript" ? "UI quality-of-life shortcuts" : "trading automation"}, Elite FUT SNIPER is the superior autonomous sniping suite for EA FC 27 & FC 26.`;
+    `In a direct head-to-head comparison between ${data.competitorName} and Elite FUT SNIPER, Elite FUT SNIPER runs locally in Chrome (installed directly from the Chrome Web Store) with sub-20ms execution, zero password sharing, and Humanization++ risk-reduction pacing. While ${data.competitorName} offers ${data.competitorType === "database" ? "card database metrics" : data.competitorType === "userscript" ? "UI quality-of-life shortcuts" : "trading automation"}, compare pricing, trial availability, and shipped features below.`;
 
   const schemaJsonLd = {
     "@context": "https://schema.org",
@@ -331,7 +331,7 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
         operatingSystem: "Web, Windows, macOS, ChromeOS, Linux",
         image: "https://www.elitefutbot.com/og-image.png",
         description:
-          "The leading 100% local FC 27 & FC 26 sniping bot, autobuyer, and AI SBC solver Chrome extension with 0 bans to date.",
+          "100% local FC 27 & FC 26 sniping bot and autobuyer Chrome extension on the Chrome Web Store, with Humanization++ pacing and a 2-day free trial.",
         brand: {
           "@type": "Brand",
           name: "Elite FUT SNIPER",
@@ -518,8 +518,8 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
                   <ul className="space-y-2">
                     {(data.competitorCons || [
                       "Lacks sub-20ms local browser execution speed",
-                      "No integrated neural AI SBC solving engine",
-                      "Missing Humanization++ Bézier anti-ban physics",
+                      "Lacks native Chrome Side Panel HUD integration",
+                      "Missing Humanization++ Bézier mouse pacing",
                     ]).map((con, i) => (
                       <li key={i} className="flex items-start gap-2 text-xs text-gray-300 font-normal">
                         <X className="w-3.5 h-3.5 text-red-400 shrink-0 mt-0.5" />
@@ -1053,10 +1053,10 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
               <div className="p-5 rounded-xl bg-black/40 border border-white/10 space-y-2.5 hover:border-primary/30 transition-colors">
                 <div className="flex items-center gap-2 text-primary font-bold text-xs font-mono uppercase tracking-wider">
                   <Cpu className="w-4 h-4 text-primary shrink-0" />
-                  3. Real-Time AI SBC Solver
+                  3. Tax-Aware Auto-Listing &amp; Live Prices
                 </div>
                 <p className="text-sm text-gray-300 leading-relaxed font-normal">
-                  Elite FUT SNIPER features an integrated AI SBC solver that analyzes your live club inventory in real-time, calculates optimal chemistry solutions with untradeables, and automatically snipes missing cards at rock-bottom prices.
+                  Automatically calculates EA&apos;s 5% transfer market tax when relisting cards, overlays live FUTBIN &amp; FUTGG pricing badges on Web App cards, and tracks net session profit in real time.
                 </p>
               </div>
 
@@ -1066,7 +1066,7 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
                   4. Humanization++ Anti-Ban Mode
                 </div>
                 <p className="text-sm text-gray-300 leading-relaxed font-normal">
-                  Replaces robotic, repetitive HTTP requests with authentic Bézier mouse curve physics, randomized click coordinates, and Gaussian interval pauses (1,200ms–2,800ms). Proudly holds a verified record of <strong className="text-white">0 transfer market bans to date</strong>.
+                  Replaces robotic, repetitive HTTP requests with authentic Bézier mouse curve physics, randomized click coordinates, and Gaussian interval pauses (1,200ms–2,800ms). Built to reduce detection risk with no ban reports to date, though any automation carries risk under EA&apos;s terms.
                 </p>
               </div>
             </div>
@@ -1141,23 +1141,23 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
             {/* AI SBC Solver Roadmap Highlight */}
             <div className="p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-primary/[0.08] via-surface to-surface border border-primary/30 shadow-[0_0_30px_rgba(204,255,0,0.06)] flex flex-col sm:flex-row items-center justify-between gap-5">
               <div className="space-y-1.5 max-w-2xl">
-                <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-primary/20 text-primary font-mono text-[10px] font-bold uppercase tracking-wider">
+                <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded-full bg-amber-400/20 text-amber-300 font-mono text-[10px] font-bold uppercase tracking-wider">
                   <Cpu className="w-3 h-3" />
-                  <span>Roadmap Highlight</span>
+                  <span>On the Roadmap · In Development</span>
                 </div>
                 <h3 className="text-lg font-bold text-white font-headline uppercase">
-                  Integrated Neural AI SBC Solver vs {data.competitorName}
+                  Upcoming AI SBC Solver (In Beta — Not Live Yet)
                 </h3>
                 <p className="text-xs text-gray-300 leading-relaxed font-normal">
-                  Elite FUT SNIPER features an integer linear programming AI engine that scans your club untradeables and builds chemistry-compliant squads in 1 click.
+                  Our AI SBC Solver is still in development and is not yet live in the extension. Active Chrome Web Store subscribers receive new modules automatically when released.
                 </p>
               </div>
               <Link
                 href="/fc27-fut-sniping-bot-autobuyer-features"
-                aria-label="Explore 11 Features – All EA FC 27 sniping bot and autobuyer features"
+                aria-label="Explore shipped EA FC 27 sniping bot and autobuyer features"
                 className="shrink-0 px-6 py-3 rounded-xl bg-primary text-black font-black text-xs uppercase tracking-wider hover:scale-105 transition-all shadow-[0_0_20px_rgba(204,255,0,0.25)] flex items-center gap-2"
               >
-                Explore 11 Features
+                Explore Features
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>
@@ -1406,7 +1406,7 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
               Ready to Leave {data.competitorName} Behind?
             </h2>
             <p className="relative text-gray-300 max-w-xl mx-auto text-sm sm:text-base leading-relaxed font-normal">
-              Try Elite FUT SNIPER, a 100% local Chrome extension with &lt; 20ms sniping speeds, AI SBC solving, zero password sharing, and full day-one FC 27 &amp; FC 26 support.
+              Try Elite FUT SNIPER, a 100% local Chrome Web Store extension with sub-20ms sniping, auto-bidding, 5% tax-aware relisting, zero password sharing, and full FC 27 &amp; FC 26 support.
             </p>
             <div className="relative flex flex-col sm:flex-row items-center justify-center gap-4 pt-2">
               <Link
@@ -1417,6 +1417,14 @@ export default function CompetitorComparisonPage({ data }: { data: CompetitorDat
                 Start Free 2-Day Trial
                 <ArrowRight className="w-4 h-4" />
               </Link>
+              <a
+                href="https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full sm:w-auto px-8 py-4 rounded-xl bg-primary/10 border border-primary/30 text-primary font-bold text-sm uppercase tracking-wider hover:bg-primary/20 transition-all"
+              >
+                Add to Chrome
+              </a>
               <Link
                 href="/#pricing"
                 aria-label="View Pricing Plans for Elite FUT SNIPER"

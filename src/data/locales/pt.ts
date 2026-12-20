@@ -18,9 +18,9 @@ export const ptLocale: LocaleDictionary = {
   },
   home: {
     meta: {
-      title: "EA FC 27 FUT Sniping Bot e Autobuyer | Elite FUT Sniper",
+      title: "EA FC 27 FUT Sniping Bot e Autobuyer (Brasil) | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper é o #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot e autobuyer do Ultimate Team (compatível com FC 27). 0 banimentos e teste grátis.",
+        "Elite FUT Sniper: bot de sniping e autobuyer EA FC 27 para Ultimate Team no Brasil. Extensão na Chrome Web Store com teste grátis de 2 dias.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, autobuyer fc 27 portugues brasil, bot de trade fc 27, fut sniping bot fc27, bot comprar jogadores fifa 27, extensao chrome trade fc27, resolver dme ia",
       ogTitle: "EA FC 27 FUT Sniping Bot e Autobuyer | Elite FUT Sniper",
@@ -99,19 +99,19 @@ export const ptLocale: LocaleDictionary = {
           title: "Motor de Auto-Lances",
           description: "Dê lances competitivos automaticamente em leilões prestes a expirar. Arremate cartas abaixo do valor de mercado com limites estritos de lance.",
           iconName: "TrendingUp",
-          badge: "Novo v1.0.20",
+          badge: "Novo v1.0.23",
         },
         {
           title: "Busca Multi-Filtros",
           description: "Execute múltiplos filtros simultaneamente: País/Nacionalidade, Clube, Liga, Posição, Qualidade (Ouro/Prata/Bronze), Raridade (TOTW, Promos, Ícones), ratings e consumíveis.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Consumíveis & Estilos de Química",
           description: "Filtre consumíveis diretamente (Caçador, Sombra, Mudança de posição, Contratos) ou cartas de jogadores com químicas aplicadas para lucros rápidos.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Precisão de Rating e Raridade",
@@ -367,7 +367,7 @@ export const ptLocale: LocaleDictionary = {
         },
         {
           q: "Como instalo? Está na Chrome Web Store?",
-          a: "Não está na Chrome Web Store. Você baixa um arquivo ZIP no painel da sua conta, ativa o Modo do desenvolvedor no Chrome e carrega a extensão descompactada. O passo a passo em elitefutbot.com/install leva cerca de 2 minutos.",
+          a: "Sim, o Elite FUT SNIPER está disponível diretamente na Chrome Web Store (instalação com 1 clique e atualizações automáticas). O guia passo a passo em elitefutbot.com/install leva cerca de 2 minutos.",
         },
         {
           q: "Ainda posso ser banido?",
@@ -396,9 +396,9 @@ export const ptLocale: LocaleDictionary = {
   },
   snipeBot: {
     meta: {
-      title: "FC 27 FUT Bot de Sniping e Autobuyer | Dicas e Guia de Trade UT Grátis",
+      title: "Autobuyer EA FC 27 FUT na Web App: Guia Brasil | Elite FUT Sniper",
       description:
-        "Use o Elite FUT SNIPER no Web App do EA FC 27: snipe jogadores baratos, compre e liste automaticamente com filtros inteligentes e execução local no Chrome.",
+        "Use o Elite FUT SNIPER no Web App do EA FC 27 no Brasil: faça snipe barato, dê lances automáticos e liste com taxa de 5% da EA direto no Chrome.",
       keywords:
         "fc27 fut snipe bot portugues, ea fc 27 autobuyer brasil, bot de trade fc27, bot comprar jogadores fc27, extension chrome autobuyer fc27, resolvedor dme ia fc27",
       ogTitle: "FC 27 FUT Bot de Sniping e Autobuyer | Dicas e Guia de Trade UT Grátis",
@@ -747,9 +747,9 @@ export const ptLocale: LocaleDictionary = {
   },
   featuresPage: {
     meta: {
-      title: "Recursos GRÁTIS de Bot de Sniping e Autobuyer FC 27 | Elite FUT Bot",
+      title: "Recursos do Bot de Sniping e Autobuyer FC 27 (BR) | Elite FUT Bot",
       description:
-        "Recursos do Elite FUT Bot para EA FC 27: auto-snipe, autobuyer, auto-list, filtros inteligentes, preços do Futbin, filtros de trade e teste grátis de 2 dias.",
+        "Recursos do Elite FUT Bot no Brasil: auto-snipe, auto-bid, filtros múltiplos, preços do Futbin ao vivo e teste grátis de 2 dias sem cartão.",
       keywords:
         "recursos bot fc27, autobuyer ea fc 27 brasil, bot sniping fc27 portugues, extension chrome trade fc27, anti ban fut sniping, resolvedor dme ia",
       ogTitle: "Recursos GRÁTIS de Bot de Sniping e Autobuyer FC 27 | Elite FUT Bot",
@@ -1111,7 +1111,7 @@ export const ptLocale: LocaleDictionary = {
         },
         {
           q: "Como o Modo Humanization++ evita banimentos no FC 27?",
-          a: "Diferente de bots que mandam requisições HTTP em lote, o Humanization++ produz ações humanas autênticas no DOM: curvas de Bézier no mouse, micro-vibrações e pausas gaussianas (1.200ms–2.800ms), registrando 0 bans até hoje.",
+          a: "Diferente de bots que mandam requisições HTTP em lote, o Humanization++ produz ações humanas autênticas no DOM: curvas de Bézier no mouse, micro-vibrações e pausas gaussianas (1.200ms–2.800ms), projetadas para reduzir o risco de detecção (sem relatos de ban até hoje; toda automação envolve risco).",
         },
         {
           q: "Por que a execução local é mais rápida e segura do que bots em nuvem?",

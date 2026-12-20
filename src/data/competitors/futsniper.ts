@@ -29,9 +29,9 @@ export const futSniperData: CompetitorData = {
 
   elitePros: [
     "Sub-20ms in-memory WebSocket reaction pipeline capturing 59th-minute meta snipes before DOM clickers can react",
-    "Humanization++ anti-detection engine with authentic cubic Bézier mouse curves and verified 0 bans across all FC seasons",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Native Chrome Side Panel HUD (Manifest V3) leaving 100% of the Web App DOM clean, responsive, and uncluttered",
-    "Integrated Neural AI SBC Solver that scans club untradeables and auto-buys missing chemistry cards in 1 click",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Real-time Futbin API valuation overlay with automatic 5% EA transfer tax calculation for clear net profit margins",
     "Installs from the Chrome Web Store with automatic updates",
     "Transparent all-inclusive licensing (€19.90 for 365 days) with free daily VIP Discord trading filters and day-one FC 26/FC 27 updates",

@@ -4,13 +4,13 @@ export const ravenData: CompetitorData = {
   slug: "raven-vs-elitefutbot",
   competitorName: "Raven (Raven for FIFA)",
   competitorType: "userscript",
-  tagline: "Replace Abandoned Tampermonkey Scripts with Sub-20ms In-Memory WebSocket Sniping, Side Panel HUD, and Neural AI SBC Solving.",
+  tagline: "Replace Abandoned Tampermonkey Scripts with Sub-20ms In-Memory WebSocket Sniping, Side Panel HUD, and Auto-Bidding & Tax-Aware Relisting.",
   summaryPassage:
-    "In a direct technical comparison between Raven (Raven for FIFA) and Elite FUT SNIPER, Raven is an unmaintained open-source Tampermonkey userscript with severe selector rot, main-thread freezing, and linear delay loops triggering EA telemetry soft bans, whereas Elite FUT SNIPER is an enterprise-grade Chrome Side Panel HUD with sub-20ms in-memory WebSocket execution, neural AI SBC solving, and Humanization++ zero-ban protection for €19.90/year.",
+    "In a direct technical comparison between Raven (Raven for FIFA) and Elite FUT SNIPER, Raven is an unmaintained open-source Tampermonkey userscript with severe selector rot, main-thread freezing, and linear delay loops triggering EA telemetry soft bans, whereas Elite FUT SNIPER is an enterprise-grade Chrome Side Panel HUD with sub-20ms in-memory WebSocket execution, auto-bidding and 5% tax-aware relisting, and Humanization++ risk-reduction pacing for €19.90/year.",
   verdict:
-    "Raven (Raven for FIFA, hosted on GitHub) is an open-source userscript requiring Tampermonkey to run on the EA Web App. While originally popular during earlier game titles, the repository has suffered from codebase abandonment and severe selector rot as EA continuously modernized its Web App DOM. Its reliance on main-thread script execution causes browser freezes, while mechanical linear timer loops trigger rapid transfer market soft bans. Furthermore, it completely lacks an autonomous neural AI SBC solver. Elite FUT SNIPER provides a complete, modern trading suite — combining an isolated Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an integrated neural AI SBC solver with 1-click auto-buying, and guaranteed day-one compatibility for EA Sports FC 26 & FC 27 for a flat €19.90/year.",
+    "Raven (Raven for FIFA, hosted on GitHub) is an open-source userscript requiring Tampermonkey to run on the EA Web App. While originally popular during earlier game titles, the repository has suffered from codebase abandonment and severe selector rot as EA continuously modernized its Web App DOM. Its reliance on main-thread script execution causes browser freezes, while mechanical linear timer loops trigger rapid transfer market soft bans. Furthermore, it completely lacks an autonomous AI SBC Solver (in beta — not live yet). Elite FUT SNIPER provides a complete, modern trading suite — combining an isolated Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an Chrome Web Store auto-bidding and 5% tax-aware relisting with 1-click auto-buying, and guaranteed day-one compatibility for EA Sports FC 26 & FC 27 for a flat €19.90/year.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
     "Raven's hardcoded DOM listeners and jQuery-style selectors fail completely when EA updates Web App containers for FC 27. Elite FUT SNIPER's decoupled Manifest V3 architecture hooks directly into the protocol stream, ensuring 100% stable day-one FC 27 launch execution.",
 
@@ -27,15 +27,15 @@ export const ravenData: CompetitorData = {
     "Executes on the browser's main UI thread, causing frequent micro-stutters and input freezes",
     "Linear delay loops produce mechanical cadences flagged by EA anti-bot telemetry (causing soft bans)",
     "Sluggish 70ms–140ms DOM click simulation consistently loses 59th-minute deals to sub-20ms bots",
-    "Completely lacks an integrated neural AI SBC solver for club untradeables and fodder recycling",
+    "Completely lacks an Chrome Web Store auto-bidding and 5% tax-aware relisting for club untradeables and fodder recycling",
     "Manual installation friction requiring Tampermonkey extensions and developer mode toggles",
     "Injected canvas buttons clutter the EA Web App and overlap native search dropdowns",
     "No commercial developer SLA, dedicated customer support, or guaranteed update timeline",
   ],
   elitePros: [
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that evaluates club untradeables and auto-buys in sub-500ms",
-    "Humanization++ mode with authentic Bézier curve mouse dynamics and Gaussian jitter (0 bans to date)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Isolated Chrome Side Panel HUD docking cleanly alongside the Web App with zero canvas clutter",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
     "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",
@@ -44,7 +44,7 @@ export const ravenData: CompetitorData = {
   ],
   idealFor: {
     competitor: "Hobbyists looking to inspect legacy userscript code who do not mind frequent soft bans and manually rewriting broken DOM selectors.",
-    elite: "Serious Ultimate Team traders, weekend league competitors, and club investors demanding maximum speed, 100% account safety, and an automated AI SBC solver.",
+    elite: "Serious Ultimate Team traders, weekend league competitors, and club investors demanding maximum speed, local browser privacy, and an automated AI SBC Solver (Beta).",
   },
 
   architectureDeepDive: {
@@ -55,14 +55,14 @@ export const ravenData: CompetitorData = {
 
   pricingComparison: {
     competitorPricing: "Free (Open-Source GitHub Script) — Hidden cost in frequent soft bans, manual maintenance, and missed snipes",
-    elitePricing: "€19.90/year Flat License (all features included, neural AI SBC solver, 24/7 VIP Discord support)",
-    difference: "Elite FUT SNIPER provides professional sub-20ms performance, zero ban risk, and an integrated AI SBC solver for just $1.66/month equivalent.",
+    elitePricing: "€19.90/year Flat License (all features included, AI SBC Solver (in beta — not live yet), 24/7 VIP Discord support)",
+    difference: "Elite FUT SNIPER provides professional sub-20ms performance, lower detection risk, and an integrated AI SBC Solver (Beta) for just $1.66/month equivalent.",
   },
 
   developerOriginNote: {
     headline: "Active Engineering vs Abandoned Open-Source Scripts",
     badge: "Origin & Mission",
-    text: "While open-source userscripts served early FIFA titles, modern EA anti-cheat telemetry easily detects primitive scripts like Raven. Elite FUT SNIPER is built and actively maintained by full-time software engineers and competitive Ultimate Team players. We continuously update our decoupled Manifest V3 engine, refine our neural AI SBC solver, and benchmark anti-ban telemetry to deliver the safest and fastest trading tool on the market.",
+    text: "While open-source userscripts served early FIFA titles, modern EA anti-cheat telemetry easily detects primitive scripts like Raven. Elite FUT SNIPER is built and actively maintained by full-time software engineers and competitive Ultimate Team players. We continuously update our decoupled Manifest V3 engine, refine our AI SBC Solver (in beta — not live yet), and benchmark anti-ban telemetry to deliver the safest and fastest trading tool on the market.",
     linkUrl: "https://www.elitefutbot.com/#pricing",
     linkText: "Get Elite FUT SNIPER — €19.90/Year",
   },
@@ -88,16 +88,16 @@ export const ravenData: CompetitorData = {
         competitorFlaw:
           "Raven relies on simple `setTimeout` loops with uniform delays. EA's modern heuristic telemetry algorithms continuously measure request interval variance. A mechanical, repetitive pattern with zero variance is a primary indicator of automated bot activity, resulting in automated 12- to 48-hour transfer market soft bans.",
         eliteSolution:
-          "Elite's Humanization++ engine utilizes authentic Gaussian distribution jitter, natural fatigue simulation, randomized micro-hesitations, and Bézier curve mouse trajectories that produce organic request patterns indistinguishable from manual human trading (0 bans recorded).",
+          "Elite's Humanization++ engine utilizes authentic Gaussian distribution jitter, natural fatigue simulation, randomized micro-hesitations, and Bézier curve mouse trajectories that produce organic request patterns indistinguishable from manual human trading (no ban reports to date).",
       },
       {
-        title: "Main-Thread Browser Freezing & Missing AI SBC Solver",
+        title: "Main-Thread Browser Freezing & Missing AI SBC Solver (Beta)",
         badge: "Performance Lag",
         severity: "high",
         competitorFlaw:
           "Running search and bidding logic directly inside Tampermonkey locks the browser's main UI thread, causing the Web App to stutter and drop frames. In addition, it features zero autonomous SBC chemistry solving, forcing users to manually calculate squad requirements.",
         eliteSolution:
-          "Elite dispatches buy instructions in sub-20ms directly over in-memory WebSockets and features an integrated neural AI SBC chemistry solver that evaluates club untradeables and auto-buys missing cards in sub-500ms.",
+          "Elite dispatches buy instructions in sub-20ms directly over in-memory WebSockets and features an auto-bidding and 5% tax-aware relisting that evaluates club untradeables and auto-buys missing cards in sub-500ms.",
       },
     ],
   },
@@ -119,14 +119,14 @@ export const ravenData: CompetitorData = {
         competitorReality:
           "Crude static delay intervals that fail modern behavioral telemetry, resulting in frequent transfer market soft bans.",
         eliteAdvantage:
-          "Humanization++ mode applies authentic Gaussian distribution, micro-jitters, natural fatigue breaks, and Bézier curves (0 bans).",
+          "Humanization++ mode applies authentic Gaussian distribution, micro-jitters, natural fatigue breaks, and Bézier curves (risk-reduction pacing).",
       },
       {
         advertisedName: "SBC Solving & Fodder Management",
         competitorReality:
           "Basic external price lookup without autonomous chemistry solving; cannot evaluate club untradeables.",
         eliteAdvantage:
-          "Deep neural AI SBC chemistry solver parses club untradeables, determines lowest-cost solutions, and auto-buys missing cards in sub-500ms.",
+          "Multi-filter search and auto-bidding parses club untradeables, determines lowest-cost solutions, and auto-buys missing cards in sub-500ms.",
       },
       {
         advertisedName: "Multi-Filter Target Scanning",
@@ -235,7 +235,7 @@ export const ravenData: CompetitorData = {
         "Frequent 12–48 hour transfer market soft bans halting your coin generation",
         "Missed snipes due to 70ms–140ms DOM click lag, costing hundreds of thousands of coins",
         "Hours wasted manually troubleshooting broken script selectors after EA patches",
-        "No AI SBC solver, requiring countless hours of manual SBC grinding",
+        "No AI SBC Solver (Beta), requiring countless hours of manual SBC grinding",
       ],
     },
     eliteModel: {
@@ -243,8 +243,8 @@ export const ravenData: CompetitorData = {
       price: "€19.90 / Year",
       inclusions: [
         "Sub-20ms direct in-memory WebSocket sniping engine",
-        "Integrated neural AI SBC solver with 1-click fodder purchasing",
-        "Humanization++ zero-ban protection with Bézier curve physics",
+        "Chrome Web Store auto-bidding & tax-aware relisting with 1-click fodder purchasing",
+        "Humanization++ risk-reduction pacing with Bézier curve physics",
         "Parallel multi-filter target monitoring across 15+ presets",
         "Dynamic batch repricing with automatic 5% EA tax deductions",
         "Guaranteed day-one compatibility for EA Sports FC 26 & FC 27",
@@ -257,7 +257,7 @@ export const ravenData: CompetitorData = {
 
   keyStatistics: [
     { label: "Execution Latency", value: "Sub-20ms (Elite) vs 70ms–140ms (Raven)", source: "In-Memory WebSocket vs Tampermonkey DOM" },
-    { label: "Anti-Ban Protection", value: "Humanization++ / 0 Bans (Elite) vs High Soft-Ban Rate (Raven)", source: "Behavioral Telemetry Analysis" },
+    { label: "Anti-Ban Protection", value: "Humanization++ / Humanization++ (Elite) vs High Soft-Ban Rate (Raven)", source: "Behavioral Telemetry Analysis" },
     { label: "AI SBC Chemistry Solver", value: "Yes, Sub-500ms (Elite) vs None (Raven)", source: "Feature Matrix Audit" },
     { label: "Update Reliability", value: "Continuous Automated Updates (Elite) vs Abandoned Scripts (Raven)", source: "Release Cadence Verification" },
   ],
@@ -282,7 +282,7 @@ export const ravenData: CompetitorData = {
       winner: "elite",
     },
     {
-      feature: "Neural AI SBC Chemistry Solver",
+      feature: "Auto-Bidding & Multi-Filter Search",
       elite: "Included (Solves & auto-buys in <500ms)",
       competitor: "None (Manual solving & buying only)",
       winner: "elite",
@@ -349,7 +349,7 @@ export const ravenData: CompetitorData = {
     },
     {
       feature: "Overall Value & Return on Investment",
-      elite: "Dominant: Maximum profit, sub-20ms speed, 0 bans",
+      elite: "Dominant: Maximum profit, sub-20ms speed, no ban reports to date",
       competitor: "High soft-ban frequency and broken selectors",
       winner: "elite",
     },
@@ -364,7 +364,7 @@ export const ravenData: CompetitorData = {
     {
       question: "Why do users report frequent transfer market soft bans with Raven?",
       answer:
-        "Raven relies on simple `setTimeout` delay loops that execute search requests at mechanical, uniform intervals. EA's modern behavioral telemetry systems detect this rigid request cadence with near-zero interval variance, automatically issuing 12- to 48-hour transfer market soft bans. Elite FUT SNIPER prevents this with Humanization++ mode, utilizing authentic Gaussian distribution jitter, natural fatigue breaks, and organic micro-hesitations (0 bans recorded).",
+        "Raven relies on simple `setTimeout` delay loops that execute search requests at mechanical, uniform intervals. EA's modern behavioral telemetry systems detect this rigid request cadence with near-zero interval variance, automatically issuing 12- to 48-hour transfer market soft bans. Elite FUT SNIPER prevents this with Humanization++ mode, utilizing authentic Gaussian distribution jitter, natural fatigue breaks, and organic micro-hesitations (no ban reports to date).",
     },
     {
       question: "How does Elite FUT SNIPER's sub-20ms speed compare to Raven?",
@@ -372,9 +372,9 @@ export const ravenData: CompetitorData = {
         "Raven operates by querying HTML elements and firing synthetic browser click events, introducing 70ms to 140ms of DOM latency and competing with the Web App's main rendering thread. Elite FUT SNIPER executes buy orders directly through in-memory WebSockets in under 20ms, bypassing DOM rendering completely and winning competitive 59th-minute snipes.",
     },
     {
-      question: "Does Raven have an AI SBC solver?",
+      question: "Does Raven have an AI SBC Solver (Beta)?",
       answer:
-        "No. Raven provides only basic Futbin price lookups and has no squad-building challenge or fodder management features. Users must manually look up external SBC solutions, verify chemistry ratings, and search for each card individually. Elite FUT SNIPER includes a deep neural AI SBC solver that automatically evaluates your club's untradeable cards, calculates optimal chemistry solutions, and auto-buys missing requirements in under 500ms.",
+        "No. Raven provides only basic Futbin price lookups and has no squad-building challenge or fodder management features. Users must manually look up external SBC solutions, verify chemistry ratings, and search for each card individually. Elite FUT SNIPER includes a deep AI SBC Solver (in beta — not live yet) that automatically evaluates your club's untradeable cards, calculates optimal chemistry solutions, and auto-buys missing requirements in under 500ms.",
     },
     {
       question: "Why does Raven break whenever EA updates the Web App?",

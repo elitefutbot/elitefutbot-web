@@ -4,13 +4,14 @@ import { Sparkles, ArrowRight, ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "EA FC 27 SBC Solutions: Cheapest Squad Costs | Elite FUT Bot",
+    absolute: "EA FC 27 SBC Solutions Preview (Example Templates) | Elite FUT Bot",
   },
-  description: "Browse cheapest EA FC 27 & FC 26 SBC solutions for every active challenge. Filter Icon and Promo SBCs with real-time coin cost estimates.",
+  description: "Preview of example SBC solution templates while our live EA FC 27 AI SBC Solver is in beta development.",
+  robots: { index: false, follow: true },
   alternates: { canonical: "https://www.elitefutbot.com/sbc-solver" },
   openGraph: {
-    title: "EA FC 27 SBC Solutions: Cheapest Squad Costs | Elite FUT Bot",
-    description: "Browse every active EA FC Squad Building Challenge solution with cheapest market prices.",
+    title: "EA FC 27 SBC Solutions Preview (Example Templates) | Elite FUT Bot",
+    description: "Preview of example SBC solution templates while our live AI SBC Solver is in beta development.",
     url: "https://www.elitefutbot.com/sbc-solver",
     siteName: "Elite FUT SNIPER",
     type: "website",
@@ -18,8 +19,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EA FC 27 SBC Solutions: Cheapest Squad Costs | Elite FUT Bot",
-    description: "Browse active SBC solutions and cheapest squad costs.",
+    title: "EA FC 27 SBC Solutions Preview | Elite FUT Bot",
+    description: "Example SBC solution templates while our AI SBC Solver is in beta development.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   }
 };
@@ -173,15 +174,15 @@ export default function SBCSolutionsDatabasePage() {
           
           {/* Header section */}
           <div className="space-y-4 text-center max-w-3xl mx-auto">
-            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-bold uppercase tracking-widest text-primary">
-              <span className="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
-              SBC Solutions Database • Live Prices
+            <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-400/10 border border-amber-400/30 text-xs font-bold uppercase tracking-widest text-amber-300">
+              <span className="w-2 h-2 rounded-full bg-amber-300"></span>
+              SBC Solutions Preview • Example Templates
             </div>
             <h1 className="text-3xl sm:text-5xl font-black font-headline tracking-tight uppercase">
               EA FC 27 &amp; FC 26 <span className="text-primary italic ml-2">SBC SOLUTIONS</span>
             </h1>
             <p className="text-sm sm:text-base text-gray-400 font-medium leading-relaxed">
-              Explore active Squad Building Challenges, estimated coin costs, and optimal 33/33 chemistry squad builds.
+              Sample preview templates only — prices and expiry timers below are placeholders while our live AI SBC Solver is in beta development.
             </p>
           </div>
 

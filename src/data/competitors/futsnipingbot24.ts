@@ -28,8 +28,8 @@ export const futSnipingBot24Data: CompetitorData = {
   elitePros: [
     "Actively maintained by full-time software architects with continuous updates and 24/7 VIP support",
     "Sub-20ms direct in-memory WebSocket response time that wins competitive meta snipes",
-    "Built-in neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with authentic Gaussian micro-jitter and Bézier mouse dynamics (0 bans to date)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
     "Official 1-click Google Chrome Web Store installation under strict Manifest V3 sandbox standards",
     "Single flat €19.90/year license covering both FC 26 and FC 27 with guaranteed day-one access",

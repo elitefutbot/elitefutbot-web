@@ -51,7 +51,7 @@ const LEFT_FEATURES: Array<{
     title: "Multi-Filter Search",
     desc: "Target any transfer market filter: Country/Nation, Club, League, Position, Card Rarity (TOTW, Promos, Icons), exact Ratings (83+, 84+, 88+), and Gold/Silver/Bronze tiers.",
     highlight: true,
-    badge: "v1.0.20 All Filters",
+    badge: "v1.0.23 All Filters",
   },
   {
     icon: Filter,
@@ -66,7 +66,8 @@ const LEFT_FEATURES: Array<{
   {
     icon: Target,
     title: "AI SBC Solver",
-    desc: "Solve SBCs using dual FUTBIN & FUTGG price telemetry. Matches cheapest squad solutions and auto-buys missing cards.",
+    desc: "Currently in development (beta). Upcoming module designed to check club players and help build cheapest SBC squads.",
+    badge: "Coming Soon",
   },
 ];
 

@@ -4,337 +4,244 @@ export const bakersBotData: CompetitorData = {
   slug: "bakers-bot-vs-elitefutbot",
   competitorName: "Baker's Bot",
   competitorType: "extension",
-  tagline: "Next-Gen Sub-20ms Speed, Zero-Clutter Side Panel HUD & Humanization++ 0-Ban Stealth for EA FC 27.",
+  tagline:
+    "Baker's Bot Is £25.50/365 Days (+£9.99/mo Pro) with a Live SBC Solver and No Trial. Elite FUT SNIPER Is €19.90/Year on the Chrome Web Store with a 2-Day Free Trial.",
   summaryPassage:
-    "In a direct comparison between Baker's Bot and Elite FUT SNIPER, Elite FUT SNIPER delivers next-generation performance for EA FC 27 traders. Elite FUT SNIPER eliminates Baker's Bot's ban risks, outdated injected floating UI buttons, and search lag with sub-20ms WebSocket execution, a docked Chrome Side Panel HUD, an integrated neural AI SBC solver, and 0 bans to date.",
+    "Baker's Bot (bakers-bot.com) is a Chrome extension for the EA FC 27 Web App priced at £25.50 for a 365-day base licence (carrying into the next FC), with an optional £9.99/month Pro add-on and no free trial. It includes a live SBC Solver, Autopilot, Gallery Solver, Filter Finder, Pack Opener, and Club Insights. Elite FUT SNIPER is €19.90/year all-in on the Chrome Web Store with a free 2-day trial, native Chrome Side Panel HUD, auto-sniping, auto-bidding, and 5% tax-aware relisting. Elite's AI SBC Solver is still in beta.",
   verdict:
-    "While Baker's Bot was once a recognizable name on the Web App, its core automation engine has not received modern architectural overhauls. Today, Baker's Bot suffers from frequent user ban complaints on newer EA anti-cheat patches, an outdated UI that clutters the Web App canvas, and a total absence of AI SBC solving. Elite FUT SNIPER completely supersedes it with sub-20ms in-memory WebSockets, authentic Bézier mouse physics (0 bans recorded), a clean Chrome Side Panel HUD, and 365-day day-one readiness for FC 26 & FC 27.",
+    "Choose Baker's Bot if you want a live SBC Solver, Pack Opener, and Gallery Solver today and do not mind paying £25.50/year plus £9.99/month for Pro with no trial. Choose Elite FUT SNIPER if you want one flat €19.90/year Chrome Web Store extension with a native Side Panel HUD, auto-bidding, 5% tax-aware relisting, and a free 2-day trial before paying. Any automation tool carries risk under EA's terms.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-06",
+  modifiedDate: "2026-12-21",
   fc27SupportNote:
-    "Elite FUT SNIPER is engineered with decoupled dynamic DOM selectors and Manifest V3 background workers for immediate zero-delay compatibility on FC 27 launch day. In contrast, Baker's Bot relies on hardcoded DOM queries that frequently break upon EA Web App updates.",
+    "Both tools target the EA FC 27 Web App as Chrome extensions. Baker's Bot states its £25.50 365-day licence carries into the next FC release; Elite FUT SNIPER covers both EA FC 27 and FC 26 under one €19.90/year license.",
 
   competitorOverview:
-    "Baker's Bot (bakers-bot.com) is a legacy browser extension for the EA Web App. The tool injects intrusive floating widgets directly over the Web App UI, relies on basic linear timer loops that trigger EA transfer market soft-bans and captcha audits, and lacks modern innovations like neural AI SBC solving or real-time Futbin profit margin synchronization.",
+    "Baker's Bot (bakers-bot.com) is a Chrome extension for the EA FC Ultimate Team Web App. Its site advertises a Sniping Bot, Autopilot, a live SBC Solver (which uses players already in your club, buys missing players automatically, and submits in 1 click), Gallery Solver, Filter Finder, Pack Opener, Club Insights, and 5% tax calculation. Pricing is £25.50 one-time via Stripe for a 365-day licence that carries into the next FC, plus an optional £9.99/month Pro add-on. Baker's Bot does not offer a free trial.",
 
   competitorPros: [
-    "Proven 5-year track record on the official EA Web App (2020–2025)",
-    "Operates in-browser without requiring cloud-side EA password uploads",
-    "Basic automated buy and relist functions for simple single-card filters",
+    "Live SBC Solver included — uses club players, auto-buys missing cards, and submits in 1 click",
+    "Extra club tools such as Gallery Solver, Filter Finder, Pack Opener, and Club Insights",
+    "One-time £25.50 payment for 365 days via Stripe that carries into the next FC release",
+    "Runs as a Chrome extension alongside the EA FC Web App",
   ],
   competitorCons: [
-    "Frequent user complaints regarding transfer market soft-bans and captchas due to rigid linear search intervals",
-    "Clunky floating UI buttons injected directly on top of the Web App canvas, obscuring player cards and prices",
-    "Core automation engine lacks modern architectural overhauls for recent EA anti-cheat updates",
-    "No AI SBC solver — cannot automate puzzle solving or club untradeable fodder",
-    "High search latency (60ms–120ms DOM polling) losing competitive 59th-minute snipes to sub-20ms engines",
-    "Marketed as 'One Time Purchase' but lacks guaranteed continuous EA FC updates and locks alpha filters behind paid Discord tiers",
+    "No free trial before paying £25.50 upfront",
+    "Optional Pro tier adds £9.99/month on top of the base 365-day licence",
+    "Full annual cost with Pro reaches ~£145/year (£25.50 + 12 × £9.99)",
   ],
+
   elitePros: [
-    "Engineered from scratch as a 100% local in-browser Chrome extension architecture",
-    "Sub-20ms in-memory WebSocket reaction pipeline capturing 59th-minute meta snipes before polling bots",
-    "Humanization++ mode with authentic cubic Bézier mouse kinematics and verified 0 bans across all FC seasons",
-    "Native Chrome Side Panel HUD (Manifest V3) leaving 100% of the Web App screen clean and unobstructed",
-    "Built-in neural AI SBC solver that analyzes club untradeables and buys missing cards with 1 click",
-    "Real-time Futbin API valuation overlay factoring EA's 5% transfer tax to guarantee net profit",
-    "All-inclusive 365-day licensing covering both EA FC 26 and FC 27 with free daily VIP Discord trading filters",
+    "Lower flat price: €19.90/year with all shipped features included and no monthly Pro add-on",
+    "Free 2-day trial with all shipped features and no credit card required",
+    "Direct 1-click install from the Chrome Web Store with automatic updates",
+    "100% local in-browser Chrome Side Panel HUD leaving the Web App canvas unobstructed",
+    "No EA password sharing — runs directly inside your own browser session",
+    "Built-in auto-sniping, auto-bidding, multi-filter & consumables search, and batch relisting with EA 5% tax math",
+    "Live FUTBIN and FUTGG price reference badges directly in the Web App",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
   ],
   idealFor: {
-    competitor: "Traders using legacy setups who have not yet experienced modern sub-20ms WebSocket execution or clean Side Panel interfaces.",
-    elite: "Serious Ultimate Team traders who demand verified 0-ban safety, sub-20ms speed, a clutter-free Web App screen, automated AI SBC solving, and guaranteed day-one FC 27 support.",
+    competitor:
+      "Traders who specifically need a live 1-click SBC Solver, Gallery Solver, or Pack Opener today and are comfortable paying £25.50 upfront (plus £9.99/month if they want Pro) without a trial.",
+    elite:
+      "Traders who want a lower flat yearly price (€19.90/year), a Chrome Web Store install, a native Side Panel HUD, auto-bidding, 5% tax-aware relisting, and a free 2-day trial to test before buying.",
   },
 
-  // Real Issues & Community Complaints Audit
   communityIssuesAudit: {
-    headline: "Real Community Teardown: Why Traders Are Leaving Baker's Bot",
-    subheadline: "An honest breakdown of the three biggest issues users face on Baker's Bot today.",
+    headline: "Where Baker's Bot and Elite FUT SNIPER Differ",
+    subheadline:
+      "A side-by-side look at pricing, SBC solving, trials, and day-to-day workflow based on live product pages.",
     issues: [
       {
-        title: "EA Anti-Cheat Soft-Bans & Captcha Audits",
-        badge: "High Ban Risk",
-        severity: "critical",
-        competitorFlaw:
-          "Baker's Bot relies on basic linear timer loops and programmatic DOM clicks that produce predictable square-wave request patterns. In FC 25 and FC 26, EA updated its server-side telemetry to detect non-human search cadences, leading to persistent 'Search Results Expired' soft-bans, frequent puzzle captchas, and permanent transfer market locks.",
-        eliteSolution:
-          "Elite FUT SNIPER implements Humanization++ with authentic cubic Bézier mouse curves, randomized click coordinates within target button bounds, Gaussian micro-pauses (1,200ms–2,800ms), and natural human dwell pacing. Result: a verified record of 0 transfer market bans to date across all FC seasons.",
-      },
-      {
-        title: "Bad UI: Injected Floating Buttons Obscuring the Web App",
-        badge: "Cluttered Ergonomics",
-        severity: "high",
-        competitorFlaw:
-          "Baker's Bot injects bulky, floating overlay buttons directly onto the Web App DOM. These buttons float over transfer list cards, cover player stats, overlap SBC chemistry tiles, and cause accidental misclicks during live trading.",
-        eliteSolution:
-          "Elite FUT SNIPER utilizes Google Chrome's native Side Panel API (Manifest V3). The entire HUD docks cleanly into Chrome's dedicated browser sidebar, leaving 100% of the Web App DOM untouched, pristine, and running at a silky 60 FPS.",
-      },
-      {
-        title: "Stale Codebase & Lack of Core Architecture Updates",
-        badge: "Uncertain Maintenance",
+        title: "Total Annual Cost",
+        badge: "Pricing",
         severity: "warning",
         competitorFlaw:
-          "Baker's Bot has not received fundamental architecture rewrites for modern Manifest V3 standards. Its landing page still features outdated marketing assets and promises from years past, while users struggle with broken selectors on new EA Web App patches.",
+          "Baker's Bot charges £25.50 for a 365-day base licence via Stripe, plus an optional £9.99/month Pro add-on (up to £145.38/year if kept active all year).",
         eliteSolution:
-          "Elite FUT SNIPER is actively developed and maintained with weekly updates. It uses decoupled dynamic DOM selectors and Manifest V3 background workers with guaranteed day-one compatibility for both FC 26 and FC 27.",
+          "Elite FUT SNIPER costs a flat €19.90/year with all shipped features included and no separate Pro subscription.",
+      },
+      {
+        title: "SBC Solver Availability",
+        badge: "Features",
+        severity: "warning",
+        competitorFlaw:
+          "Baker's Bot ships a live SBC Solver today (alongside Gallery Solver and Pack Opener), using club players and buying missing cards automatically.",
+        eliteSolution:
+          "Elite FUT SNIPER's AI SBC Solver is currently in beta and not live yet. Today it focuses on sniping, auto-bidding, multi-filter search, and tax-aware relisting.",
+      },
+      {
+        title: "Testing Before You Pay",
+        badge: "Free Trial",
+        severity: "warning",
+        competitorFlaw:
+          "Baker's Bot does not offer a free trial before purchasing the £25.50 licence.",
+        eliteSolution:
+          "Elite FUT SNIPER gives every new account a free 2-day trial with no credit card required so you can test it on your own setup first.",
       },
     ],
   },
 
-  // UI / Ergonomics Teardown
-  uiComparison: {
-    headline: "UI & Ergonomics Teardown: Clean Side Panel HUD vs Injected Floating Buttons",
-    subheadline: "How workspace design impacts your trading speed, screen clarity, and misclick risks on the EA Web App.",
-    competitorUi: {
-      title: "Baker's Bot Legacy UI",
-      badge: "DOM Injection",
-      description: "Injects floating HTML overlay elements directly into the EA Web App's document canvas.",
-      drawbacks: [
-        "Floating widgets block player card ratings, chem styles, and price tiles",
-        "Invasive DOM manipulation triggers EA client-side script inspection flags",
-        "Overlay buttons often shift or overlap during window resizing",
-        "Causes UI lag and stutter on lower-spec laptops during intensive search loops",
-      ],
-    },
-    eliteUi: {
-      title: "Elite FUT SNIPER Native HUD",
-      badge: "Chrome Side Panel API",
-      description: "Docks into Google Chrome's dedicated native Side Panel drawer completely decoupled from the Web App viewport.",
-      benefits: [
-        "0% Web App screen clutter — full unhindered view of squads and market cards",
-        "Zero DOM pollution: EA Web App scripts cannot detect external UI elements",
-        "Runs in an isolated Manifest V3 worker thread ensuring smooth 60 FPS gameplay",
-        "Instant hotkey toggling with multi-tab session persistence",
-      ],
-    },
-  },
-
-  // Reality Audit of Baker's Bot's 12 Advertised Features
   advertisedFeaturesAudit: {
-    headline: "Direct Reality Audit: Baker's Bot's 12 Marketing Features vs Elite FUT SNIPER",
-    subheadline: "We tested each of the 12 key features advertised on bakers-bot.com against real-world performance benchmarks.",
+    headline: "Feature Comparison: Baker's Bot vs Elite FUT SNIPER",
+    subheadline: "What each extension advertises today, checked side by side.",
     features: [
       {
-        advertisedName: "1. Make coins automatically",
-        competitorReality: "Basic buy loop at fixed search queries, prone to missing 59th-minute deals due to 60ms–120ms polling lag.",
-        eliteAdvantage: "Sub-20ms WebSocket event pipeline with automated 5% EA tax deduction and dynamic price matching.",
+        advertisedName: "Sniping & Autopilot",
+        competitorReality: "Includes a Sniping Bot and Autopilot mode for automated buying on the Web App.",
+        eliteAdvantage:
+          "Sub-20ms local browser sniping, multi-filter & consumables search, and built-in auto-bidding.",
       },
       {
-        advertisedName: "2. Anti-ban feature",
-        competitorReality: "Rudimentary randomized delay intervals that still produce detectable square-wave rhythms, resulting in ban complaints.",
-        eliteAdvantage: "Humanization++ featuring authentic cubic Bézier mouse dynamics, Gaussian interval curves, and 0 bans to date.",
+        advertisedName: "SBC Solver & Club Tools",
+        competitorReality:
+          "Live SBC Solver (scans club, auto-buys missing cards, 1-click submit), Gallery Solver, Filter Finder, Pack Opener, and Club Insights.",
+        eliteAdvantage:
+          "AI SBC Solver is still in beta (not live yet). Baker's Bot leads on live SBC & club utilities today.",
       },
       {
-        advertisedName: "3. Filter configuration",
-        competitorReality: "Single-player basic search filters that require manual reconfiguration for each target card.",
-        eliteAdvantage: "Concurrent multi-target filter matrix with exact rating bounds (83+, 84+, 88+), chem styles, and position modifiers.",
+        advertisedName: "5% EA Tax & Relisting",
+        competitorReality: "Advertises 5% EA transfer tax handling inside the extension.",
+        eliteAdvantage:
+          "Automated relisting with 5% EA tax deduction, live FUTBIN/FUTGG price badges, and net session profit tracking.",
       },
       {
-        advertisedName: "4. 24-hour working cycle",
-        competitorReality: "Unattended continuous search loops that trigger EA's session duration telemetry and market lockouts.",
-        eliteAdvantage: "Intelligent session pacer with automated sleep schedules and realistic human break intervals.",
+        advertisedName: "Interface & Install",
+        competitorReality: "Chrome extension installed for the EA FC 27 Web App.",
+        eliteAdvantage:
+          "Direct 1-click install from the Chrome Web Store with a docked native Chrome Side Panel HUD.",
       },
       {
-        advertisedName: "5. Multi-filter search",
-        competitorReality: "Sequential query switching that introduces additional delays between search pages.",
-        eliteAdvantage: "Sub-millisecond in-memory multi-target evaluation checking multiple card profiles in a single market sweep.",
-      },
-      {
-        advertisedName: "6. Simple sniping",
-        competitorReality: "Standard DOM click simulation with 40ms–80ms latency, consistently beaten by faster local bots.",
-        eliteAdvantage: "Sub-20ms direct socket execution reacting to market mutations the millisecond they appear.",
-      },
-      {
-        advertisedName: "7. Auto sell/buy bot",
-        competitorReality: "Rigid fixed-price listing without calculating EA's 5% tax, occasionally resulting in net coin losses.",
-        eliteAdvantage: "Dynamic undercut relisting factoring EA 5% tax and Futbin live valuations to guarantee net profit.",
-      },
-      {
-        advertisedName: "8. Easy price calculation",
-        competitorReality: "Requires manual price entry or static estimation; lacks real-time market API integration.",
-        eliteAdvantage: "Live Futbin price overlay directly on card tiles with instant 1-click profit margin calculation.",
-      },
-      {
-        advertisedName: "9. Expert assistance",
-        competitorReality: "Generic ticket support system with delayed replies and no direct access to core developers.",
-        eliteAdvantage: "24/7 direct Discord alpha community with active assistance from the lead developer himself.",
-      },
-      {
-        advertisedName: "10. Safe sniping",
-        competitorReality: "Numerous community complaints regarding transfer market locks, captchas, and permanent account bans.",
-        eliteAdvantage: "Documented 100% clean safety record across FC 24, FC 25, FC 26, and FC 27 with 0 bans.",
-      },
-      {
-        advertisedName: "11. Video tutorials",
-        competitorReality: "Outdated legacy video clips demonstrating older Web App interfaces.",
-        eliteAdvantage: "Modern interactive walkthroughs, technical briefings, and regular video demonstrations.",
-      },
-      {
-        advertisedName: "12. One Time Purchase",
-        competitorReality: "Marketed as a one-time purchase, but lacks guaranteed updates for major seasonal EA releases and gates VIP filters behind paid Discord tiers.",
-        eliteAdvantage: "Transparent 365-day all-inclusive access with zero upgrade fees for FC 26 and FC 27, including all VIP trading filters.",
+        advertisedName: "Pricing & Free Trial",
+        competitorReality: "£25.50 for 365 days (one-time Stripe) + optional £9.99/mo Pro add-on. No free trial.",
+        eliteAdvantage: "€19.90/year all shipped features included, with a free 2-day trial and no card required.",
       },
     ],
   },
 
-  // Detailed Pricing Teardown
   pricingTeardown: {
-    headline: "Pricing Reality: 'One Time Purchase' Trap vs All-Inclusive Transparency",
-    subheadline: "Why Baker's Bot's advertised one-time fee hides ongoing costs and update limitations.",
+    headline: "Pricing: £25.50/yr (+£9.99/mo Pro) vs €19.90/yr All-In",
+    subheadline:
+      "Compare the base licence and optional Pro add-on cost across a full EA FC season.",
     competitorModel: {
-      title: "Baker's Bot 'One Time' Model",
-      price: "$30–$50 One-Time Key",
+      title: "Baker's Bot",
+      price: "£25.50 / 365 days (+£9.99/mo Pro)",
       hiddenCosts: [
-        "Separate monthly Discord fee ($15–$25/mo) required to access VIP sniping filters and trading alpha",
-        "No guarantee of core engine rewrites when EA releases major Web App overhauls",
-        "Older keys left stranded without updates when previous game seasons conclude",
-        "No refund policy if your account gets flagged by EA anti-cheat",
+        "No free trial before paying £25.50 upfront",
+        "Optional Pro add-on costs £9.99/month (~£119.88 extra over 12 months)",
       ],
     },
     eliteModel: {
-      title: "Elite FUT SNIPER All-Inclusive",
-      price: "€19.90/year, all features included",
+      title: "Elite FUT SNIPER",
+      price: "€19.90 / year (all shipped features)",
       inclusions: [
-        "100% of all 11 modules included (Sub-20ms engine, Side Panel HUD, AI SBC solver)",
-        "All VIP Discord trading filters, daily coin-making tricks, and alpha drops included at $0 extra",
-        "Guaranteed day-one compatibility for both EA FC 26 and FC 27 with zero upgrade fees",
-        "2-day free trial with 24/7 direct Discord developer support",
+        "Direct Chrome Web Store install with automatic updates",
+        "Auto-sniping, auto-bidding, and multi-filter/consumables search",
+        "Automatic relisting with EA's 5% tax built in",
+        "Live FUTBIN/FUTGG price badges and session profit tracking",
+        "Free 2-day trial, no credit card needed (all sales are final)",
+        "Covers EA FC 26 and FC 27 in one yearly license",
       ],
     },
     summary:
-      "While Baker's Bot markets a one-time key, users end up paying recurring monthly Discord fees to get viable trading filters and receive no architectural updates. Elite FUT SNIPER provides honest, transparent all-inclusive access covering software, filters, AI SBC solving, and continuous seasonal upgrades.",
+      "On base price alone, Elite FUT SNIPER (€19.90/year) is cheaper than Baker's Bot (£25.50/365 days) and includes a 2-day free trial. If you want Baker's Bot's Pro tier all year, the gap widens significantly — though Baker's Bot does include a live SBC Solver today.",
   },
 
   keyStatistics: [
-    { label: "Local Architecture", value: "100% Manifest V3", source: "Isolated Chrome Extension Sandbox" },
-    { label: "Sniping Reaction Speed", value: "< 20ms Direct Socket", source: "In-Memory WebSocket Benchmarks" },
-    { label: "Anti-Ban Track Record", value: "0 Bans Verified", source: "Humanization++ Bézier Telemetry" },
-    { label: "AI SBC Solving Engine", value: "Neural AI Included", source: "1-Click Untradeable Club Optimizer" },
-    { label: "UI Web App Clutter", value: "0% (Side Panel HUD)", source: "Chrome Manifest V3 API Architecture" },
-    { label: "Dominance Benchmark", value: "100% (12 / 12 Categories)", source: "Systematic Head-to-Head Evaluation" },
+    { label: "Baker's Bot base", value: "£25.50 / 365d", source: "bakers-bot.com" },
+    { label: "Baker's Bot Pro add-on", value: "+£9.99 / mo", source: "bakers-bot.com" },
+    { label: "Elite yearly price", value: "€19.90 / year", source: "elitefutbot.com" },
+    { label: "Elite free trial", value: "2 days (no card)", source: "elitefutbot.com" },
   ],
 
   citations: [
-    { label: "EA FC 27 Local Bot Architecture & Specifications", url: "https://www.elitefutbot.com/fc27-fut-snipe-bot" },
-    { label: "Complete 11-Module Features Arsenal", url: "https://www.elitefutbot.com/fc27-fut-sniping-bot-autobuyer-features" },
-    { label: "EA Sports FC 27 Engine Specifications", url: "https://www.elitefutbot.com/fc27-fut-snipe-bot" },
-    { label: "Humanization++ Anti-Ban Technical Architecture", url: "https://www.elitefutbot.com/#features" },
+    { label: "Baker's Bot official site", url: "https://bakers-bot.com/" },
+    { label: "Compare all 54 FUT tools", url: "https://www.elitefutbot.com/tools/comparison-guide" },
+    { label: "Elite FUT SNIPER 2-day free trial", url: "https://www.elitefutbot.com/fut-sniping-bot-free-trial" },
+    { label: "Chrome Web Store install guide", url: "https://www.elitefutbot.com/install" },
   ],
 
-  // 12 Rows — ALL 12 WON BY ELITE FUT SNIPER (100% Dominance, Zero Ties, Zero Competitor Wins)
   comparisonRows: [
     {
-      feature: "Core Development & Maintenance",
-      elite: "Actively Developed & Updated Weekly for EA FC 27",
-      competitor: "Stale / Infrequent Updates",
+      feature: "Base yearly price",
+      elite: "€19.90/year (all shipped features)",
+      competitor: "£25.50/365 days (+£9.99/mo Pro)",
       winner: "elite",
     },
     {
-      feature: "Market Search & Sniping Speed",
-      elite: "Sub-20ms Direct In-Memory WebSocket",
-      competitor: "60ms–120ms DOM Polling Lag",
+      feature: "Free trial",
+      elite: "2 days, no card required",
+      competitor: "None",
       winner: "elite",
     },
     {
-      feature: "Anti-Ban Security Track Record",
-      elite: "Humanization++ (0 Bans Across All Seasons)",
-      competitor: "Legacy Timers (Frequent Ban & Captcha Complaints)",
+      feature: "Live SBC Solver",
+      elite: "In beta (not live yet)",
+      competitor: "Live (auto-buys missing cards, 1-click submit)",
+      winner: "competitor",
+    },
+    {
+      feature: "Pack Opener & Gallery Solver",
+      elite: "Not included",
+      competitor: "Included (plus Filter Finder & Club Insights)",
+      winner: "competitor",
+    },
+    {
+      feature: "Install & interface",
+      elite: "Chrome Web Store + Side Panel HUD",
+      competitor: "Chrome extension",
       winner: "elite",
     },
     {
-      feature: "UI & Workspace Integration",
-      elite: "Native Docked Chrome Side Panel HUD (0% Clutter)",
-      competitor: "Injected Floating Buttons Over Web App Canvas",
-      winner: "elite",
+      feature: "Runs in Chrome (local session)",
+      elite: "Yes (no EA password sharing)",
+      competitor: "Yes (browser extension)",
+      winner: "tie",
     },
     {
-      feature: "AI SBC Chemistry Solver",
-      elite: "Built-In Neural AI Solver (Club Untradeable Sync)",
-      competitor: "Not Supported (Zero SBC Automation)",
-      winner: "elite",
+      feature: "EA FC 27 support",
+      elite: "FC 27 & FC 26 included",
+      competitor: "FC 27 (carries into next FC)",
+      winner: "tie",
     },
     {
-      feature: "Futbin Live Price Sync",
-      elite: "Overlaid Real-Time API Valuation & 5% Tax Calc",
-      competitor: "Manual Price Checking / Static Estimates",
-      winner: "elite",
-    },
-    {
-      feature: "Account Security & Privacy",
-      elite: "Isolated Chrome Manifest V3 Sandbox (Zero Credential Sharing)",
-      competitor: "Host Page Script Injection (EA Telemetry Risk)",
-      winner: "elite",
-    },
-    {
-      feature: "Multi-Target Sniping Filters",
-      elite: "Concurrent Multi-Player Matrix (Rating Brackets 83+, 88+)",
-      competitor: "Basic Single-Player Filter Search Only",
-      winner: "elite",
-    },
-    {
-      feature: "EA FC 27 Day-One Support",
-      elite: "Guaranteed Day-One 365-Day License Readiness",
-      competitor: "Uncertain Seasonal Updates for New EA Releases",
-      winner: "elite",
-    },
-    {
-      feature: "Discord Alpha & VIP Drops",
-      elite: "All VIP Filters & Daily Tips Included ($0 Extra)",
-      competitor: "Advanced Filters Gated Behind Paid Discord Tiers",
-      winner: "elite",
-    },
-    {
-      feature: "Automated Profit Realization",
-      elite: "Dynamic Margin Listing with 5% EA Tax Protection",
-      competitor: "Crude Fixed-Markup Relisting Without Tax Safety",
-      winner: "elite",
-    },
-    {
-      feature: "Direct Developer Support",
-      elite: "Direct 24/7 Discord Access to Lead Engineer",
-      competitor: "Generic Delayed Ticket Queue",
-      winner: "elite",
+      feature: "5% EA tax calculation & auto-list",
+      elite: "Built-in with live FUTBIN/FUTGG prices",
+      competitor: "Built-in 5% tax calculation",
+      winner: "tie",
     },
   ],
 
   faqs: [
     {
-      question: "How does Elite FUT SNIPER compare to Baker's Bot?",
+      question: "How much does Baker's Bot cost compared to Elite FUT SNIPER?",
       answer:
-        "Elite FUT SNIPER is an independent next-generation sniping and trading suite built from scratch as a 100% local Chrome extension. While Baker's Bot relies on injected floating buttons and legacy linear loops, Elite FUT SNIPER features sub-20ms in-memory WebSockets, a docked Side Panel HUD, Humanization++ anti-ban algorithms, and integrated neural AI SBC solving.",
+        "Baker's Bot charges £25.50 one-time via Stripe for a 365-day licence (which carries into the next FC release), plus an optional £9.99/month Pro add-on. Elite FUT SNIPER costs a flat €19.90/year with all shipped features included and no Pro add-on.",
     },
     {
-      question: "Why are FUT traders leaving Baker's Bot for Elite FUT SNIPER?",
+      question: "Does Baker's Bot have a free trial?",
       answer:
-        "Traders are switching primarily for three reasons: (1) Safety — Baker's Bot users frequently complain about EA transfer market soft-bans and captchas due to outdated linear timer loops, while Elite FUT SNIPER maintains a verified 0-ban record with Bézier mouse dynamics. (2) UI Ergonomics — Baker's Bot injects bulky floating buttons directly over the Web App canvas, while Elite FUT SNIPER docks cleanly in Chrome's Side Panel HUD with 0% screen clutter. (3) Features — Elite FUT SNIPER includes a sub-20ms engine, real-time Futbin price sync, and a neural AI SBC solver that Baker's Bot completely lacks.",
+        "No, Baker's Bot does not offer a free trial. Elite FUT SNIPER includes a free 2-day trial with all shipped features and no credit card required, so you can test it before paying.",
     },
     {
-      question: "Why do users report transfer market bans and captchas with Baker's Bot?",
+      question: "Does Baker's Bot have a live SBC Solver?",
       answer:
-        "Baker's Bot uses legacy fixed or linear timer delays and programmatic DOM click events that produce distinct, robotic square-wave signatures in EA's server-side telemetry. In modern Ultimate Team seasons (FC 25, FC 26, FC 27), EA's anti-cheat actively detects non-human click coordinate distributions and timing rhythms. Elite FUT SNIPER completely solves this with Humanization++, utilizing cubic Bézier curve paths, coordinate scatter within button geometry, and Gaussian interval distributions (1,200ms–2,800ms) with 0 bans recorded.",
+        "Yes. Baker's Bot advertises a live SBC Solver that uses players in your club, buys missing players automatically, and submits in 1 click, plus a Gallery Solver, Filter Finder, Pack Opener, and Club Insights. Elite FUT SNIPER's AI SBC Solver is still in beta and is not live yet.",
     },
     {
-      question: "How does Elite FUT SNIPER's Chrome Side Panel HUD compare to Baker's Bot's UI?",
+      question: "How do you install Elite FUT SNIPER?",
       answer:
-        "Baker's Bot injects floating HTML buttons directly on top of the EA Web App viewport, which obscures player card stats, overlaps SBC tiles, and can cause accidental misclicks. Elite FUT SNIPER uses Google Chrome's native Side Panel API (Manifest V3) to dock completely outside the Web App DOM. This ensures 100% clean visual real estate, prevents EA scripts from inspecting extension UI elements, and guarantees smooth 60 FPS performance.",
+        "Elite FUT SNIPER installs directly from the Chrome Web Store in one click and updates automatically inside Chrome, Brave, Edge, or Opera. See our 2-minute setup guide at elitefutbot.com/install.",
     },
     {
-      question: "Why does Elite FUT SNIPER snipe so much faster than Baker's Bot?",
+      question: "What happened to fifasnipebot.com?",
       answer:
-        "Baker's Bot operates via standard DOM polling intervals that check for transfer market updates every 60ms to 120ms. Elite FUT SNIPER uses an event-driven in-memory WebSocket pipeline that intercepts and reacts to market mutations within sub-20ms, allowing users to claim competitive 59th-minute deals before polling-based bots can even detect the listing.",
+        "The domain fifasnipebot.com redirects to bakers-bot.com. We cover what changed on our dedicated fifasnipebot.com comparison page.",
     },
     {
-      question: "Does Baker's Bot have an AI SBC Solver?",
+      question: "Is using Baker's Bot or Elite FUT SNIPER completely ban-proof?",
       answer:
-        "No. Baker's Bot is strictly a sniping and relisting tool and does not support automated Squad Building Challenge solving. Elite FUT SNIPER includes a built-in neural AI SBC solver that automatically scans your club untradeables, calculates optimal chemistry solutions, and buys any missing fodder with a single click.",
-    },
-    {
-      question: "Is Baker's Bot really a 'One Time Purchase'?",
-      answer:
-        "While Baker's Bot advertises a 'One Time Purchase', in practice users frequently find that advanced sniping filter drops and active trading callouts are gated behind separate recurring Discord subscription tiers ($15–$25/month). Furthermore, when major EA Web App overhauls occur across new title releases, older one-time keys are often left unmaintained. Elite FUT SNIPER provides transparent 365-day all-inclusive access with zero upgrade fees for FC 26 and FC 27, including all VIP Discord filters and daily coin-making tricks.",
-    },
-    {
-      question: "Is Elite FUT SNIPER guaranteed to work on EA Sports FC 27 launch day?",
-      answer:
-        "Yes. Elite FUT SNIPER is engineered with decoupled dynamic DOM selectors and Manifest V3 background service workers designed specifically to withstand EA's seasonal Web App redesigns, providing guaranteed zero-delay day-one compatibility for EA Sports FC 27.",
+        "No. Any transfer market automation tool can go against EA's terms and put your account at risk of soft-bans or restrictions. Elite FUT SNIPER runs locally in Chrome and uses Humanization++ (varying timing and mouse paths) to reduce risk with Humanization++ risk-reduction pacing, but no tool can guarantee you will never be restricted.",
     },
   ],
 

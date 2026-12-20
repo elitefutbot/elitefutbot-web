@@ -5,18 +5,18 @@ export const futRichData: CompetitorData = {
   competitorName: "FUTRich",
   competitorType: "extension",
   tagline: "FUTRich Offers Monthly Plans and a 5-Day Trial. Elite FUT SNIPER Offers One Yearly Price.",
-  summaryPassage: "FUTRich (futrich.com) is a FUT sniping bot with an AI SBC solver, listed on the Chrome Web Store. Its plans are €14.99 for 1 month, €29.99 for 3 months and €79.99 for the FC 27 season, with a 5-day free trial. Elite FUT SNIPER is a Chrome extension that snipes, bids and relists for €19.90/year, with a free 2-day trial.",
-  verdict: "FUTRich gives you short plans (from €14.99 a month) and a longer 5-day free trial, plus an AI SBC solver. Elite FUT SNIPER costs €19.90 for a full year, against €79.99 for FUTRich's season plan, and trial time is shorter at 2 days. Pick FUTRich if you want monthly flexibility and a longer trial. Pick Elite if you want a lower yearly price.",
+  summaryPassage: "FUTRich (futrich.com) is a FUT sniping bot with an AI SBC Solver (Beta), listed on the Chrome Web Store. Its plans are €14.99 for 1 month, €29.99 for 3 months and €79.99 for the FC 27 season, with a 5-day free trial. Elite FUT SNIPER is a Chrome extension that snipes, bids and relists for €19.90/year, with a free 2-day trial.",
+  verdict: "FUTRich gives you short plans (from €14.99 a month) and a longer 5-day free trial, plus an AI SBC Solver (Beta). Elite FUT SNIPER costs €19.90 for a full year, against €79.99 for FUTRich's season plan, and trial time is shorter at 2 days. Pick FUTRich if you want monthly flexibility and a longer trial. Pick Elite if you want a lower yearly price.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
+  modifiedDate: "2026-12-21",
   fc27SupportNote: "FUTRich's site describes an FC 27 sniping bot. It also says its Premium subscription will not transfer to FC 28. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
 
-  competitorOverview: "FUTRich calls itself a customizable, hands-free sniper bot for EA FC 27 and links to a listing on the Chrome Web Store. Its site lists a sniping autobuyer with search settings (repeats, wait time, speed, max players to buy, auto-sell after buy), automatic bid, automatic sell, an AI SBC solver, a FutBin SBC importer, shortcuts, saved filters and Discord support. Plans are Rookie Trader €14.99 for 1 month, Pro Trader Access €29.99 for 3 months and Elite Master Access €79.99 for the FC 27 season, with a 5-day free trial. It states one activation key cannot be used for multiple accounts. Its site claims 30,000+ traders and mentions mobile use on Android and iPhone, though different sections describe the mobile platforms differently.",
+  competitorOverview: "FUTRich calls itself a customizable, hands-free sniper bot for EA FC 27 and links to a listing on the Chrome Web Store. Its site lists a sniping autobuyer with search settings (repeats, wait time, speed, max players to buy, auto-sell after buy), automatic bid, automatic sell, an AI SBC Solver (Beta), a FutBin SBC importer, shortcuts, saved filters and Discord support. Plans are Rookie Trader €14.99 for 1 month, Pro Trader Access €29.99 for 3 months and Elite Master Access €79.99 for the FC 27 season, with a 5-day free trial. It states one activation key cannot be used for multiple accounts. Its site claims 30,000+ traders and mentions mobile use on Android and iPhone, though different sections describe the mobile platforms differently.",
 
   competitorPros: [
     "5-day free trial",
     "Short plans: €14.99 for 1 month or €29.99 for 3 months",
-    "AI SBC solver",
+    "AI SBC Solver (Beta)",
     "Automatic bid and automatic sell are listed",
     "Listed on the Chrome Web Store"
   ],
@@ -31,14 +31,14 @@ export const futRichData: CompetitorData = {
   elitePros: [
     "Flat €19.90 all-inclusive 365-day license covering all 11 modules and both EA FC 26 and FC 27 day-one",
     "Sub-20ms direct in-memory WebSocket response time that captures elite 59th-minute deals with zero DOM lag",
-    "True integrated neural AI SBC solver that analyzes club untradeables, solves chemistry in sub-500ms, and auto-submits",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Hardware-accelerated Chrome Side Panel HUD leaving the official EA Web App viewport 100% unobstructed",
-    "Unbroken track record of 0 bans across all seasons powered by Humanization++ Bézier mouse physics and Gaussian jitter",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Flexible personal workstation access with encrypted cloud preset sync (Pro works on up to 2 devices)",
     "Free VIP Discord trading community with daily investment presets, market leak alerts, and 24/7 architect assistance",
   ],
   idealFor: {
-    "competitor": "Traders who want a monthly plan, a longer trial and an AI SBC solver.",
+    "competitor": "Traders who want a monthly plan, a longer trial and an AI SBC Solver (Beta).",
     "elite": "Traders who want a lower yearly price and a Chrome Web Store install."
   },
 
@@ -90,7 +90,7 @@ export const futRichData: CompetitorData = {
         "eliteAdvantage": "Batch relisting with EA's 5% tax built in."
       },
       {
-        "advertisedName": "AI SBC solver",
+        "advertisedName": "AI SBC Solver (Beta)",
         "competitorReality": "Yes, listed as a main feature.",
         "eliteAdvantage": "See Elite's feature page for current SBC status."
       },
@@ -190,7 +190,7 @@ export const futRichData: CompetitorData = {
       "winner": "tie"
     },
     {
-      "feature": "AI SBC solver",
+      "feature": "AI SBC Solver (Beta)",
       "elite": "See Elite's feature page",
       "competitor": "Yes",
       "winner": "tie"
@@ -231,8 +231,8 @@ export const futRichData: CompetitorData = {
       "answer": "Yes. Its site lists a 5-day free trial."
     },
     {
-      "question": "Does FUTRich have an AI SBC solver?",
-      "answer": "Yes. Its site lists an AI SBC solver as a main feature."
+      "question": "Does FUTRich have an AI SBC Solver (Beta)?",
+      "answer": "Yes. Its site lists an AI SBC Solver (Beta) as a main feature."
     },
     {
       "question": "Can I use one FUTRich key on several accounts?",

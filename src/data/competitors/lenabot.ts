@@ -30,8 +30,8 @@ export const lenaBotData: CompetitorData = {
   elitePros: [
     "100% lightweight in-browser Chrome Side Panel HUD running on any standard PC or Mac",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that evaluates club untradeables and auto-buys in sub-500ms",
-    "Humanization++ mode with authentic Bézier curve mouse dynamics and Gaussian jitter (0 bans to date)",
+    "One-click install directly from the Chrome Web Store with automatic updates",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
     "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",
     "Single transparent €19.90/year license covering unlimited personal trading with 24/7 VIP Discord support",

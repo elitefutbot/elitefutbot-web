@@ -29,9 +29,9 @@ export const futDroidData: CompetitorData = {
     "Active continuous development with weekly engine updates for EA FC 26 and day-one FC 27 support",
     "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
     "Runs client-side in your own Chrome session",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
+    "One-click install directly from the Chrome Web Store with automatic updates",
     "Docked Chrome Side Panel HUD leaving the official Web App canvas completely unobstructed",
-    "Humanization++ mode with Bézier mouse curves and an unbroken track record of 0 bans to date",
+    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
     "Transparent flat €19.90 365-day access license with all 11 modules included and zero hidden costs",
   ],
   idealFor: {

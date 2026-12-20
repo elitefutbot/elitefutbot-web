@@ -96,8 +96,8 @@ const steps = [
   },
   {
     n: "02",
-    title: "Download and install the extension",
-    body: "Download the ZIP from your account dashboard, turn on Developer Mode in Chrome and load it unpacked. It is not on the Chrome Web Store. The install guide walks through it in about two minutes.",
+    title: "Add it from the Chrome Web Store",
+    body: "Install Elite FUT SNIPER directly from the Chrome Web Store in one click and pin it to your toolbar. Chrome updates it automatically. The install guide walks through the full setup in about two minutes.",
   },
   {
     n: "03",
@@ -335,6 +335,15 @@ export default function FutSnipingBotFreeTrialPage() {
                 Create free account
                 <ArrowRight className="w-4 h-4" />
               </Link>
+              <a
+                href="https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-3 bg-white/5 border border-primary/30 text-primary font-bold text-sm rounded-xl hover:bg-primary/10 transition-all flex items-center justify-center gap-1.5"
+              >
+                Add to Chrome
+                <ChevronRight className="w-4 h-4" />
+              </a>
               <Link
                 href="/install"
                 className="px-6 py-3 bg-white/5 border border-white/10 text-white font-bold text-sm rounded-xl hover:bg-white/10 transition-all flex items-center justify-center gap-1.5"
