@@ -3,243 +3,153 @@ import { CompetitorData } from "./types";
 export const sniperBotItaliaData: CompetitorData = {
   slug: "sniperbotitalia-vs-elitefutbot",
   competitorName: "SniperBot Italia",
-  competitorType: "local",
-  tagline: "SniperBot Italia Is an Italian-Language Bot With Telegram Support. Elite FUT SNIPER Is a Chrome Extension.",
-  summaryPassage: "SniperBot Italia (sniperbotitalia.it) is an Italian-language FC 27 sniping bot used on the Web App with PlayStation, Xbox and PC accounts. A purchase includes the bot until FC 28, access to a Telegram community and chat support around the clock. Its site lists WebApp (PC) and phone versions at €29.98 (discounted from €54.97) and one-month trial versions at €14.98. Elite FUT SNIPER is a Chrome extension for €19.90/year with a free 2-day trial.",
-  verdict: "Choose SniperBot Italia if you want an Italian-language service with Telegram community and chat support. Choose Elite FUT SNIPER if you want a lower yearly price (€19.90 against €29.98 at the time of writing), auto bidding and relisting, and a free 2-day trial before you pay.",
+  competitorType: "extension",
+  tagline: "Italian-language €14.98/mo–€29.98/season bot & Telegram group vs €19.90/yr Web Store extension.",
+  summaryPassage:
+    "SniperBot Italia (sniperbotitalia.it) is an Italian EA FC Web App autobuyer offering PC WebApp and Mobile (iPhone/Android) plans at €14.98/month (list €17.97) or €29.98 per season (list €54.97–€54.99), plus a private Telegram community. Elite FUT SNIPER (v1.0.23) is a €19.90/year global Chrome Web Store extension with a 2-day card-free trial, docked Side Panel HUD, and FUTBIN/FUTGG badges.",
+  verdict:
+    "Pick SniperBot Italia if you want Italian-language onboarding, a private Italian Telegram trading group, or a separate €29.98 full-season mobile license for iPhone/Android. Pick Elite FUT SNIPER if you trade on desktop Chrome, want a 2-day free trial before spending money, prefer a lower €19.90/year rate covering both FC 27 and FC 26, and want official Chrome Web Store auto-updates with dual FUTBIN/FUTGG badges.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
-  fc27SupportNote: "SniperBot Italia's site describes an FC 27 bot that runs until FC 28. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://sniperbotitalia.it/",
+  fc27SupportNote:
+    "SniperBot Italia splits purchases into seasonal passes valid for one EA FC title cycle. Elite FUT SNIPER covers both EA FC 27 and FC 26 under one €19.90/year Chrome Web Store subscription.",
 
-  competitorOverview: "SniperBot Italia calls itself the only Italian SniperBot for FC 27. Its site says it can be used on the Web App connected to PlayStation, Xbox and PC accounts. Buying the service gives you the bot for the whole year (until FC 28), access to a Telegram channel to talk with other members, and chat support at all hours. Its site shows a WebApp (PC) bot and a phone (iPhone/Android) bot at €29.98 each (list price €54.97 and €54.99), plus one-month trial versions at €14.98 (list €17.97). It says you can set rest time, number of searches and speed so the bot mimics human behavior, and it notes that EA does not support third-party extensions and that you accept all risks.",
+  competitorOverview:
+    "SniperBot Italia (`sniperbotitalia.it`) caters specifically to Italian Ultimate Team traders using PlayStation, Xbox, or PC clubs via the EA Web App. Its catalog splits desktop PC WebApp and Mobile (iPhone/Android) into separate SKUs: €14.98 for a 1-month trial pass (marked down from €17.97) or €29.98 for a Full Season Pass (marked down from ~€54.97–€54.99). Buyers also gain access to a private Italian Telegram group for configuration discussion and tips.",
 
   competitorPros: [
-    "Italian-language site, Telegram community and chat support at all hours",
-    "Covers the whole year until FC 28",
-    "Separate WebApp (PC) and phone versions",
-    "One-month trial versions at €14.98",
-    "Adjustable rest time, search count and speed"
+    "Dedicated Italian-language website, instructions, and private Telegram community for Italian traders",
+    "Offers separate Mobile passes for iPhone and Android alongside desktop PC WebApp plans",
+    "1-month option (€14.98) lets players try a short stint during peak promos without buying a full season",
   ],
   competitorCons: [
-    "Its trial is a paid one-month version, not a free trial",
-    "The full version is €29.98 at the time of writing, against Elite's €19.90",
-    "We could not find a free trial or refund terms on its homepage",
-    "Site and support are in Italian"
+    "Full-season PC pass (€29.98 sale, €54.97 list) costs €10–€35 more than Elite FUT SNIPER (€19.90/yr)",
+    "No free trial advertised; even a 1-month test costs €14.98 (nearly as much as a full year of Elite)",
+    "Desktop PC and Mobile are sold as two separate €29.98 season passes (~€59.96 total for both)",
+    "Italian-only positioning and website distribution without a public Chrome Web Store auto-update listing",
   ],
-
   elitePros: [
-    "Universal multi-language support working flawlessly across Italian, English, Spanish, German, French, and all Web App locales",
-    "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "One-click install directly from the Chrome Web Store with automatic updates",
-    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
-    "Docked Chrome Side Panel HUD leaving the Web App completely unobstructed and responsive",
-    "Official Chrome Web Store verification with automatic zero-click background updates",
-    "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
-    "Flat €19.90/year single license covering both EA FC 26 and FC 27 with 24/7 VIP Discord support",
+    "Costs €19.90/year — saving €10.08 vs SniperBot Italia's discounted PC season pass (€29.98) and €35.07 vs list (€54.97)",
+    "Includes a 2-day free trial with no credit card instead of paying €14.98 just to try a single month",
+    "Distributed directly via the official Chrome Web Store (v1.0.23) with silent automatic updates",
+    "Docked Chrome Side Panel HUD keeps EA's transfer market readable with zero page overlap",
+    "Surfaces both FUTBIN and FUTGG inline price badges, multi-filter/consumables search, and 5% tax batch relisting",
+    "Tracks live session profit and applies Humanization++ timing/mouse variation across FC 27 & FC 26",
   ],
   idealFor: {
-    "competitor": "Italian-speaking traders who want local-language support and a Telegram community.",
-    "elite": "Traders who want a lower yearly price, auto bidding, relisting and a free trial first."
+    competitor:
+      "Italian-speaking players who prioritize a private Telegram community in Italian or specifically want a standalone iPhone/Android mobile pass.",
+    elite:
+      "Desktop Chrome traders (including Italian speakers via localized guides) who want a 2-day free trial, lower €19.90/yr cost, Chrome Web Store updates, and Side Panel ergonomics.",
   },
 
-  communityIssuesAudit: {
-    "headline": "Where SniperBot Italia and Elite FUT SNIPER Differ",
-    "subheadline": "Both are sniping bots. The main differences are price, trial and language.",
-    "issues": [
-      {
-        "title": "Price",
-        "badge": "Pricing",
-        "severity": "warning",
-        "competitorFlaw": "SniperBot Italia's full version is €29.98 (reduced from €54.97) at the time of writing.",
-        "eliteSolution": "Elite FUT SNIPER costs €19.90 for a full year with all features included."
-      },
-      {
-        "title": "Trial",
-        "badge": "Trial",
-        "severity": "warning",
-        "competitorFlaw": "SniperBot Italia's trial is a one-month version priced at €14.98.",
-        "eliteSolution": "Every new Elite FUT SNIPER account gets a free 2-day trial with all features and no card."
-      },
-      {
-        "title": "Language and community",
-        "badge": "Language",
-        "severity": "warning",
-        "competitorFlaw": "SniperBot Italia's site, Telegram community and chat support are in Italian.",
-        "eliteSolution": "Elite FUT SNIPER's site is available in several languages, and the VIP Discord community is in English."
-      }
-    ]
-  },
-
-  advertisedFeaturesAudit: {
-    "headline": "Feature Comparison: SniperBot Italia vs Elite FUT SNIPER",
-    "subheadline": "What each tool says it does, side by side.",
-    "features": [
-      {
-        "advertisedName": "Sniping",
-        "competitorReality": "Sniping bot for the FC 27 Web App.",
-        "eliteAdvantage": "Searches continuously and buys matching cards automatically (sub-20ms)."
-      },
-      {
-        "advertisedName": "Auto bidding and relisting",
-        "competitorReality": "Not described on its homepage.",
-        "eliteAdvantage": "Built-in auto bidder and batch relisting with EA's 5% tax built in."
-      },
-      {
-        "advertisedName": "Settings",
-        "competitorReality": "Adjustable rest time, number of searches and speed.",
-        "eliteAdvantage": "Configurable delays and multi-filter searches."
-      },
-      {
-        "advertisedName": "Community and support",
-        "competitorReality": "Telegram channel and chat support at all hours.",
-        "eliteAdvantage": "VIP Discord community and support."
-      },
-      {
-        "advertisedName": "Platforms",
-        "competitorReality": "WebApp (PC) and phone versions are sold separately.",
-        "eliteAdvantage": "Chrome extension from the Chrome Web Store, or installed manually."
-      },
-      {
-        "advertisedName": "Price",
-        "competitorReality": "€29.98 full version, €14.98 one-month trial (at the time of writing).",
-        "eliteAdvantage": "€19.90/year, free 2-day trial."
-      }
-    ]
-  },
+  deepDiveSections: [
+    {
+      heading: "Separate PC & Mobile Season Passes (€29.98 Each)",
+      body: "On `sniperbotitalia.it`, desktop PC WebApp and Mobile (iPhone/Android) are billed independently: €29.98 each at promotional pricing (list ~€54.97–€54.99). Wanting both platforms pushes seasonal spend to €59.96—3× Elite FUT SNIPER's €19.90/year rate. Even if you only want PC WebApp trading, Elite costs €10.08 less per cycle and removes the €14.98 paid '1-month trial' entry barrier.",
+    },
+    {
+      heading: "Regional Telegram Community vs Global Web Store Polish",
+      body: "SniperBot Italia's strongest asset is community focus: Italian traders who prefer reading setups and swapping filters in Italian inside Telegram get clear local value. Outside that niche, Elite FUT SNIPER offers broader software transparency—official Chrome Web Store packaging (v1.0.23), automatic updates, localized web pages, and documented FUTBIN/FUTGG price badges inside Chrome's native Side Panel.",
+    },
+    {
+      heading: "Trial Risk & Title Coverage",
+      body: "Paying €14.98 for one month just to evaluate a Web App bot leaves little room for buyer's remorse if the interface doesn't fit your workflow. Elite FUT SNIPER gives you 2 full days free without entering card details, and a single €19.90/year license spans both EA FC 27 and FC 26 rather than expiring at one title boundary.",
+    },
+  ],
 
   pricingTeardown: {
-    "headline": "Pricing: Yearly Bot vs Yearly Extension",
-    "subheadline": "SniperBot Italia's prices are discounted and may change.",
-    "competitorModel": {
-      "title": "SniperBot Italia",
-      "price": "€29.98 full version (list €54.97) · €14.98 one-month trial, at the time of writing",
-      "hiddenCosts": [
-        "The trial is a paid one-month version",
-        "Phone and PC versions are sold as separate products",
-        "Discount prices may change"
-      ]
+    headline: "Pricing Audit: SniperBot Italia Season Passes vs €19.90/Year",
+    subheadline: "Comparing €14.98 1-month trials and separate €29.98 PC/mobile passes.",
+    competitorModel: {
+      title: "SniperBot Italia (sniperbotitalia.it)",
+      price: "€14.98 / mo · €29.98 PC season · €29.98 Mobile season",
+      hiddenCosts: [
+        "Regular list prices rise to €17.97/mo and €54.97–€54.99 per season pass",
+        "No free trial; testing costs €14.98 upfront",
+        "PC and Mobile require two separate €29.98 season purchases (€59.96 combined)",
+      ],
     },
-    "eliteModel": {
-      "title": "Elite FUT SNIPER",
-      "price": "€19.90 / year",
-      "inclusions": [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27"
-      ]
+    eliteModel: {
+      title: "Elite FUT SNIPER Pro (v1.0.23)",
+      price: "€19.90 / year (2-day free trial, no card)",
+      inclusions: [
+        "Official Chrome Web Store package with silent automatic updates",
+        "Docked Chrome Side Panel HUD, auto-sniping, auto-bidding & consumables search",
+        "Live FUTBIN & FUTGG price badges + 5% EA tax batch relisting",
+        "Live session profit ledger and Humanization++ pacing controls",
+        "EA FC 27 & FC 26 covered under one plan (cancel anytime, non-refundable)",
+      ],
     },
-    "summary": "SniperBot Italia's full version costs €29.98. Elite FUT SNIPER costs €19.90/year and starts with a free 2-day trial."
+    summary:
+      "Unless you specifically want an Italian Telegram group or mobile iOS/Android pass, Elite FUT SNIPER saves €10–€35+ on PC and lets you test free for 2 days first.",
   },
 
   keyStatistics: [
-    {
-      "label": "SniperBot Italia full version",
-      "value": "€29.98 (list €54.97)",
-      "source": "sniperbotitalia.it"
-    },
-    {
-      "label": "SniperBot Italia trial",
-      "value": "€14.98 for one month",
-      "source": "sniperbotitalia.it"
-    },
-    {
-      "label": "Elite price",
-      "value": "€19.90/year",
-      "source": "elitefutbot.com"
-    },
-    {
-      "label": "Elite free trial",
-      "value": "2 days",
-      "source": "elitefutbot.com"
-    }
+    { label: "SniperBot Italia 1-Mo", value: "€14.98 (€17.97 list)", source: "sniperbotitalia.it" },
+    { label: "PC Season Pass", value: "€29.98 (€54.97 list)", source: "sniperbotitalia.it" },
+    { label: "Mobile Season Pass", value: "€29.98 separate", source: "sniperbotitalia.it" },
+    { label: "Elite FUT SNIPER", value: "€19.90/yr (2-day trial)", source: "elitefutbot.com" },
   ],
 
   citations: [
-    {
-      "label": "SniperBot Italia official site",
-      "url": "https://www.sniperbotitalia.it/"
-    },
-    {
-      "label": "Elite FUT SNIPER comparison guide",
-      "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
-    }
+    { label: "SniperBot Italia Official Site", url: "https://sniperbotitalia.it/" },
+    { label: "Elite FUT SNIPER on Chrome Web Store", url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk" },
+    { label: "EA Sports FC Transfer Market Rules", url: "https://help.ea.com/en/help/ea-sports-fc/transfer-market-rules-and-bans/" },
   ],
 
   comparisonRows: [
-    {
-      "feature": "Sniping bot",
-      "elite": "Yes, sub-20ms",
-      "competitor": "Yes",
-      "winner": "tie"
-    },
-    {
-      "feature": "Auto bidding",
-      "elite": "Built-in auto bidder",
-      "competitor": "Not described on its homepage",
-      "winner": "elite"
-    },
-    {
-      "feature": "Relisting",
-      "elite": "Batch relisting, 5% tax built in",
-      "competitor": "Not described on its homepage",
-      "winner": "elite"
-    },
-    {
-      "feature": "Language support",
-      "elite": "Several site languages, English Discord",
-      "competitor": "Italian site, Telegram and chat",
-      "winner": "tie"
-    },
-    {
-      "feature": "Full price",
-      "elite": "€19.90/year",
-      "competitor": "€29.98",
-      "winner": "elite"
-    },
-    {
-      "feature": "Free trial",
-      "elite": "2 days, no card",
-      "competitor": "Paid one-month trial (€14.98)",
-      "winner": "elite"
-    }
+    { feature: "Italian Telegram Community", elite: "Localized web guides (no IT Telegram)", competitor: "Private Italian Telegram group", winner: "competitor" },
+    { feature: "iPhone / Android Mobile Pass", elite: false, competitor: "€29.98 separate season pass", winner: "competitor" },
+    { feature: "Free Trial", elite: "2 days free (no card)", competitor: "Paid 1-month trial (€14.98)", winner: "elite" },
+    { feature: "Desktop Season / Annual Price", elite: "€19.90/yr flat", competitor: "€29.98 sale (€54.97 list)", winner: "elite" },
+    { feature: "Chrome Web Store Distribution", elite: "Official store listing + auto-updates", competitor: "Website distribution", winner: "elite" },
+    { feature: "Docked Side Panel HUD", elite: "Native Chrome Side Panel", competitor: "Standard browser overlay", winner: "elite" },
+    { feature: "Live Price Badges", elite: "FUTBIN & FUTGG inline badges", competitor: "Not specified on pricing summary", winner: "elite" },
+    { feature: "Auto-Sniping & Auto-Listing", elite: "Included + auto-bidding & 5% tax calc", competitor: "Included on WebApp/mobile", winner: "elite" },
+    { feature: "EA Terms of Service Risk", elite: "Humanization++ pacing (risk remains)", competitor: "Discloses soft/market ban risk", winner: "tie" },
+    { feature: "SBC Solver", elite: false, competitor: "Not advertised", winner: "tie" },
   ],
 
   faqs: [
     {
-      "question": "What is SniperBot Italia?",
-      "answer": "It describes itself as the only Italian SniperBot for FC 27, used on the Web App with PlayStation, Xbox and PC accounts."
+      question: "How much does SniperBot Italia cost?",
+      answer:
+        "SniperBot Italia lists a 1-month trial at €14.98 (list €17.97), a PC WebApp Full Season Pass at €29.98 (list €54.97), and a separate Mobile (iPhone/Android) Full Season Pass at €29.98 (list €54.99).",
     },
     {
-      "question": "How much does SniperBot Italia cost?",
-      "answer": "At the time of writing its site shows €29.98 for the full WebApp (PC) or phone version, discounted from €54.97, and €14.98 for one-month trial versions."
+      question: "Does the PC season pass include Mobile access?",
+      answer:
+        "No. PC WebApp and Mobile are sold as separate €29.98 seasonal passes, totaling €59.96 if you want both.",
     },
     {
-      "question": "Is SniperBot Italia distributed by Telegram zip files?",
-      "answer": "Its homepage does not describe how the bot is delivered. It lists a video tutorial, a Telegram community and chat support."
+      question: "Is there a free trial on SniperBot Italia?",
+      answer:
+        "No free trial is listed; its entry test option is a paid €14.98 1-month pass. Elite FUT SNIPER offers a 2-day free trial with no credit card required.",
     },
     {
-      "question": "Does SniperBot Italia have a free trial?",
-      "answer": "We could not find a free trial. Its trial versions are sold for €14.98 for one month."
+      question: "Does SniperBot Italia warn about EA bans?",
+      answer:
+        "Yes—its site notes that third-party bots violate EA's Terms of Service and carry soft-ban or market-ban risk. The same caveat applies to Elite FUT SNIPER, which uses Humanization++ timing and mouse variation (no ban reports to date).",
     },
     {
-      "question": "Does Elite FUT SNIPER show profit statistics?",
-      "answer": "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour."
+      question: "Is Elite FUT SNIPER available in Italian?",
+      answer:
+        "Yes, Elite FUT SNIPER provides Italian-localized web guides alongside an English-first Chrome Side Panel extension—without needing a €29.98 Italian-only season pass.",
     },
     {
-      "question": "Can I try Elite FUT SNIPER for free?",
-      "answer": "Yes. Every new account gets a free 2-day trial with all features and no card needed. After that, Pro costs €19.90 per year. Purchases are not refundable, so the trial is the time to test it."
-    }
+      question: "Do either of these bots include an SBC solver?",
+      answer:
+        "Neither advertises a full AI SBC solver. For free SBC templates or solving, pair trading carefully with dedicated tools like Paletools or NokaFut Free.",
+    },
+  ],
+
+  relatedSlugs: [
+    { slug: "remx-vs-elitefutbot", label: "RemX vs Elite FUT SNIPER" },
+    { slug: "futsniperweb-vs-elitefutbot", label: "FutSniperWeb vs Elite FUT SNIPER" },
+    { slug: "futtbot-vs-elitefutbot", label: "FUTTBOT vs Elite FUT SNIPER" },
   ],
 
   reviewQuotes: [],

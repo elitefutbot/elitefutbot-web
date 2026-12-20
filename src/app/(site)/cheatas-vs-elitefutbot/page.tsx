@@ -4,23 +4,22 @@ import { cheatAsData } from "@/data/competitors/cheatas";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Cheat.as vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Cheat.as vs Elite FUT SNIPER: $20/mo Cheats vs €19.90/yr",
   },
   description:
-    "Cheat.as vs Elite FUT SNIPER: compare a $20/month cheat-software bundle with Elite's focused €19.90/year transfer market extension.",
+    "Cheat.as sells $20/mo Windows gameplay cheats & bots (~$240/yr). Compare it with Elite FUT SNIPER: market-only Chrome extension, €19.90/yr, 2-day free trial.",
   keywords: [
-    "cheat.as",
-    "cheatas",
-    "cheat.as review",
-    "cheat.as fc 27",
-    "cheat.as vs elite fut sniper",
-    "ea fc 27 bot",
+    "cheatas vs elite fut sniper",
+    "cheat.as ea fc 27",
+    "cheat.as pricing",
+    "cheat.as alternative",
+    "windows cheat vs chrome extension fut",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/cheatas-vs-elitefutbot" },
   openGraph: {
-    title: "Cheat.as vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Cheat.as vs Elite FUT SNIPER: $20/mo Cheats vs €19.90/yr",
     description:
-      "Cheat.as vs Elite FUT SNIPER: compare a $20/month cheat-software bundle with Elite's focused €19.90/year transfer market extension.",
+      "Cheat.as sells $20/mo Windows gameplay cheats & bots (~$240/yr). Compare it with Elite FUT SNIPER: market-only Chrome extension, €19.90/yr, 2-day free trial.",
     url: "https://www.elitefutbot.com/cheatas-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -28,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Cheat.as vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Cheat.as vs Elite FUT SNIPER: $20/mo Cheats vs €19.90/yr",
     description:
-      "Cheat.as vs Elite FUT SNIPER: compare a $20/month cheat-software bundle with Elite's focused €19.90/year transfer market extension.",
+      "Cheat.as sells $20/mo Windows gameplay cheats & bots (~$240/yr). Compare it with Elite FUT SNIPER: market-only Chrome extension, €19.90/yr, 2-day free trial.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

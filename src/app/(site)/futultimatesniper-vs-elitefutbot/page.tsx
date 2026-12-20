@@ -4,24 +4,23 @@ import { futUltimateSniperData } from "@/data/competitors/futultimatesniper";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT Ultimate Sniper vs Elite FUT SNIPER: 2026 Review",
+    absolute: "FUT Ultimate Sniper vs Elite: Modular Packs vs Flat Fee",
   },
   description:
-    "FUT Ultimate Sniper vs Elite FUT SNIPER: compare Turbo Auto ($20.99, SBC solver, mobile) with Elite's €19.90/year extension and free trial.",
+    "Compare FUT Ultimate Sniper ($14.99 T. Plus, $20.99 T. Auto, SBC tools) with Elite FUT SNIPER (€19.90/yr flat, Chrome Web Store, auto-updates & HUD).",
   keywords: [
-    "fut ultimate sniper",
     "futultimatesniper",
-    "fus turbo auto",
-    "futultimatesniper.app",
+    "fut ultimate sniper",
+    "fus t auto price",
     "fut ultimate sniper vs elite fut sniper",
-    "fut ultimate sniper price",
-    "ea fc 27 autobuyer",
+    "fut ultimate sniper zip install",
+    "fut ultimate sniper alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futultimatesniper-vs-elitefutbot" },
   openGraph: {
-    title: "FUT Ultimate Sniper vs Elite FUT SNIPER: 2026 Review",
+    title: "FUT Ultimate Sniper vs Elite: Modular Packs vs Flat Fee",
     description:
-      "FUT Ultimate Sniper vs Elite FUT SNIPER: compare Turbo Auto ($20.99, SBC solver, mobile) with Elite's €19.90/year extension and free trial.",
+      "Compare FUT Ultimate Sniper ($14.99 T. Plus, $20.99 T. Auto, SBC tools) with Elite FUT SNIPER (€19.90/yr flat, Chrome Web Store, auto-updates & HUD).",
     url: "https://www.elitefutbot.com/futultimatesniper-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT Ultimate Sniper vs Elite FUT SNIPER: 2026 Review",
+    title: "FUT Ultimate Sniper vs Elite: Modular Packs vs Flat Fee",
     description:
-      "FUT Ultimate Sniper vs Elite FUT SNIPER: compare Turbo Auto ($20.99, SBC solver, mobile) with Elite's €19.90/year extension and free trial.",
+      "Compare FUT Ultimate Sniper ($14.99 T. Plus, $20.99 T. Auto, SBC tools) with Elite FUT SNIPER (€19.90/yr flat, Chrome Web Store, auto-updates & HUD).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

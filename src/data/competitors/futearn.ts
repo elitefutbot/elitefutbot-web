@@ -4,226 +4,157 @@ export const futEarnData: CompetitorData = {
   slug: "futearn-vs-elitefutbot",
   competitorName: "FUTEarn",
   competitorType: "cloud",
-  tagline: "FUTEarn Is a Free Cloud Service That Keeps 50% of Profit. Elite FUT SNIPER Is a Flat €19.90 Extension.",
-  summaryPassage: "FUTEarn (futearn.com) is a free, cloud-based autobuyer for EA Sports FC 27 that trades 24/7 for you. You add your FUT account to the service and manage it on web or mobile, and FUTEarn takes 50% of the profit it makes. Elite FUT SNIPER is a Chrome extension that runs in your own browser session for a flat €19.90/year, with a free 2-day trial.",
-  verdict: "FUTEarn costs nothing up front but keeps half of the profit, and you add your FUT account to its cloud service. Elite FUT SNIPER costs €19.90 a year and runs in your own Chrome session, so you keep all of the profit. Which is cheaper depends on how much you earn.",
+  tagline: "Managed mobile-friendly cloud trader (50% cut) vs self-directed desktop extension.",
+  summaryPassage:
+    "FUTEarn (futearn.com) offers hands-free EA FC 27 cloud trading managed from phone or browser, charging zero subscription fee while taking 50% of generated coin profits across PlayStation, Xbox, and PC (no Nintendo Switch). Elite FUT SNIPER (v1.0.23) is a local Chrome extension with zero commission, full filter/bid control, and a €19.90/year flat fee.",
+  verdict:
+    "If you want zero upfront spend and prefer checking a mobile-friendly cloud dashboard instead of configuring filters on a laptop—and don't mind giving up half your trading profits or linking your club remotely—FUTEarn fits that niche. If you want full ownership of your filters, zero EA login sharing, auto-bidding, and 100% of every coin earned, Elite FUT SNIPER at €19.90/year is the stronger long-term setup.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
-  fc27SupportNote: "FUTEarn's site is built around EA Sports FC 27. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://futearn.com",
+  fc27SupportNote:
+    "FUTEarn markets EA Sports FC 27 support for PlayStation, Xbox, and PC (excluding Switch). Elite FUT SNIPER v1.0.23 supports both EA FC 27 and FC 26 Web Apps in desktop Chrome.",
 
-  competitorOverview: "FUTEarn is a cloud-based autobuyer and sniping bot for EA Sports FC 27 (FUT 27) that runs 24/7 and offers hands-free trading. Its site says it supports PlayStation, Xbox and PC, not Nintendo Switch. You add your FUT account to the service and manage it on web or mobile. It says it is 100% free, with FUTEarn taking 50% of the profit it makes. Its page does not mention bidding, SBC or relisting, and links to Terms of Use.",
+  competitorOverview:
+    "FUTEarn (futearn.com) markets itself as a completely free, automated 24/7 cloud trader for EA Sports FC 27 Ultimate Team. Users link their PlayStation, Xbox, or PC club (Nintendo Switch is excluded) and monitor progress from a web or mobile dashboard while FUTEarn handles buying and selling automatically. Its monetization is a straight 50% profit share—there is no monthly plan, but half of net earnings go to the service. Its landing page does not detail manual bidding rules, SBC tools, or custom consumables filters.",
 
   competitorPros: [
-    "No upfront cost",
-    "Runs 24/7 without keeping your own computer on",
-    "Manage it on web or mobile",
-    "Supports PlayStation, Xbox and PC accounts"
+    "Manageable from a smartphone browser with no desktop PC required",
+    "Zero upfront card charge or recurring subscription invoice",
+    "Automated 24/7 buying and selling on PlayStation, Xbox, and PC",
+    "Minimal configuration—designed for players who prefer hands-off dashboards",
   ],
   competitorCons: [
-    "FUTEarn takes 50% of the profit it makes",
-    "You add your FUT account to its cloud service",
-    "Its page does not describe bidding, SBC or relisting"
+    "50% profit cut eats half of every coin gained across the season",
+    "Requires linking your Ultimate Team account directly to an external cloud platform",
+    "Does not advertise custom auto-bidding, consumables search, or batch relisting controls",
+    "Nintendo Switch accounts are explicitly unsupported",
+    "Limited granular transparency compared to configuring your own local Web App filters",
   ],
 
   elitePros: [
-    "100% client-side Chrome sandbox: zero password sharing, zero credential transmission, and 100% private session tokens",
-    "No profit share: you keep all of your profit",
-    "Operates over your authentic home residential IP address, perfectly matching your console gameplay geography",
-    "Sub-20ms direct in-memory WebSocket response pipeline capturing 59th-minute underpriced snipes instantly",
-    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
-    "One-click install directly from the Chrome Web Store with automatic updates",
-    "Native Chrome Side Panel HUD (Manifest V3) running at 60 FPS directly beside the Web App with zero DOM tampering",
-    "Real-time Futbin API valuation overlay with automatic 5% EA transfer tax deduction for clear net profit margins",
-    "Runs in your own Chrome session on your own connection",
-    "Transparent flat yearly license covering all 11 modules with free daily VIP Discord trading filters and FC 26/FC 27 updates",
+    "Retains 100% of generated coins—no 50% clawback on successful flips",
+    "Operates locally inside your Chrome session without uploading EA credentials",
+    "Transparent desktop control: configure custom player/consumables filters and auto-bidding live",
+    "Built-in FUTBIN and FUTGG price badges help judge margins before pulling the trigger",
+    "Automated batch relisting applies EA's 5% transfer tax math and logs session profit live",
+    "Single €19.90/year license after a 2-day free trial, with Humanization++ pacing (all automation still carries risk under EA's terms)",
   ],
+
   idealFor: {
-    "competitor": "Players who want a zero-upfront-cost service and are happy to share profit.",
-    "elite": "Traders who want to keep all profit and run in their own browser session."
+    competitor:
+      "Console players who only use a phone, want zero setup friction, and accept splitting profits 50/50.",
+    elite:
+      "Active traders who enjoy setting their own filters, keeping their EA login private, and retaining every coin earned.",
   },
 
-  communityIssuesAudit: {
-    "headline": "Where FUTEarn and Elite FUT SNIPER Differ",
-    "subheadline": "The main differences are how you pay and where the bot runs.",
-    "issues": [
-      {
-        "title": "How you pay",
-        "badge": "Pricing",
-        "severity": "warning",
-        "competitorFlaw": "FUTEarn is free to start and takes 50% of the profit it makes.",
-        "eliteSolution": "Elite FUT SNIPER costs a flat €19.90 a year, and you keep all of your profit."
-      },
-      {
-        "title": "Where it runs",
-        "badge": "Install",
-        "severity": "warning",
-        "competitorFlaw": "FUTEarn runs in the cloud, and you add your FUT account to the service.",
-        "eliteSolution": "Elite FUT SNIPER runs inside your own Chrome session and never asks for your EA password."
-      },
-      {
-        "title": "Features described",
-        "badge": "Features",
-        "severity": "warning",
-        "competitorFlaw": "FUTEarn's page describes automated trading but not bidding, SBC or relisting.",
-        "eliteSolution": "Elite FUT SNIPER has an auto bidder, batch relisting and a live profit display."
-      }
-    ]
-  },
-
-  advertisedFeaturesAudit: {
-    "headline": "Feature Comparison: FUTEarn vs Elite FUT SNIPER",
-    "subheadline": "What each tool says it does, side by side.",
-    "features": [
-      {
-        "advertisedName": "Automated trading",
-        "competitorReality": "Hands-free trading and sniping, 24/7.",
-        "eliteAdvantage": "Searches continuously and buys matching cards automatically (sub-20ms)."
-      },
-      {
-        "advertisedName": "Where it runs",
-        "competitorReality": "FUTEarn's cloud service.",
-        "eliteAdvantage": "Your own Chrome session."
-      },
-      {
-        "advertisedName": "Bidding and relisting",
-        "competitorReality": "Not described on its page.",
-        "eliteAdvantage": "Built-in auto bidder and batch relisting."
-      },
-      {
-        "advertisedName": "Platforms",
-        "competitorReality": "PlayStation, Xbox and PC accounts.",
-        "eliteAdvantage": "Chrome on desktop."
-      },
-      {
-        "advertisedName": "Cost",
-        "competitorReality": "Free to start; FUTEarn takes 50% of profit.",
-        "eliteAdvantage": "€19.90/year, free 2-day trial."
-      }
-    ]
-  },
+  deepDiveSections: [
+    {
+      heading: "Where the 50% Commission Hurts Most",
+      body:
+        "During an early-game starter week with 40k coins, giving up 20k feels tiny. During Team of the Year or promo lightning rounds, a 2-million-coin trading stretch hands 1,000,000 coins straight over to FUTEarn. With Elite FUT SNIPER, your fee stays frozen at €19.90 for 365 days whether your club flips fodder for 500 coins a card or snipes high-tier icons.",
+    },
+    {
+      heading: "Mobile-Dashboard Convenience vs Hands-On Trading Toolkit",
+      body:
+        "FUTEarn wins strictly if you refuse to touch a laptop: managing a cloud trader from a phone while away from home is genuinely convenient. On the flip side, its public site leaves out power-user tools like consumables targeting, custom auto-bidding rules, live FUTBIN/FUTGG price badges, and batch tax-aware relisting. Elite FUT SNIPER puts all of those in Chrome's docked Side Panel so you actually learn and control what your account buys.",
+    },
+    {
+      heading: "Account Linking vs Local Browser Execution",
+      body:
+        "Linking a PlayStation, Xbox, or PC club to any third-party cloud service means granting external servers access to your Ultimate Team session and trading from remote infrastructure. That creates both credential-security exposure and IP-mismatch questions. Running Elite FUT SNIPER locally inside Google Chrome keeps authentication entirely between you and EA's Web App—though remember no automation method guarantees zero risk under EA's terms.",
+    },
+  ],
 
   pricingTeardown: {
-    "headline": "Pricing: Profit Share vs Flat Yearly Fee",
-    "subheadline": "The better deal depends on how much profit you make.",
-    "competitorModel": {
-      "title": "FUTEarn",
-      "price": "Free to start; takes 50% of profit",
-      "hiddenCosts": [
-        "Half of your profit goes to FUTEarn",
-        "You add your FUT account to its cloud service"
-      ]
+    headline: "Cost Model: Half Your Coins vs One Fixed Annual Price",
+    subheadline:
+      "Compare what you actually give up over a busy promo month.",
+    competitorModel: {
+      title: "FUTEarn (futearn.com)",
+      price: "$0 subscription · 50% commission on profits",
+      hiddenCosts: [
+        "Every 200k profit costs you 100k coins in service share",
+        "Account must be connected to external cloud servers",
+        "No Switch support and no advertised bidding/relist suite",
+      ],
     },
-    "eliteModel": {
-      "title": "Elite FUT SNIPER",
-      "price": "€19.90 / year",
-      "inclusions": [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27"
-      ]
+    eliteModel: {
+      title: "Elite FUT SNIPER Pro",
+      price: "€19.90/year (cancel anytime, non-refundable)",
+      inclusions: [
+        "100% of trading profits stay in your Ultimate Team balance",
+        "2-day no-card free trial before annual billing starts",
+        "Auto-sniping, auto-bidding, consumables search, 5% tax relisting",
+        "Docked Chrome Side Panel HUD for EA FC 27 and FC 26",
+      ],
     },
-    "summary": "FUTEarn costs nothing up front but takes 50% of profit. Elite FUT SNIPER is a flat yearly fee."
+    summary:
+      "FUTEarn is cheaper only if you earn practically nothing or refuse to use a desktop browser. Profitable clubs keep far more coins on a flat €19.90/year tool.",
   },
 
   keyStatistics: [
-    {
-      "label": "FUTEarn profit share",
-      "value": "50% of profit",
-      "source": "futearn.com"
-    },
-    {
-      "label": "FUTEarn upfront cost",
-      "value": "Free",
-      "source": "futearn.com"
-    },
-    {
-      "label": "Elite price",
-      "value": "€19.90/year",
-      "source": "elitefutbot.com"
-    },
-    {
-      "label": "Elite free trial",
-      "value": "2 days",
-      "source": "elitefutbot.com"
-    }
+    { label: "FUTEarn Revenue Share", value: "50% of bot profits", source: "futearn.com" },
+    { label: "FUTEarn Console Support", value: "PS, Xbox, PC (no Switch)", source: "futearn.com" },
+    { label: "Elite FUT SNIPER Pro", value: "€19.90/year (0% cut)", source: "elitefutbot.com" },
+    { label: "Account Control", value: "Cloud Link vs Local Chrome", source: "Architecture" },
   ],
 
   citations: [
+    { label: "FUTEarn Official Website", url: "https://futearn.com" },
     {
-      "label": "FUTEarn official site",
-      "url": "https://futearn.com"
+      label: "Elite FUT SNIPER Chrome Web Store",
+      url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk",
     },
-    {
-      "label": "Elite FUT SNIPER comparison guide",
-      "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
-    }
+    { label: "Free 2-Day Trial Guide", url: "https://www.elitefutbot.com/fut-sniping-bot-free-trial" },
+    { label: "EA 5% Tax Break-Even Calculator", url: "https://www.elitefutbot.com/tools/tax-calculator" },
+  ],
+
+  relatedSlugs: [
+    { slug: "futcloud-vs-elitefutbot", label: "FUTCLOUD vs Elite FUT SNIPER" },
+    { slug: "futfun-vs-elitefutbot", label: "FutFun vs Elite FUT SNIPER" },
+    { slug: "futmania-vs-elitefutbot", label: "FUTMania vs Elite FUT SNIPER" },
   ],
 
   comparisonRows: [
-    {
-      "feature": "Upfront cost",
-      "elite": "€19.90/year",
-      "competitor": "Free",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Share of your profit",
-      "elite": "None",
-      "competitor": "50%",
-      "winner": "elite"
-    },
-    {
-      "feature": "Where it runs",
-      "elite": "Your Chrome session",
-      "competitor": "FUTEarn's cloud",
-      "winner": "tie"
-    },
-    {
-      "feature": "Keeps running with your computer off",
-      "elite": "No",
-      "competitor": "Yes, 24/7 in the cloud",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Bidding and relisting",
-      "elite": "Built-in",
-      "competitor": "Not described",
-      "winner": "elite"
-    }
+    { feature: "Mobile Dashboard Management", elite: "Desktop Chrome only", competitor: "Web & mobile dashboard", winner: "competitor" },
+    { feature: "Upfront Subscription Cost", elite: "€19.90/year (after 2-day trial)", competitor: "$0 upfront", winner: "competitor" },
+    { feature: "PC Required to Stay On", elite: "Yes (Chrome open)", competitor: "No (runs in cloud)", winner: "competitor" },
+    { feature: "Coins Kept by Trader", elite: "100% (no profit split)", competitor: "50% (half goes to FUTEarn)", winner: "elite" },
+    { feature: "EA Login Kept Strictly Local", elite: true, competitor: "Linked to remote cloud service", winner: "elite" },
+    { feature: "Auto-Bidding & Consumables Search", elite: true, competitor: "Not advertised on homepage", winner: "elite" },
+    { feature: "Live FUTBIN / FUTGG Price Badges", elite: true, competitor: "Not available", winner: "elite" },
+    { feature: "Batch Relist w/ EA 5% Tax Calc", elite: true, competitor: "Not detailed on homepage", winner: "elite" },
+    { feature: "Live Session Profit HUD", elite: "Docked Chrome Side Panel", competitor: "Cloud summary panel", winner: "tie" },
   ],
 
   faqs: [
     {
-      "question": "Is FUTEarn really free?",
-      "answer": "Its site says it is 100% free, but FUTEarn takes 50% of the profit it makes."
+      question: "How does FUTEarn make money if there is no subscription?",
+      answer:
+        "FUTEarn takes 50% of the net trading profits its cloud bot earns on your club. There is no upfront charge, but you split every successful coin gain evenly.",
     },
     {
-      "question": "Does FUTEarn run in the cloud?",
-      "answer": "Yes. Its site describes a cloud-based service you add your FUT account to, managed on web or mobile."
+      question: "Does FUTEarn support Nintendo Switch?",
+      answer:
+        "No. FUTEarn states support for PlayStation, Xbox, and PC Ultimate Team accounts only, excluding Nintendo Switch.",
     },
     {
-      "question": "Which platforms does FUTEarn support?",
-      "answer": "PlayStation, Xbox and PC. Nintendo Switch is not supported."
+      question: "Which tool gives me more control over specific player and consumables filters?",
+      answer:
+        "Elite FUT SNIPER puts multi-filter player and consumables search, auto-bidding, FUTBIN/FUTGG price badges, and 5% tax batch relisting directly inside Chrome's Side Panel HUD. FUTEarn focuses on hands-off cloud automation.",
     },
     {
-      "question": "Does Elite FUT SNIPER show profit statistics?",
-      "answer": "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour."
+      question: "Does FUTEarn require sharing EA account access?",
+      answer:
+        "Yes—you connect your FUT account to FUTEarn's cloud infrastructure so it can trade 24/7 while you are offline. Elite FUT SNIPER runs strictly inside your own open Chrome session and never asks for your EA password.",
     },
     {
-      "question": "Can I try Elite FUT SNIPER for free?",
-      "answer": "Yes. Every new account gets a free 2-day trial with all features and no card needed. After that, Pro costs €19.90 per year. Purchases are not refundable, so the trial is the time to test it."
-    }
+      question: "How safe is automated trading on either platform?",
+      answer:
+        "Any automated EA Web App tool carries risk under EA's Terms of Service. Elite FUT SNIPER's Humanization++ varies request timing and mouse movement to reduce detection risk (with no ban reports to date), while keeping execution on your home connection.",
+    },
   ],
 
   reviewQuotes: [],

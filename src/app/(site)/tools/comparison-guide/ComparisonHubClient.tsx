@@ -74,7 +74,7 @@ export default function ComparisonHubClient() {
         <div className="flex flex-wrap items-center justify-center gap-3">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/30 text-primary text-xs font-bold uppercase tracking-widest backdrop-blur-sm shadow-[0_0_20px_rgba(204,255,0,0.08)]">
             <Scale className="w-3.5 h-3.5 shrink-0" />
-            Official Comparison Hub — All 54 Major Platforms
+            Official Comparison Hub — {COMPARISONS.length} Reviewed Platforms
           </div>
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold uppercase tracking-widest font-mono shadow-[0_0_20px_rgba(16,185,129,0.15)]">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
@@ -85,7 +85,7 @@ export default function ComparisonHubClient() {
           Elite FUT SNIPER vs <span className="text-primary">Every Competitor</span>
         </h1>
         <p className="text-base sm:text-lg text-gray-300 leading-relaxed max-w-3xl mx-auto font-normal">
-          Honest, side-by-side technical benchmarks and architectural comparisons evaluating Elite FUT SNIPER against all 50 major sniping bots, cloud autobuyers, desktop programs, and trading utilities on the market.
+          Honest, side-by-side breakdowns comparing Elite FUT SNIPER (v1.0.23, local Chrome Web Store extension at €19.90/yr) against {COMPARISONS.length} EA FC 27 &amp; FC 26 sniping bots, cloud autobuyers, desktop apps, and trading utilities — including where alternatives are stronger.
         </p>
       </header>
 
@@ -144,8 +144,8 @@ export default function ComparisonHubClient() {
             <Search className="absolute left-3.5 top-1/2 -translate-y-1/2 w-4 h-4 text-gray-400" />
             <input
               type="text"
-              aria-label="Search 36 competitors"
-              placeholder="Search 36 competitors..."
+              aria-label={`Search ${COMPARISONS.length} competitors`}
+              placeholder={`Search ${COMPARISONS.length} competitors...`}
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-black/50 border border-white/10 text-white text-xs placeholder:text-gray-500 focus:outline-none focus:border-primary transition-colors font-sans"
@@ -209,7 +209,7 @@ export default function ComparisonHubClient() {
               }}
               className="text-xs text-primary hover:underline font-bold"
             >
-              Clear filters and show all 36 platforms
+              Clear filters and show all {COMPARISONS.length} platforms
             </button>
           </div>
         )}
@@ -221,7 +221,7 @@ export default function ComparisonHubClient() {
           <div className="space-y-3 max-w-2xl">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary text-dark font-mono text-xs font-black uppercase tracking-wider">
               <ShieldCheck className="w-4 h-4" />
-              <span>Anti-Ban Guarantee</span>
+              <span>Risk-Reduction Pacing</span>
             </div>
             <h2 className="text-2xl sm:text-3xl font-black text-white font-headline uppercase">
               How Humanization++ Reduces Detection Risk vs Cloud Bots
@@ -234,7 +234,7 @@ export default function ComparisonHubClient() {
             href="/fc27-fut-sniping-bot-autobuyer-features"
             className="shrink-0 px-8 py-4 rounded-xl bg-primary text-dark font-black text-sm uppercase tracking-widest hover:scale-105 transition-all shadow-[0_0_25px_rgba(204,255,0,0.3)] inline-flex items-center gap-2"
           >
-            Explore 11 Features
+            Explore All Features
             <ArrowRight className="w-4 h-4" />
           </Link>
         </div>

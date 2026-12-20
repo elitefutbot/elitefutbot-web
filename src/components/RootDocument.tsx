@@ -30,6 +30,9 @@ const cairo = Cairo({
   display: "swap",
 });
 
+const CHROME_WEB_STORE_URL =
+  "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk";
+
 const buildJsonLd = (lang: string) => ({
   "@context": "https://schema.org",
   "@graph": [
@@ -39,13 +42,20 @@ const buildJsonLd = (lang: string) => ({
       "name": "Elite FUT SNIPER",
       "inLanguage": lang,
       "applicationCategory": "GameApplication",
-      "operatingSystem": "Web, Windows, macOS",
+      "operatingSystem": "Chrome, Windows, macOS, Linux, ChromeOS",
+      "softwareVersion": "1.0.23",
+      "downloadUrl": CHROME_WEB_STORE_URL,
+      "installUrl": CHROME_WEB_STORE_URL,
+      "url": "https://www.elitefutbot.com/",
       "image": "https://www.elitefutbot.com/og-image.png",
       "screenshot": "https://www.elitefutbot.com/og-image.png",
-      "description": "World's fastest sniping bot and autobuyer for FC 26, FC 25 & FC 27 transfer market with sub-20ms speed and local security.",
+      "description": "100% local Chrome extension sniping bot and autobuyer for EA FC 27 & FC 26 Ultimate Team Web App with docked Side Panel HUD, auto-bidding, live FUTBIN/FUTGG price badges, and 5% tax-aware relisting.",
       "brand": {
         "@type": "Brand",
         "name": "Elite FUT SNIPER"
+      },
+      "publisher": {
+        "@id": "https://www.elitefutbot.com/#organization"
       },
       "offers": {
         "@type": "Offer",
@@ -54,8 +64,7 @@ const buildJsonLd = (lang: string) => ({
         "priceCurrency": "EUR",
         "availability": "https://schema.org/InStock",
         "seller": {
-          "@type": "Organization",
-          "name": "Elite FUT SNIPER"
+          "@id": "https://www.elitefutbot.com/#organization"
         },
         "priceSpecification": {
           "@type": "UnitPriceSpecification",
@@ -77,9 +86,12 @@ const buildJsonLd = (lang: string) => ({
         "url": "https://www.elitefutbot.com/logo-elite.png"
       },
       "sameAs": [
-        "https://www.tiktok.com/@elitefutbotx",
+        "https://www.tiktok.com/@elitefutbot",
         "https://www.instagram.com/elitefutbot/",
-        "https://x.com/FutSnipeBot"
+        "https://x.com/FutSnipeBot",
+        "https://discord.gg/Rkb9nF6WG6",
+        "https://t.me/elitefutbot",
+        "https://github.com/getwebgrowth/elitefutbot"
       ]
     },
     {
@@ -89,9 +101,12 @@ const buildJsonLd = (lang: string) => ({
       "name": "Elite FUT SNIPER",
       "alternateName": "EliteFutBot",
       "inLanguage": lang,
-      "description": "World's fastest sniping bot and autobuyer for FC 26, FC 25 & FC 27.",
+      "description": "100% local Chrome extension sniping bot and autobuyer for EA FC 27 & FC 26 Ultimate Team Web App.",
       "publisher": {
         "@id": "https://www.elitefutbot.com/#organization"
+      },
+      "about": {
+        "@id": "https://www.elitefutbot.com/#software"
       }
     }
   ]
@@ -138,7 +153,7 @@ export default function RootDocument({
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:type" content="image/png" />
-        <meta property="og:image:alt" content="Elite FUT SNIPER - #1 FC 26, FC 25 & FC 27 Sniping Bot & Autobuyer" />
+        <meta property="og:image:alt" content="Elite FUT SNIPER - EA FC 27 & FC 26 Sniping Bot & Autobuyer" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:image" content="https://www.elitefutbot.com/og-image.png" />
         <meta name="twitter:site" content="@FutSnipeBot" />

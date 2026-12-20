@@ -1,27 +1,27 @@
 import type { Metadata } from "next";
 import CompetitorComparisonPage from "@/components/CompetitorComparisonPage";
-import { futtBotData } from "@/data/competitors/futtbot";
+import { futtbotData } from "@/data/competitors/futtbot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Futtbot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTTBOT vs Elite FUT SNIPER: Subscription Cost Audit",
   },
   description:
-    "Futtbot vs Elite FUT SNIPER: compare plans (from €7.49 a month), SBC solver, the free trial and Elite's €19.90/year Chrome extension.",
+    "Compare FUTTBOT (€7.49/mo–€59.99/yr sale pricing, browser & mobile beta) with Elite FUT SNIPER (€19.90/yr flat, Chrome Web Store, 2-day no-card trial).",
   keywords: [
     "futtbot",
-    "futtbot review",
-    "futtbot price",
-    "futtbot plans",
+    "futtbot.com",
+    "futtbot pricing",
     "futtbot vs elite fut sniper",
-    "ea fc 26 sniping bot",
-    "ea fc 27 autobuyer",
+    "fut trade bot review",
+    "futtbot promo cost",
+    "futtbot alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futtbot-vs-elitefutbot" },
   openGraph: {
-    title: "Futtbot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTTBOT vs Elite FUT SNIPER: Subscription Cost Audit",
     description:
-      "Futtbot vs Elite FUT SNIPER: compare plans (from €7.49 a month), SBC solver, the free trial and Elite's €19.90/year Chrome extension.",
+      "Compare FUTTBOT (€7.49/mo–€59.99/yr sale pricing, browser & mobile beta) with Elite FUT SNIPER (€19.90/yr flat, Chrome Web Store, 2-day no-card trial).",
     url: "https://www.elitefutbot.com/futtbot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Futtbot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTTBOT vs Elite FUT SNIPER: Subscription Cost Audit",
     description:
-      "Futtbot vs Elite FUT SNIPER: compare plans (from €7.49 a month), SBC solver, the free trial and Elite's €19.90/year Chrome extension.",
+      "Compare FUTTBOT (€7.49/mo–€59.99/yr sale pricing, browser & mobile beta) with Elite FUT SNIPER (€19.90/yr flat, Chrome Web Store, 2-day no-card trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
 
 export default function Page() {
-  return <CompetitorComparisonPage data={futtBotData} />;
+  return <CompetitorComparisonPage data={futtbotData} />;
 }

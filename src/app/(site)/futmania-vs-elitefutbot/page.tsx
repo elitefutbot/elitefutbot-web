@@ -4,24 +4,24 @@ import { futManiaData } from "@/data/competitors/futmania";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUTMania vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTMania vs Elite FUT SNIPER: 30%–50% Cut vs €19.90/yr",
   },
   description:
-    "FUTMania vs Elite FUT SNIPER: compare a commission-based cloud bot (30% to 50% of profit) with Elite's flat €19.90/year Chrome extension.",
+    "FUTMania (cloud bot, 50% Standard / 30% Loyalty cut, iOS/Android panel) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% cut, custom filters, 2-day trial).",
   keywords: [
     "futmania",
-    "fut mania",
-    "futmania review",
-    "futmania.gg",
-    "futmania commission",
+    "futmania.gg review",
+    "futmania loyalty tier",
     "futmania vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "futmania commission",
+    "futmania alternative",
+    "ea fc 27 cloud sniping bot",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futmania-vs-elitefutbot" },
   openGraph: {
-    title: "FUTMania vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTMania vs Elite FUT SNIPER: 30%–50% Cut vs €19.90/yr",
     description:
-      "FUTMania vs Elite FUT SNIPER: compare a commission-based cloud bot (30% to 50% of profit) with Elite's flat €19.90/year Chrome extension.",
+      "FUTMania (cloud bot, 50% Standard / 30% Loyalty cut, iOS/Android panel) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% cut, custom filters, 2-day trial).",
     url: "https://www.elitefutbot.com/futmania-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUTMania vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTMania vs Elite FUT SNIPER: 30%–50% Cut vs €19.90/yr",
     description:
-      "FUTMania vs Elite FUT SNIPER: compare a commission-based cloud bot (30% to 50% of profit) with Elite's flat €19.90/year Chrome extension.",
+      "FUTMania (cloud bot, 50% Standard / 30% Loyalty cut, iOS/Android panel) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% cut, custom filters, 2-day trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

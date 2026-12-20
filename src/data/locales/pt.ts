@@ -25,7 +25,7 @@ export const ptLocale: LocaleDictionary = {
         "fut sniping bot, fut snipe bot, fifa snipe bot, autobuyer fc 27 portugues brasil, bot de trade fc 27, fut sniping bot fc27, bot comprar jogadores fifa 27, extensao chrome trade fc27, resolver dme ia",
       ogTitle: "EA FC 27 FUT Sniping Bot e Autobuyer | Elite FUT Sniper",
       ogDescription:
-        "Elite FUT Sniper é o #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot e autobuyer do Ultimate Team (compatível com FC 27). 0 banimentos e teste grátis.",
+        "Elite FUT Sniper é um bot de sniping e autobuyer EA FC 27 e FC 26 local na Chrome Web Store. Teste grátis de 2 dias sem cartão nem senha da EA.",
     },
     creatorBadge: {
       originalCreator: "CRIADOR ORIGINAL",
@@ -44,7 +44,7 @@ export const ptLocale: LocaleDictionary = {
       ctaPricing: "Ver Planos e Preços",
       ctaDemo: "Ver Demo ao Vivo",
       stats: {
-        antiBan: "Tecnologia Anti-Ban Human++ · 0 Banimentos até Hoje",
+        antiBan: "Humanization++ · Redução de Risco",
         localExtension: "Extensão Chrome (100% Local)",
         provenLegacy: "Time Dev do FIFASniping Bot",
       },
@@ -65,7 +65,7 @@ export const ptLocale: LocaleDictionary = {
         description:
           "Criado em resposta aos banimentos por automação — vai além de simples temporizadores e simula movimentos e cliques reais de mouse. Gera curvas matemáticas de Bézier, micro-vibrações aleatórias, pausas naturais de rolagem e cliques em coordenadas físicas.",
         highlights: [
-          "0 Banimentos no Mercado até Hoje",
+          "Sem banimentos relatados até hoje (há risco)",
           "Dinâmica de Mouse com Bézier",
           "Micro-Jitter Aleatório",
           "Injeção 100% Local no DOM",
@@ -207,7 +207,7 @@ export const ptLocale: LocaleDictionary = {
           { text: "Sniping Multi-Abas Local" },
           {
             text: "Tecnologia Anti-Ban Human++",
-            subtext: "0 banimentos relatados até hoje — método exclusivo",
+            subtext: "Curvas de Bézier e pausas gaussianas para reduzir o risco",
           },
           {
             text: "Acesso VIP no Discord (Membros Pro)",
@@ -351,7 +351,7 @@ export const ptLocale: LocaleDictionary = {
         },
         {
           q: "É realmente seguro contra banimentos da EA?",
-          a: "A segurança é a nossa prioridade número um. Rodando de forma local com o modo Humanization++ e curvas de Bézier, registramos 0 banimentos até hoje.",
+          a: "Qualquer ferramenta de automação traz risco segundo os termos da EA. Rodando localmente sem compartilhar sua senha com o Humanization++, reduzimos o risco: sem banimentos relatados até hoje, mas sem garantia absoluta.",
         },
         {
           q: "Como consigo acesso ao Beta Gratuito?",
@@ -415,7 +415,7 @@ export const ptLocale: LocaleDictionary = {
       ctaSecondary: "Ver Demonstração",
       stats: {
         speed: "< 20ms Velocidade de Sniping",
-        bans: "0 Banimentos Registrados",
+        bans: "Redução de Risco Humanization++",
         solver: "Resolvedor de DME com IA",
         sandbox: "100% Local no Navegador",
       },
@@ -451,13 +451,13 @@ export const ptLocale: LocaleDictionary = {
         badge: "Segurança Máxima",
         badgeColor: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
         iconName: "ShieldCheck",
-        tagline: "0 Banimentos Registrados no Mercado",
+        tagline: "Ritmo Humano para Reduzir o Risco",
         description:
           "Aplica trajetórias reais de mouse com curvas de Bézier, micro-vibrações aleatórias e intervalos gaussianos (1.200ms–2.800ms) tornando as ações indistinguíveis de um humano.",
         highlights: [
           "Simulação dinâmica de mouse com Bézier",
           "Intervalos gaussianos aleatórios",
-          "0 banimentos em todas as temporadas testadas",
+          "Sem banimentos relatados (risco existe)",
         ],
       },
       {
@@ -612,7 +612,7 @@ export const ptLocale: LocaleDictionary = {
         },
         {
           feature: "Banimentos Registrados",
-          elite: "0 Banimentos em todas as temporadas testadas",
+          elite: "Risco reduzido (sem relatos até hoje)",
           cloud: "Ondas frequentes de banimento automático",
           manual: "Zero risco de ban",
         },
@@ -702,7 +702,7 @@ export const ptLocale: LocaleDictionary = {
         },
         {
           q: "É seguro usar este Autobuyer do FC 27 contra banimentos da EA?",
-          a: "Sim. O Elite FUT SNIPER possui o motor Humanization++. Ele simula o comportamento humano com curvas de Bézier, micro-vibrações dinâmicas e pausas gaussianas (1.200ms–2.800ms). Como roda 100% local, não há pegada de servidores em nuvem, mantendo 0 banimentos até hoje.",
+          a: "Sim. O Elite FUT SNIPER usa Humanization++: curvas de Bézier, micro-vibrações e pausas gaussianas (1.200ms–2.800ms) em execução local para reduzir o risco de detecção. Sem banimentos relatados até hoje, mas toda automação envolve risco.",
         },
         {
           q: "Preciso informar minha senha da EA ou cookies?",
@@ -762,14 +762,14 @@ export const ptLocale: LocaleDictionary = {
       titleHighlight: "Snipar",
       titleLine2: ", Lucrar e Vencer",
       directAnswerSnippet:
-        "O Elite FUT SNIPER é uma suite de autobuyer e sniping 100% local em extensão para o Google Chrome no EA FC 26 e FC 27. Automatiza as buscas no mercado em ciclos de sub-20ms com física anti-detecção Bézier Humanization++, sem compartilhar senhas e mantendo 0 banimentos no mercado de transferências até hoje.",
+        "O Elite FUT SNIPER é uma extensão 100% local para Chrome no EA FC 26 e FC 27. Automatiza buscas no mercado com Humanization++ para reduzir o risco de detecção, sem compartilhar senhas e sem banimentos relatados até hoje (toda automação envolve risco).",
       ctaPrimary: "Iniciar Teste Gratuito de 2 Dias",
       ctaSecondary: "Explorar os 11 Módulos",
       trustHighlights: [
         {
           label: "Anti-Ban",
           title: "Humanization++",
-          desc: "0 banimentos registrados até hoje",
+          desc: "Risco reduzido (sem relatos até hoje)",
         },
         {
           label: "Velocidade de Execução",
@@ -868,7 +868,7 @@ export const ptLocale: LocaleDictionary = {
       {
         num: "06",
         title: "Modo Humanization++",
-        tagline: "0 Banimentos no Mercado de Transferências",
+        tagline: "Ritmo Humanization++ para Reduzir o Risco",
         description:
           "Desenvolvido em resposta aos sistemas de detecção automática da EA. Produz movimentos de mouse com curvas de Bézier, micro-vibrações, pausas de rolagem e cliques físicos reais no DOM.",
         badge: "Segurança Máxima",
@@ -878,7 +878,7 @@ export const ptLocale: LocaleDictionary = {
           "Curvas suaves de Bézier no mouse",
           "Micro-jitter dinâmico de pixels",
           "Simulação de clique e permanência humana",
-          "Zero banimentos em todas as temporadas",
+          "Sem relatos até hoje (risco existe)",
         ],
       },
       {
@@ -956,7 +956,7 @@ export const ptLocale: LocaleDictionary = {
     humanizationDeepDive: {
       badge: "Protocolo Furtivo Principal",
       title: "Modo Humanization++:",
-      titleHighlight: "0 Banimentos em Todas as Temporadas",
+      titleHighlight: "Risco Reduzido em Local",
       description:
         "Scripts comuns enviam requisições HTTP automáticas e previsíveis. Quando o sistema antitrapaça da EA checa a atividade no DOM, padrões robóticos são punidos. O Humanization++ supera isso reproduzindo com precisão a física do trade humano no navegador.",
       bezierTitle: "Física de Mouse Bézier",
@@ -966,7 +966,7 @@ export const ptLocale: LocaleDictionary = {
       jitterDesc:
         "Micro-tremores de pixels e tempos variáveis de clique em cada botão.",
       safetyRecordLabel: "Histórico de Segurança",
-      bansCount: "0 BANIMENTOS",
+      bansCount: "LOCAL",
       verifiedBadge: "Histórico Limpo Comprovado",
       testSessionDesc:
         "Testado em mais de 14.000 sessões de usuários no FC 26 e FC 27.",
@@ -997,7 +997,7 @@ export const ptLocale: LocaleDictionary = {
         },
         {
           feature: "Banimentos Registrados",
-          elite: "0 Banimentos no mercado até hoje",
+          elite: "Risco reduzido (sem relatos até hoje)",
           cloud: "Ondas constantes de banimento automático",
         },
         {

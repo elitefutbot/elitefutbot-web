@@ -4,24 +4,22 @@ import { futBotManagerData } from "@/data/competitors/futbotmanager";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FutBotManager vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FutBotManager vs Elite FUT SNIPER: Desktop vs Chrome",
   },
   description:
-    "FutBotManager vs Elite FUT SNIPER: compare FC Copilot, a Chrome Web Store extension, with Elite's €19.90/year extension, auto bidding and free trial.",
+    "FutBotManager Pro runs multi-account Windows fleets from €11.99/mo per account. Compare it to Elite FUT SNIPER (€19.90/yr Chrome extension, Mac/Win).",
   keywords: [
-    "futbotmanager",
-    "fut bot manager",
-    "futbotmanager review",
-    "fc copilot",
     "futbotmanager vs elite fut sniper",
-    "ea fc 27 autobuyer",
-    "ea fc sniping bot",
+    "futbotmanager pro pricing",
+    "futbotmanager review",
+    "futbotmanager vs fc copilot",
+    "futbotmanager alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futbotmanager-vs-elitefutbot" },
   openGraph: {
-    title: "FutBotManager vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FutBotManager vs Elite FUT SNIPER: Desktop vs Chrome",
     description:
-      "FutBotManager vs Elite FUT SNIPER: compare FC Copilot, a Chrome Web Store extension, with Elite's €19.90/year extension, auto bidding and free trial.",
+      "FutBotManager Pro runs multi-account Windows fleets from €11.99/mo per account. Compare it to Elite FUT SNIPER (€19.90/yr Chrome extension, Mac/Win).",
     url: "https://www.elitefutbot.com/futbotmanager-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FutBotManager vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FutBotManager vs Elite FUT SNIPER: Desktop vs Chrome",
     description:
-      "FutBotManager vs Elite FUT SNIPER: compare FC Copilot, a Chrome Web Store extension, with Elite's €19.90/year extension, auto bidding and free trial.",
+      "FutBotManager Pro runs multi-account Windows fleets from €11.99/mo per account. Compare it to Elite FUT SNIPER (€19.90/yr Chrome extension, Mac/Win).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

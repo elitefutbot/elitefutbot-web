@@ -2,247 +2,218 @@ import { CompetitorData } from "./types";
 
 export const exeSniperData: CompetitorData = {
   slug: "exesniper-vs-elitefutbot",
-  competitorName: "ExeSniper",
+  competitorName: "FUT ExeSniper",
   competitorType: "extension",
-  tagline: "ExeSniper and Elite FUT SNIPER Are Both Chrome Extensions. Here Is How They Compare.",
-  summaryPassage: "ExeSniper (exesniper.com) is a Chrome extension for the EA FC Web App. Its Chrome Web Store listing shows about 10,000 users and a 4.4 rating from 39 ratings. Free tools include shortcuts and autologin, and its paid premium tools include an SBC solver, autobuyer, autoseller and club analysis. Elite FUT SNIPER is a Chrome extension focused on sniping, bidding and relisting, for €19.90/year with a free 2-day trial.",
-  verdict: "Both are Chrome extensions. ExeSniper mixes free shortcut tools with paid premium features, and its store listing does not state a price. Elite FUT SNIPER has one price, €19.90 a year, with all features and a free 2-day trial. Look at ExeSniper if you want free shortcuts plus optional paid tools. Look at Elite if you want one clear price for automated sniping and bidding.",
+  tagline:
+    "FUT ExeSniper Splits Free Shortcuts From Login-Gated Premium Bots. Elite FUT SNIPER Publishes One €19.90/Year Price.",
+  summaryPassage:
+    "FUT ExeSniper (exesniper.com) is a Chrome Web Store extension (~10,000 users, 4.4 rating from 39 reviews) splitting free utilities (auto-login, shortcuts, EA tax view, FUTBIN min-BIN links) from paid Premium tools (autobuyer, autoseller, SBC solver, club analysis, Telegram alerts). Premium pricing requires logging into exesniper.com. Elite FUT SNIPER is €19.90/year all-in with a 2-day free trial and auto-bidding.",
+  verdict:
+    "Install FUT ExeSniper's free tier if you simply want quick keyboard shortcuts, auto-login, and fast FUTBIN links inside the Web App—or check its dashboard price if you need a bundled SBC solver and Telegram alerts. Choose Elite FUT SNIPER if you want transparent €19.90/year pricing without logging in to discover costs, a 48-hour all-feature free trial, built-in auto-bidding, and a docked Chrome Side Panel built strictly for trading.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
-  fc27SupportNote: "ExeSniper's store listing we saw mentions the EA FC 26 web app. Check its site for FC 27 support. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://exesniper.com/",
+  fc27SupportNote:
+    "Despite the 'Exe' name, FUT ExeSniper is a Chrome extension rather than a Windows .exe. Check exesniper.com for the latest FC 27 tier status; Elite FUT SNIPER covers both EA FC 27 and FC 26 under one €19.90/year license.",
 
-  competitorOverview: "ExeSniper is a Chrome extension, listed on the Chrome Web Store as FUT exeSniper | SBC Solver & Autobuyer. The listing shows about 10,000 users and a 4.4 rating from 39 ratings. Free tools include autologin, shortcuts, an EA tax display, an Open card on FutBin button, a Find min BIN button and hot links. Premium tools, per the listing, include an SBC solver, autobuyer, autoseller, club analysis, FutBin SBC import and FutBin/FUT.GG price data. The developer lists exesniper.com as its website, with support through Telegram, Discord and email.",
+  competitorOverview:
+    "FUT ExeSniper (listed on the Chrome Web Store as 'FUT exeSniper | SBC Solver & Autobuyer' by exesniper.com) attracts roughly 10,000 users with a 4.4/5 score across 39 Chrome Web Store ratings. Its product cleanly splits into two layers: a free utility layer (auto-login, Web App shortcuts, EA tax display, 'Open card on FUTBIN' and 'Find min BIN' buttons) and a paid Premium subscription (autobuyer/sniping bot, autoseller, SBC solver with FUTBIN import, club analysis, FUTBIN/FUT.GG data, and Telegram notifications). Current premium pricing is managed inside the exesniper.com dashboard—with partner creator codes occasionally offering discounts—rather than being printed openly on the store listing.",
 
   competitorPros: [
-    "Listed on the Chrome Web Store (about 10,000 users, 4.4 from 39 ratings)",
-    "Free tools include autologin, shortcuts and an EA tax display",
-    "Premium tools include an SBC solver, autobuyer, autoseller and club analysis",
-    "Support through Telegram, Discord and email"
+    "Established Chrome Web Store presence (~10,000 users, 4.4 rating from 39 reviews)",
+    "Useful free tier: auto-login, keyboard shortcuts, EA tax display, and 1-click FUTBIN buttons",
+    "Premium tier adds an SBC solver and FUTBIN SBC import, which Elite does not ship",
+    "Offers Telegram notifications and remote monitoring plus Discord/Telegram/email support",
   ],
   competitorCons: [
-    "The premium price is not stated on its store listing",
-    "You need to check which features are free and which are premium",
-    "The listing we saw mentions the EA FC 26 web app; check its site for FC 27"
+    "Exact Premium subscription pricing is gated behind exesniper.com login rather than posted publicly",
+    "Free-vs-premium split can confuse buyers comparing full automation costs",
+    "Automated auction bidding is not highlighted on the main store description",
+    "No publicly advertised 48-hour free trial of Premium modules on the store listing",
   ],
 
   elitePros: [
-    "100% sandboxed Google Chrome extension with zero access to your local filesystem or registry",
-    "Cross-platform compatibility across macOS (Apple Silicon M1-M4 & Intel), Windows, Linux, and ChromeOS",
-    "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "One-click install directly from the Chrome Web Store with automatic updates",
-    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
-    "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
-    "Official 1-click install from the Google Chrome Web Store with automated background updates",
+    "Upfront €19.90/year flat rate—no dashboard login or hunting for creator promo codes to see cost",
+    "Complete 48-hour free trial unlocks every shipped module without a payment card",
+    "Integrated auto-bidding plus consumables and multi-filter sniping inside one HUD",
+    "Docked Chrome Side Panel keeps EA's buttons clean while displaying live net profit stats",
+    "Supports both EA FC 27 and FC 26 under one annual license with Chrome Web Store auto-updates",
+    "Live FUTBIN and FUTGG price badges with automatic 5% EA tax batch relisting",
+    "Built-in Humanization++ breaks up repetitive buy loops with varied intervals and pointer drift (no ban reports to date, though ToS risk applies)",
   ],
+
   idealFor: {
-    "competitor": "Players who want free shortcut tools and may add paid premium features.",
-    "elite": "Traders who want one clear price for automated sniping, bidding and relisting."
+    competitor:
+      "Players who want free Web App shortcuts, auto-login, and quick FUTBIN links today—and possibly a bundled SBC solver/Telegram alert plan once they check pricing inside exesniper.com.",
+    elite:
+      "Traders who want zero freemium guesswork: one public €19.90/year price, a 2-day free trial, built-in auto-bidding, and a Side Panel HUD built specifically for market trading.",
   },
 
+  deepDiveSections: [
+    {
+      heading: "Free Utility Tier vs. Paid Trading Suite",
+      body: "Comparing ExeSniper's free download price against Elite FUT SNIPER's €19.90/year is apples-to-oranges. ExeSniper's free layer covers convenience tweaks—shortcuts, auto-login, and tax/FUTBIN links—not the autobuyer, autoseller, or SBC solver. Those require a paid subscription managed via exesniper.com. Before comparing totals, log in to confirm current monthly vs. seasonal rates and factor in any recurring renewals across a 10-month FC season.",
+    },
+    {
+      heading: "Not a Windows .exe — Both Are Chrome Extensions",
+      body: "Players often assume 'ExeSniper' is a downloaded Windows desktop executable. It is actually a Chrome Web Store extension just like Elite FUT SNIPER, which means both run cross-platform on Windows, macOS, Linux, and ChromeOS inside Chromium browsers—with no Windows-only installer required.",
+    },
+    {
+      heading: "SBC Solver & Telegram Trade-Off",
+      body: "ExeSniper's Premium tier lists an SBC solver with FUTBIN SBC import, club analysis, and Telegram notifications. Elite FUT SNIPER does not offer an SBC solver or Telegram alerts, focusing instead on auto-sniping, auto-bidding, consumables search, live FUTBIN/FUTGG price badges, and docked Side Panel profit accounting.",
+    },
+  ],
+
   communityIssuesAudit: {
-    "headline": "Where ExeSniper and Elite FUT SNIPER Differ",
-    "subheadline": "Both are Chrome extensions. The main differences are pricing structure and focus.",
-    "issues": [
+    headline: "Key Differences: FUT ExeSniper vs. Elite FUT SNIPER",
+    subheadline: "Comparing freemium packaging, pricing openness, and feature scope.",
+    issues: [
       {
-        "title": "Free vs premium split",
-        "badge": "Pricing",
-        "severity": "warning",
-        "competitorFlaw": "ExeSniper's listing separates free tools from premium tools and does not state a premium price.",
-        "eliteSolution": "Elite FUT SNIPER has one price, €19.90/year, with all features included."
+        title: "Hidden Premium Price",
+        badge: "Pricing",
+        severity: "warning",
+        competitorFlaw:
+          "Chrome Web Store listing notes Premium Content without printing the monthly or seasonal cost.",
+        eliteSolution:
+          "Elite FUT SNIPER publishes €19.90/year flat with every shipped trading module unlocked.",
       },
       {
-        "title": "Free trial",
-        "badge": "Trial",
-        "severity": "warning",
-        "competitorFlaw": "The ExeSniper listing does not mention a free trial of the premium tools.",
-        "eliteSolution": "Every new Elite FUT SNIPER account gets a free 2-day trial with all features and no card."
+        title: "Free Shortcuts vs. Focused Trading",
+        badge: "Scope",
+        severity: "warning",
+        competitorFlaw:
+          "ExeSniper gives away shortcuts, auto-login, and FUTBIN links for free, plus paid SBC/Telegram extras.",
+        eliteSolution:
+          "Elite skips shortcut bloat and SBC solving to focus on sniping, auto-bidding, consumables search, and profit tracking.",
       },
       {
-        "title": "Focus",
-        "badge": "Focus",
-        "severity": "warning",
-        "competitorFlaw": "ExeSniper bundles shortcuts, price data, SBC tools and trading tools in one extension.",
-        "eliteSolution": "Elite FUT SNIPER is focused on sniping, bidding and relisting, with a live profit display in the Side Panel."
-      }
-    ]
+        title: "Premium Trial Access",
+        badge: "Trial",
+        severity: "warning",
+        competitorFlaw:
+          "No public 48-hour trial of Premium autobuyer features is stated on the store listing.",
+        eliteSolution:
+          "Full 2-day free trial with no card required before paying €19.90/year (non-refundable).",
+      },
+    ],
   },
 
   advertisedFeaturesAudit: {
-    "headline": "Feature Comparison: ExeSniper vs Elite FUT SNIPER",
-    "subheadline": "What each tool says it does, side by side.",
-    "features": [
+    headline: "Feature Comparison: FUT ExeSniper vs. Elite FUT SNIPER",
+    subheadline: "Separating free ExeSniper tools from login-gated Premium modules.",
+    features: [
       {
-        "advertisedName": "Autobuyer",
-        "competitorReality": "Premium feature, per its listing.",
-        "eliteAdvantage": "Included, searches continuously and buys matching cards (sub-20ms)."
+        advertisedName: "Auto-Login & Shortcuts",
+        competitorReality: "Free tier: auto-login, hotkeys, and 1-click FUTBIN/min-BIN links.",
+        eliteAdvantage: "Not a focus — Elite prioritizes trading HUD workflows over hotkey packs.",
       },
       {
-        "advertisedName": "Autoseller",
-        "competitorReality": "Premium feature, per its listing.",
-        "eliteAdvantage": "Batch relisting with EA's 5% tax built in."
+        advertisedName: "Autobuyer & Autoseller",
+        competitorReality: "Paid Premium modules on exesniper.com.",
+        eliteAdvantage: "Included in €19.90/yr: auto-sniping, consumables search, and 5% tax batch relisting.",
       },
       {
-        "advertisedName": "Auto bidding",
-        "competitorReality": "Not described on its listing.",
-        "eliteAdvantage": "Built-in auto bidder."
+        advertisedName: "Auto-Bidding",
+        competitorReality: "Not prominently listed on the Chrome Web Store description.",
+        eliteAdvantage: "Built-in auto-bidder for auction flipping alongside Buy Now sniping.",
       },
       {
-        "advertisedName": "Shortcuts and autologin",
-        "competitorReality": "Free tools, per its listing.",
-        "eliteAdvantage": "Not a focus of Elite FUT SNIPER."
+        advertisedName: "SBC Solver & Club Analysis",
+        competitorReality: "Premium feature with FUTBIN SBC import and club scanning.",
+        eliteAdvantage: "Not included in Elite FUT SNIPER.",
       },
       {
-        "advertisedName": "Club analysis and price data",
-        "competitorReality": "Premium feature, per its listing.",
-        "eliteAdvantage": "Live Futbin pricing and profit display in the Side Panel."
+        advertisedName: "Telegram Alerts",
+        competitorReality: "Supported on Premium tier.",
+        eliteAdvantage: "Local Side Panel session profit ledger only (no Telegram notifications).",
       },
-      {
-        "advertisedName": "Install",
-        "competitorReality": "Chrome Web Store.",
-        "eliteAdvantage": "Chrome Web Store, or installed manually."
-      }
-    ]
+    ],
   },
 
   pricingTeardown: {
-    "headline": "Pricing: Free Tools plus Premium vs One Yearly License",
-    "subheadline": "ExeSniper's premium price is not stated on its store listing.",
-    "competitorModel": {
-      "title": "ExeSniper",
-      "price": "Free tools plus premium features (price not stated on its store listing)",
-      "hiddenCosts": [
-        "Premium price is not stated on the listing",
-        "Need to check which features are free and which are premium",
-        "No free trial of premium tools mentioned"
-      ]
+    headline: "Pricing Comparison: Login-Gated Premium vs. €19.90/Year Flat",
+    subheadline: "Know which tier unlocks the autobuyer before comparing costs.",
+    competitorModel: {
+      title: "FUT ExeSniper",
+      price: "Free utilities · Premium price behind login",
+      hiddenCosts: [
+        "Monthly/seasonal Premium cost requires signing in at exesniper.com",
+        "Check whether FC 27 requires a separate key from FC 26",
+      ],
     },
-    "eliteModel": {
-      "title": "Elite FUT SNIPER",
-      "price": "€19.90 / year",
-      "inclusions": [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27"
-      ]
+    eliteModel: {
+      title: "Elite FUT SNIPER",
+      price: "€19.90 / year",
+      inclusions: [
+        "Chrome Web Store extension (v1.0.23) with auto-updates",
+        "Auto-sniping, auto-bidding, and consumables/multi-filter search",
+        "Batch relisting with EA 5% tax calc & FUTBIN/FUTGG badges",
+        "Live profit ledger inside docked Side Panel HUD",
+        "2-day free trial (no card); covers FC 27 & FC 26",
+      ],
     },
-    "summary": "ExeSniper combines free and premium tools. Elite FUT SNIPER has one price, €19.90/year, and a free 2-day trial."
+    summary:
+      "ExeSniper's free shortcuts cost nothing to try alongside any workflow. For automated trading, compare ExeSniper's live dashboard quote directly against Elite FUT SNIPER's flat €19.90/year.",
   },
 
   keyStatistics: [
-    {
-      "label": "ExeSniper users",
-      "value": "About 10,000 (Chrome Web Store)",
-      "source": "Chrome Web Store listing"
-    },
-    {
-      "label": "ExeSniper rating",
-      "value": "4.4 from 39 ratings",
-      "source": "Chrome Web Store listing"
-    },
-    {
-      "label": "Elite price",
-      "value": "€19.90/year",
-      "source": "elitefutbot.com"
-    },
-    {
-      "label": "Elite free trial",
-      "value": "2 days",
-      "source": "elitefutbot.com"
-    }
+    { label: "ExeSniper Store Users", value: "~10,000", source: "Chrome Web Store" },
+    { label: "ExeSniper Store Rating", value: "4.4 / 5 (39)", source: "Chrome Web Store" },
+    { label: "Elite Yearly Price", value: "€19.90 / yr", source: "elitefutbot.com" },
+    { label: "Elite Free Trial", value: "2 days (no card)", source: "elitefutbot.com" },
   ],
 
   citations: [
-    {
-      "label": "FUT exeSniper on the Chrome Web Store",
-      "url": "https://chromewebstore.google.com/detail/fut-exesniper-shortcuts-a/aljnpglojnmhfcdkdcgkcloolagikjnl"
-    },
-    {
-      "label": "Elite FUT SNIPER comparison guide",
-      "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
-    }
+    { label: "FUT exeSniper on Chrome Web Store", url: "https://chromewebstore.google.com/detail/fut-exesniper-shortcuts-a/aljnpglojnmhfcdkdcgkcloolagikjnl" },
+    { label: "FUT ExeSniper Official Site", url: "https://exesniper.com/" },
+    { label: "Elite FUT SNIPER Chrome Web Store", url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk" },
+    { label: "EA Sports FC Transfer Market Rules", url: "https://help.ea.com/en/help/ea-sports-fc/transfer-market-rules-and-bans/" },
   ],
 
   comparisonRows: [
-    {
-      "feature": "Type",
-      "elite": "Chrome extension",
-      "competitor": "Chrome extension",
-      "winner": "tie"
-    },
-    {
-      "feature": "Autobuyer",
-      "elite": "Included",
-      "competitor": "Premium feature",
-      "winner": "tie"
-    },
-    {
-      "feature": "Auto bidding",
-      "elite": "Built-in auto bidder",
-      "competitor": "Not described on its listing",
-      "winner": "elite"
-    },
-    {
-      "feature": "Relisting",
-      "elite": "Batch relisting, 5% tax built in",
-      "competitor": "Autoseller (premium)",
-      "winner": "tie"
-    },
-    {
-      "feature": "Shortcuts and autologin",
-      "elite": "Not a focus",
-      "competitor": "Free tools",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Price clarity",
-      "elite": "€19.90/year, all features",
-      "competitor": "Premium price not stated on listing",
-      "winner": "elite"
-    },
-    {
-      "feature": "Free trial",
-      "elite": "2 days, no card",
-      "competitor": "Free tools; premium trial not mentioned",
-      "winner": "tie"
-    }
+    { feature: "Free Utility Tier (Shortcuts / Auto-Login)", elite: "2-day full trial only", competitor: "Free shortcuts, tax & FUTBIN links", winner: "competitor" },
+    { feature: "SBC Solver (FUTBIN Import)", elite: "Not included", competitor: "Included in Premium tier", winner: "competitor" },
+    { feature: "Telegram Alerts", elite: "Not included", competitor: "Included in Premium tier", winner: "competitor" },
+    { feature: "Chrome Web Store Traction", elite: "Listed (v1.0.23)", competitor: "~10,000 users, 4.4 rating", winner: "competitor" },
+    { feature: "Transparent Public Pricing", elite: "€19.90/year upfront", competitor: "Behind exesniper.com login", winner: "elite" },
+    { feature: "Auto-Bidding & Consumables Search", elite: "Included in Side Panel HUD", competitor: "Not emphasized on listing", winner: "elite" },
+    { feature: "All-Feature Free Trial", elite: "48 hours, no card", competitor: "Free utilities only", winner: "elite" },
+    { feature: "EA Policy Risk", elite: "Humanization++ reduces risk (not zero)", competitor: "Automation carries ToS risk", winner: "tie" },
   ],
 
   faqs: [
     {
-      "question": "Is ExeSniper a Windows .exe program?",
-      "answer": "No. It is a Chrome extension listed on the Chrome Web Store as FUT exeSniper | SBC Solver & Autobuyer."
+      question: "Is FUT ExeSniper a Windows .exe program?",
+      answer:
+        "No. Despite its name, FUT ExeSniper is a Chrome extension listed on the Chrome Web Store, meaning it works on Windows, macOS, Linux, and ChromeOS.",
     },
     {
-      "question": "Which ExeSniper features are free?",
-      "answer": "Per its Chrome Web Store listing, free tools include autologin, shortcuts, an EA tax display, an Open card on FutBin button, a Find min BIN button and hot links."
+      question: "Which FUT ExeSniper features are free vs. paid?",
+      answer:
+        "Per its Chrome Web Store listing, auto-login, shortcuts, EA tax view, and FUTBIN/min-BIN links are free. The autobuyer, autoseller, SBC solver, FUTBIN SBC import, club analysis, and live FUTBIN/FUT.GG price data sit in the paid Premium tier.",
     },
     {
-      "question": "How much does ExeSniper premium cost?",
-      "answer": "Its store listing mentions premium content but does not state a price. Check exesniper.com."
+      question: "How much does FUT ExeSniper Premium cost?",
+      answer:
+        "Its Chrome Web Store listing does not print Premium subscription prices—check exesniper.com inside your account dashboard. Partner discount codes also circulate via YouTube/Telegram.",
     },
     {
-      "question": "How does the price compare to Elite FUT SNIPER?",
-      "answer": "Elite FUT SNIPER costs €19.90 per year with all features included, and there is a free 2-day trial."
+      question: "Can I use ExeSniper's free shortcuts with Elite FUT SNIPER?",
+      answer:
+        "It is generally best to avoid stacking two extensions that hook the same EA Web App transfer market controls simultaneously, as conflicting handlers can cause glitches or extra requests.",
     },
     {
-      "question": "Does Elite FUT SNIPER show profit statistics?",
-      "answer": "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour."
+      question: "Does Elite FUT SNIPER include an SBC solver like ExeSniper Premium?",
+      answer:
+        "No. Elite FUT SNIPER does not ship an SBC solver. It focuses solely on auto-sniping, auto-bidding, multi-filter and consumables search, live FUTBIN/FUTGG badges, and 5% tax-aware relisting for €19.90/year after a 2-day free trial.",
     },
-    {
-      "question": "Can I try Elite FUT SNIPER for free?",
-      "answer": "Yes. Every new account gets a free 2-day trial with all features and no card needed. After that, Pro costs €19.90 per year. Purchases are not refundable, so the trial is the time to test it."
-    }
+  ],
+
+  relatedSlugs: [
+    { slug: "fcenhancer-vs-elitefutbot", label: "FC Enhancer vs Elite FUT SNIPER" },
+    { slug: "bakers-bot-vs-elitefutbot", label: "Baker's Bot vs Elite FUT SNIPER" },
+    { slug: "fc27autotrader-vs-elitefutbot", label: "FC27 Auto Trader vs Elite FUT SNIPER" },
   ],
 
   reviewQuotes: [],

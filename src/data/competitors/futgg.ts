@@ -4,212 +4,155 @@ export const futGgData: CompetitorData = {
   slug: "futgg-vs-elitefutbot",
   competitorName: "FUT.GG",
   competitorType: "database",
-  tagline: "FUT.GG Is a Database and SBC Site. Elite FUT SNIPER Is an Automated Trading Extension.",
-  summaryPassage: "FUT.GG (fut.gg) is a website for EA SPORTS FC 27 Ultimate Team with a player database, SBC and objective listings, a Squad Builder, Evolutions, an Evo Lab and GG Club, plus mobile apps on Google Play and the App Store. Its homepage does not describe sniping or an autobuyer. Elite FUT SNIPER is a Chrome extension that snipes, bids and relists automatically, for €19.90/year with a free 2-day trial.",
-  verdict: "FUT.GG and Elite FUT SNIPER do different jobs: FUT.GG is a reference site for players, SBCs and squads, and Elite FUT SNIPER automates transfer market trading. Most traders use a database like FUT.GG alongside a trading tool.",
+  tagline: "Free player database & GG Club companion vs automated trading extension.",
+  summaryPassage:
+    "FUT.GG (fut.gg) is a free EA SPORTS FC Ultimate Team database, Squad Builder, Evolutions/Evo Lab tracker, AI SBC solution hub, and GG Club sync platform with iOS and Android apps—it does not offer an autobuyer or sniping bot. Elite FUT SNIPER (€19.90/year) automates transfer-market sniping, bidding, and relisting while showing live FUTGG and FUTBIN price badges.",
+  verdict:
+    "FUT.GG is not a competitor to Elite FUT SNIPER—it is an essential free research site you should keep open alongside almost any Ultimate Team setup. Use FUT.GG for card stats, Evolution paths, SBC solutions, market trends, and GG Club syncing without breaking EA's rules. Add Elite FUT SNIPER (€19.90/year, 2-day free trial) only if you specifically want automated sniping, auto-bidding, and EA 5%-tax batch relisting inside Chrome.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
-  fc27SupportNote: "FUT.GG's homepage is built around EA SPORTS FC 27. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://www.fut.gg",
+  fc27SupportNote:
+    "FUT.GG covers EA SPORTS FC 27 Ultimate Team on web, iOS, and Android. Elite FUT SNIPER v1.0.23 supports both EA FC 27 and FC 26 Web Apps and surfaces live FUTGG/FUTBIN price badges.",
 
-  competitorOverview: "FUT.GG is a website for EA SPORTS FC 27 Ultimate Team. Its homepage lists a player database, SBC and objective listings, a Squad Builder, Evolutions, an Evo Lab, price ranges, momentum trends and GG Club, which it describes as an official EA SPORTS FC community partner. Mobile apps are linked on Google Play and the App Store. The homepage we read does not mention an extension, sniping or an autobuyer, and lists no pricing.",
+  competitorOverview:
+    "FUT.GG (fut.gg) is one of the primary free reference platforms in Ultimate Team, offering instant transfer-market price charts, momentum trackers, comprehensive player stats, an Evolutions and Evo Lab planner, Squad Builder, SBC solution hubs, and GG Club account syncing via verification code (no EA password shared). It also provides native iOS and Android apps. By policy, FUT.GG does not offer, promote, or bundle autobuyers, mass-bidding bots, or automated sniping extensions.",
 
   competitorPros: [
-    "Large player database and SBC listings",
-    "Squad Builder, Evolutions and Evo Lab",
-    "Price ranges and momentum trends",
-    "Mobile apps on Google Play and the App Store"
+    "Core database, Squad Builder, Evo Lab, and SBC solution hub are free to use",
+    "Native iOS and Android apps make checking cards and Evos effortless on mobile",
+    "GG Club syncs squads, player stats, and Evolutions without asking for your EA password",
+    "No automation ban risk—it is a pure reference/community platform rather than a bot",
+    "Rich price-momentum charts and evolution upgrade previews for planning squads",
   ],
   competitorCons: [
-    "The homepage we read does not describe sniping or an autobuyer",
-    "It is a reference site, not an automated trading tool"
+    "Does not automate sniping, auto-buying, auto-bidding, or relisting",
+    "Manual Web App searching is required to capitalize on price dips you spot on FUT.GG",
+    "Does not track live per-session sniping profit after EA's 5% transfer tax inside the Web App",
   ],
 
   elitePros: [
-    "Active in-browser automation suite executing autonomous snipes in sub-20ms intervals",
-    "Integrated real-time Futbin price feeds and 5% EA transfer tax deductions overlaid directly on cards",
-    "One-click install directly from the Chrome Web Store with automatic updates",
-    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
-    "Docked Chrome Side Panel HUD leaving the official Web App viewport completely clean and responsive",
-    "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
-    "Single flat €19.90/year license covering both FC 26 and FC 27 with day-one support",
+    "Acts on market data instead of only displaying it—automates sniping, auto-bidding, and consumables search",
+    "Pulls live FUTGG and FUTBIN price badges straight into Chrome's docked Side Panel HUD",
+    "Batch-relists acquired cards automatically with EA's 5% tax already factored in",
+    "Logs live session profit so you see exact net coin gains per run",
+    "Covers both EA FC 27 and FC 26 with a 2-day free trial and €19.90/year flat Pro plan",
+    "Humanization++ varies timing and mouse movement to reduce detection risk (no ban reports to date; automation carries risk unlike pure databases)",
   ],
+
   idealFor: {
-    "competitor": "Players who want player data, SBC guides and squad planning.",
-    "elite": "Traders who want automated sniping, bidding and relisting."
+    competitor:
+      "Every Ultimate Team player looking for free card stats, Evolution paths, SBC solutions, price charts, and zero-risk club syncing.",
+    elite:
+      "Desktop Chrome traders who already use FUT.GG for research and want automated execution for sniping, bidding, and relisting.",
   },
 
-  communityIssuesAudit: {
-    "headline": "Different Jobs: Reference Site vs Trading Extension",
-    "subheadline": "FUT.GG and Elite FUT SNIPER are built for different tasks and work well together.",
-    "issues": [
-      {
-        "title": "What it does",
-        "badge": "Different focus",
-        "severity": "warning",
-        "competitorFlaw": "FUT.GG lists players, SBCs, evolutions and prices for you to read and plan with.",
-        "eliteSolution": "Elite FUT SNIPER searches the transfer market and buys, bids and relists automatically."
-      },
-      {
-        "title": "Automation",
-        "badge": "Automation",
-        "severity": "warning",
-        "competitorFlaw": "The FUT.GG homepage we read does not describe sniping or an autobuyer.",
-        "eliteSolution": "Elite FUT SNIPER automates buying and selling with a live profit display."
-      },
-      {
-        "title": "Cost",
-        "badge": "Pricing",
-        "severity": "warning",
-        "competitorFlaw": "The FUT.GG homepage we read lists no pricing.",
-        "eliteSolution": "Elite FUT SNIPER costs €19.90 a year, with a free 2-day trial."
-      }
-    ]
-  },
-
-  advertisedFeaturesAudit: {
-    "headline": "Feature Comparison: FUT.GG vs Elite FUT SNIPER",
-    "subheadline": "What each tool says it does, side by side.",
-    "features": [
-      {
-        "advertisedName": "Player database",
-        "competitorReality": "Yes.",
-        "eliteAdvantage": "Live Futbin pricing in the Side Panel."
-      },
-      {
-        "advertisedName": "SBC help",
-        "competitorReality": "SBC and objective listings.",
-        "eliteAdvantage": "See Elite's feature page for current SBC status."
-      },
-      {
-        "advertisedName": "Automated trading",
-        "competitorReality": "Not described on the homepage we read.",
-        "eliteAdvantage": "Sniping, auto bidder and batch relisting."
-      },
-      {
-        "advertisedName": "Platforms",
-        "competitorReality": "Website plus Android and iOS apps.",
-        "eliteAdvantage": "Chrome on desktop."
-      },
-      {
-        "advertisedName": "Price",
-        "competitorReality": "No pricing on the homepage we read.",
-        "eliteAdvantage": "€19.90/year, free 2-day trial."
-      }
-    ]
-  },
+  deepDiveSections: [
+    {
+      heading: "Research Site vs Execution Tool: Use Them Together",
+      body:
+        "FUT.GG answers 'which cards are moving, what Evo fits my winger, and what is the cheapest SBC squad?'—and does it for free. Elite FUT SNIPER answers 'scan my filters, win the underpriced card, relist above the 5% tax line, and log profit.' In fact, Elite FUT SNIPER embeds live FUTGG and FUTBIN price badges directly inside its Side Panel HUD so you can keep researching on FUT.GG while automating execution inside Chrome.",
+    },
+    {
+      heading: "Terms-of-Service Risk: Zero-Risk Reference vs Market Automation",
+      body:
+        "There is a major compliance difference worth stating plainly: browsing FUT.GG, building squads, and syncing GG Club via verification code involve zero transfer-market automation and carry no EA botting risk. Any autobuyer—including Elite FUT SNIPER—automates actions on the Web App and therefore carries risk under EA's User Agreement. Elite mitigates detection patterns with local Chrome execution and Humanization++ timing/mouse variation, never promising zero risk.",
+    },
+    {
+      heading: "Pricing & Platform Reach",
+      body:
+        "Because FUT.GG's core platform is free across web, iOS, and Android, there is no reason to choose between it and a paid extension purely on price. You keep FUT.GG for free regardless; the €19.90/year question applies solely to whether you want to add desktop Chrome sniping, auto-bidding, and batch relisting on top of your research workflow.",
+    },
+  ],
 
   pricingTeardown: {
-    "headline": "Pricing: Reference Site vs Trading Extension",
-    "subheadline": "The two products do different jobs, so the price is not like for like.",
-    "competitorModel": {
-      "title": "FUT.GG",
-      "price": "No pricing on the homepage we read",
-      "hiddenCosts": [
-        "Not a trading tool",
-        "Check its site for any premium options"
-      ]
+    headline: "Free Research Hub vs Optional €19.90/Year Trading Bot",
+    subheadline:
+      "FUT.GG costs nothing to keep in your browser bookmarks; Elite is a paid execution add-on.",
+    competitorModel: {
+      title: "FUT.GG (fut.gg)",
+      price: "Free core database & apps",
+      hiddenCosts: [
+        "Does not provide automated buying, bidding, or relisting",
+        "Traders must execute market searches manually on the Web App",
+      ],
     },
-    "eliteModel": {
-      "title": "Elite FUT SNIPER",
-      "price": "€19.90 / year",
-      "inclusions": [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27"
-      ]
+    eliteModel: {
+      title: "Elite FUT SNIPER Pro",
+      price: "€19.90/year (2-day free trial, no card)",
+      inclusions: [
+        "Auto-sniping, auto-bidding, and multi-filter consumables search",
+        "Live FUTGG and FUTBIN price badges inside Chrome Side Panel",
+        "Batch relisting with EA 5% tax math & session profit tracking",
+        "EA FC 27 and FC 26 Web App support via Chrome Web Store",
+      ],
     },
-    "summary": "FUT.GG is a reference site. Elite FUT SNIPER is a trading tool. Many traders use both."
+    summary:
+      "This is not an either/or purchase—keep FUT.GG for free data and add Elite FUT SNIPER only if you want automated trading.",
   },
 
   keyStatistics: [
-    {
-      "label": "FUT.GG type",
-      "value": "Database and SBC site",
-      "source": "fut.gg"
-    },
-    {
-      "label": "FUT.GG mobile apps",
-      "value": "Google Play and App Store",
-      "source": "fut.gg"
-    },
-    {
-      "label": "Elite price",
-      "value": "€19.90/year",
-      "source": "elitefutbot.com"
-    },
-    {
-      "label": "Elite free trial",
-      "value": "2 days",
-      "source": "elitefutbot.com"
-    }
+    { label: "FUT.GG Core Access", value: "Free (Web, iOS, Android)", source: "fut.gg" },
+    { label: "FUT.GG Autobuyer", value: "None (by policy)", source: "fut.gg" },
+    { label: "Elite FUT SNIPER Badges", value: "Live FUTGG & FUTBIN", source: "v1.0.23" },
+    { label: "Elite FUT SNIPER Pro", value: "€19.90/year (2-day trial)", source: "elitefutbot.com" },
   ],
 
   citations: [
+    { label: "FUT.GG Official Platform", url: "https://www.fut.gg" },
     {
-      "label": "FUT.GG",
-      "url": "https://www.fut.gg"
+      label: "Elite FUT SNIPER Chrome Web Store",
+      url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk",
     },
-    {
-      "label": "Elite FUT SNIPER comparison guide",
-      "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
-    }
+    { label: "EA 5% Tax Break-Even Calculator", url: "https://www.elitefutbot.com/tools/tax-calculator" },
+    { label: "Compare All EA FC Bots", url: "https://www.elitefutbot.com/tools/comparison-guide" },
+  ],
+
+  relatedSlugs: [
+    { slug: "easysbc-vs-elitefutbot", label: "EasySBC vs Elite FUT SNIPER" },
+    { slug: "futgenie-vs-elitefutbot", label: "FUTGenie vs Elite FUT SNIPER" },
+    { slug: "paletools-vs-elitefutbot", label: "Paletools vs Elite FUT SNIPER" },
   ],
 
   comparisonRows: [
-    {
-      "feature": "Main purpose",
-      "elite": "Automated trading",
-      "competitor": "Database, SBCs and squad tools",
-      "winner": "tie"
-    },
-    {
-      "feature": "Automated sniping",
-      "elite": "Yes, sub-20ms",
-      "competitor": "Not described",
-      "winner": "elite"
-    },
-    {
-      "feature": "Player database",
-      "elite": "Futbin prices in the Side Panel",
-      "competitor": "Full database",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Mobile apps",
-      "elite": "Not available yet",
-      "competitor": "Google Play and App Store",
-      "winner": "competitor"
-    }
+    { feature: "Core Price", elite: "€19.90/year (2-day free trial)", competitor: "Free", winner: "competitor" },
+    { feature: "Player Database, Evo Lab & Stats", elite: "Price badges only (FUTGG/FUTBIN)", competitor: "Full database & Squad Builder", winner: "competitor" },
+    { feature: "AI SBC Solutions Hub", elite: false, competitor: "Yes (solution guides & hub)", winner: "competitor" },
+    { feature: "iOS & Android Mobile Apps", elite: false, competitor: "Yes (App Store & Google Play)", winner: "competitor" },
+    { feature: "EA Automation Ban Risk", elite: "Carries risk (Humanization++ reduces)", competitor: "None (reference site only)", winner: "competitor" },
+    { feature: "Automated Sniping & Auto-Bidding", elite: true, competitor: false, winner: "elite" },
+    { feature: "Consumables Search Automation", elite: true, competitor: false, winner: "elite" },
+    { feature: "Batch Relisting w/ EA 5% Tax Calc", elite: true, competitor: false, winner: "elite" },
+    { feature: "Live Session Profit Tracker", elite: true, competitor: false, winner: "elite" },
   ],
 
   faqs: [
     {
-      "question": "Is FUT.GG a sniping bot?",
-      "answer": "No. The homepage we read describes a player database, SBC listings and squad tools, not an autobuyer."
+      question: "Does FUT.GG have an autobuyer or sniping bot?",
+      answer:
+        "No. FUT.GG is strictly a free database, Squad Builder, Evolutions tracker, SBC solution site, and GG Club sync companion. It does not offer or endorse automated trading bots.",
     },
     {
-      "question": "Can I use FUT.GG with Elite FUT SNIPER?",
-      "answer": "Yes. They do different jobs, so many traders use a reference site alongside a trading extension."
+      question: "Does Elite FUT SNIPER show FUT.GG prices?",
+      answer:
+        "Yes. Elite FUT SNIPER v1.0.23 displays live FUTGG and FUTBIN price badges inside Chrome's docked Side Panel HUD alongside its auto-sniping, bidding, and EA 5% tax relisting controls.",
     },
     {
-      "question": "Does Elite FUT SNIPER show profit statistics?",
-      "answer": "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour."
+      question: "Is GG Club safe to connect to my EA FC account?",
+      answer:
+        "GG Club syncs squad/stat data through verification codes rather than asking for your EA login password, and because it does not automate market buying or selling, it avoids transfer-market botting risk.",
     },
     {
-      "question": "Can I try Elite FUT SNIPER for free?",
-      "answer": "Yes. Every new account gets a free 2-day trial with all features and no card needed. After that, Pro costs €19.90 per year. Purchases are not refundable, so the trial is the time to test it."
-    }
+      question: "Should I replace FUT.GG with Elite FUT SNIPER?",
+      answer:
+        "No—use both if you trade actively. Keep FUT.GG open for free stats, Evos, SBC solutions, and market trends, and use Elite FUT SNIPER only when you want automated market execution.",
+    },
+    {
+      question: "How much does Elite FUT SNIPER cost if I already use FUT.GG?",
+      answer:
+        "Elite FUT SNIPER has a 2-day free trial (no card required) and costs €19.90/year for Pro (cancel anytime, non-refundable). FUT.GG's core site remains free.",
+    },
   ],
 
   reviewQuotes: [],

@@ -22,10 +22,10 @@ export const ptPtLocale: LocaleDictionary = {
       description:
         "Elite FUT Sniper: bot de sniping e autobuyer EA FC 27 para Ultimate Team em Portugal. Extensão na Chrome Web Store com 2 dias de teste grátis.",
       keywords:
-        "fut sniping bot, fut snipe bot, fifa snipe bot, bot sniping fc 27 portugal, autobuyer ea fc 27 portugues, bot trade fifa 27, extensao chrome autobuyer, sbc solver ia portugal, comprar jogadores bot fc27 moedas",
+        "fut sniping bot, fut snipe bot, fifa snipe bot, bot sniping fc 27 portugal, autobuyer ea fc 27 portugues, bot trade fifa 27, extensao chrome autobuyer, comprar jogadores bot fc27 moedas",
       ogTitle: "EA FC 27 FUT Sniping Bot e Autobuyer | Elite FUT Sniper",
       ogDescription:
-        "Elite FUT Sniper é o #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot e autobuyer do Ultimate Team (compatível com FC 27). 0 banimentos e teste grátis.",
+        "Elite FUT Sniper é um bot de sniping e autobuyer EA FC 27 e FC 26 local na Chrome Web Store para Portugal. Teste grátis de 2 dias sem cartão.",
     },
     creatorBadge: {
       originalCreator: "CRIADOR ORIGINAL",
@@ -44,7 +44,7 @@ export const ptPtLocale: LocaleDictionary = {
       ctaPricing: "Ver Planos e Preços",
       ctaDemo: "Ver Demonstração ao Vivo",
       stats: {
-        antiBan: "Tecnologia Anti-Ban Human++ · 0 Banimentos até à Data",
+        antiBan: "Humanization++ · Redução de Risco",
         localExtension: "Extensão Chrome (100% Local)",
         provenLegacy: "Equipa Dev FIFASniping Bot",
       },
@@ -65,7 +65,7 @@ export const ptPtLocale: LocaleDictionary = {
         description:
           "Criado em resposta aos banimentos por automação — vai muito além de temporizadores simples e simula movimentos e cliques reais de rato. Gera curvas matemáticas de Bézier, micro-oscilações aleatórias, pausas naturais de deslocamento no ecrã e coordenadas físicas de clique no DOM.",
         highlights: [
-          "0 Banimentos no Mercado até à Data",
+          "Sem banimentos registados até à data (há risco)",
           "Dinâmica de Rato com Curvas Bézier",
           "Micro-Jitter Aleatório",
           "Injeção DOM 100% Local",
@@ -206,7 +206,7 @@ export const ptPtLocale: LocaleDictionary = {
         features: [
           {
             text: "Tecnologia Anti-Ban Human++",
-            subtext: "0 banimentos registados até à data — camuflagem exclusiva",
+            subtext: "Curvas Bézier e pausas gaussianas para reduzir o risco",
           },
           {
             text: "Acesso VIP ao Discord (Lounge de Membros Pro)",
@@ -350,7 +350,7 @@ export const ptPtLocale: LocaleDictionary = {
         },
         {
           q: "O bot está verdadeiramente protegido contra as vagas de ban da EA?",
-          a: "A segurança é a nossa prioridade primordial. Graças à execução local e ao modo Humanization++ com curvas Bézier genuínas, temos 0 banimentos registados até à data.",
+          a: "Qualquer ferramenta de automação acarreta risco segundo os termos da EA. Com execução local sem partilhar a palavra-passe e Humanization++, reduzimos o risco: sem banimentos reportados até à data, mas sem garantia absoluta.",
         },
         {
           q: "Como posso aceder à versão beta gratuita para o FC 27?",
@@ -414,11 +414,11 @@ export const ptPtLocale: LocaleDictionary = {
       ctaSecondary: "Ver Demonstração",
       stats: {
         speed: "< 20ms Velocidade de Sniping",
-        bans: "0 Banimentos Registados",
-        solver: "SBC Solver com IA num Clique",
+        bans: "Redução de Risco Humanization++",
+        solver: "Atualizações Auto Chrome Web Store",
         sandbox: "100% Local no Navegador",
       },
-      demoTitle: "HUD de Execução em Direto de Sniping e SBC Solver EA FC 27",
+      demoTitle: "HUD em Direto de Sniping e Preços Futbin EA FC 27",
       demoBadge: "VÍDEO DE DEMONSTRAÇÃO",
     },
     featuresHeading: {
@@ -450,28 +450,28 @@ export const ptPtLocale: LocaleDictionary = {
         badge: "Segurança de Topo",
         badgeColor: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
         iconName: "ShieldCheck",
-        tagline: "0 Banimentos no Mercado Registados",
+        tagline: "Ritmo Humano para Reduzir o Risco",
         description:
           "Aplica trajetórias de rato com curvas de Bézier matemáticas autênticas, micro-vibrações aleatórias e atrasos gaussianos (1200ms–2800ms) para que os pedidos sejam indistinguíveis do trading humano.",
         highlights: [
           "Simulação dinâmica de rato Bézier",
           "Intervalos gaussianos aleatórios",
-          "0 banimentos em todas as épocas avaliadas",
+          "Sem relatos até à data (risco existe)",
         ],
       },
       {
         num: "03",
-        title: "SBC Solver com IA num Clique",
-        badge: "Motor de IA num Clique",
+        title: "Chrome Web Store e Atualizações Auto",
+        badge: "Atualizações Automáticas",
         badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
         iconName: "Sparkles",
-        tagline: "Soluções de Química ao Menor Custo em Segundos",
+        tagline: "Instalação num Clique Sem Ficheiros ZIP",
         description:
-          "Calcula matematicamente a combinação de cartas mais barata do teu clube ou do mercado ativo, preenchendo e submetendo o desafio com um único clique.",
+          "Instala-se diretamente a partir da Chrome Web Store. O Chrome entrega automaticamente correções de compatibilidade quando a EA atualiza a Web App do FC 27 e FC 26.",
         highlights: [
-          "Resolve químicas complexas multiliga",
-          "Dá prioridade a cartas intransferíveis do clube",
-          "Compra e inserção automática de cartas",
+          "Listagem oficial na Chrome Web Store",
+          "Atualizações automáticas em segundo plano",
+          "Sem necessidade de carregar ficheiros ZIP",
         ],
       },
       {
@@ -611,15 +611,15 @@ export const ptPtLocale: LocaleDictionary = {
         },
         {
           feature: "Banimentos Registados",
-          elite: "0 Banimentos em todas as épocas avaliadas",
+          elite: "Risco reduzido (sem relatos até à data)",
           cloud: "Ondas frequentes de banimento automático",
           manual: "Zero risco de banimento",
         },
         {
-          feature: "SBC Solver com IA num Clique",
-          elite: "Motor de IA Integrado num Clique",
-          cloud: "Indisponível / Web externa",
-          manual: "20+ minutos de pesquisa manual",
+          feature: "Instalação e Atualizações",
+          elite: "Chrome Web Store (auto-updates)",
+          cloud: "Painel web / scripts manuais",
+          manual: "Apenas browser (sem extensão)",
         },
         {
           feature: "Preços do Futbin em Tempo Real",
@@ -683,7 +683,7 @@ export const ptPtLocale: LocaleDictionary = {
       paragraphs: [
         "Durante as janelas de grande volume de mercado — como o lançamento de conteúdo diário às 19:00h, Marquees e recompensas da Weekend League — milhares de jogadores listam cartas muito abaixo do seu valor real.",
         "Os traders manuais não conseguem atualizar nem clicar com rapidez suficiente para superar os bots. O Elite FUT SNIPER nivela o terreno ao executar compras localmente em menos de 20 milissegundos, garantindo lucros antes de aparecerem noutros ecrãs.",
-        "Juntamente com o nosso SBC Solver com IA num clique e a relistagem automática com os 5% de imposto da EA, multiplicas as tuas moedas sem arriscar as tuas palavras-passe.",
+        "Juntamente com preços Futbin/FUTGG em direto e a relistagem automática com os 5% de imposto da EA, geres o trade sem arriscar as tuas palavras-passe.",
       ],
       ctaPrimary: "Criar Conta de Teste",
       ctaSecondary: "Ler o Guia Completo de Sniping",
@@ -693,7 +693,7 @@ export const ptPtLocale: LocaleDictionary = {
       title: "Tudo o que Precisas de",
       titleHighlight: "Saber",
       subtitle:
-        "Respostas diretas sobre segurança, velocidade, SBC Solver com IA, preços do Futbin e configuração.",
+        "Respostas diretas sobre segurança, velocidade, atualizações Chrome Web Store, preços do Futbin e configuração.",
       items: [
         {
           q: "O que é o FC 27 FUT Snipe Bot e como funciona?",
@@ -701,15 +701,15 @@ export const ptPtLocale: LocaleDictionary = {
         },
         {
           q: "É seguro usar este Autobuyer de FC 27 contra banimentos da EA?",
-          a: "Sim. O Elite FUT SNIPER utiliza o nosso motor exclusivo Humanization++. Simula a interação humana com curvas matemáticas de Bézier, micro-vibrações dinâmicas e pausas gaussianas (1200ms–2800ms). Como funciona 100% localmente, não há rasto em servidores, tendo registado 0 banimentos até à data.",
+          a: "Sim. O Elite FUT SNIPER usa Humanization++: curvas de Bézier, micro-vibrações e pausas gaussianas (1200ms–2800ms) em execução local para reduzir o risco de deteção. Sem banimentos reportados até à data, mas toda a automação envolve risco.",
         },
         {
           q: "Preciso de partilhar a minha palavra-passe da EA ou cookies?",
           a: "Não. Ao contrário dos bots na cloud, que exigem enviar as tuas credenciais para servidores externos, o Elite FUT SNIPER funciona 100% local no teu navegador Google Chrome. As tuas palavras-passe e tokens nunca saem do teu computador.",
         },
         {
-          q: "Como funciona o SBC Solver com IA num clique?",
-          a: "O nosso motor analisa os requisitos dos Desafios de Criação de Plantel diretamente na Web App. Calcula a combinação mais barata com cartas do teu clube ou do mercado e completa o plantel em segundos.",
+          q: "Como se atualiza a extensão quando a EA muda a Web App?",
+          a: "Como é instalada pela Chrome Web Store, o Chrome atualiza o Elite FUT SNIPER automaticamente (atualmente v1.0.23). O foco está em sniping, licitações automáticas, filtros múltiplos, preços Futbin/FUTGG e relistagem com imposto EA de 5%.",
         },
         {
           q: "Como funciona a integração de preços do Futbin em direto?",
@@ -761,7 +761,7 @@ export const ptPtLocale: LocaleDictionary = {
       titleHighlight: "Snipar, Vender e Triunfar",
       titleLine2: "no Mercado de Transferências.",
       directAnswerSnippet:
-        "O Elite FUT SNIPER disponibiliza um conjunto de 11 módulos para negociar no EA FC 27 e FC 26. Estruturado como extensão de Chrome 100% local, reúne sniping abaixo de 20ms, proteção anti-ban Humanization++ com 0 banimentos até à data, acompanhamento de cotações Futbin em tempo real, painel lateral integrado e gestão de vendas multi-filtro — sem recurso a servidores de terceiros ou partilha de dados de acesso.",
+        "O Elite FUT SNIPER disponibiliza um conjunto de módulos para negociar no EA FC 27 e FC 26. Estruturado como extensão de Chrome 100% local, reúne sniping rápido, Humanization++ para reduzir o risco de deteção, cotações Futbin em tempo real, painel lateral integrado e gestão de vendas multi-filtro — sem recurso a servidores de terceiros.",
       ctaPrimary: "Garantir Acesso à Beta Gratuita",
       ctaSecondary: "Ver Demonstração Prática",
       trustHighlights: [
@@ -841,7 +841,7 @@ export const ptPtLocale: LocaleDictionary = {
           "Movimentos de rato calculados por curvas Bézier",
           "Variações subtis nas coordenadas de clique",
           "Cliques genuínos efetuados no DOM",
-          "Zero banimentos assinalados entre todos os utilizadores",
+          "Sem banimentos reportados até à data (há risco)",
         ],
       },
       {
@@ -1053,7 +1053,7 @@ export const ptPtLocale: LocaleDictionary = {
         },
         {
           q: "De que modo o Humanization++ resguarda contra bans no FC 27?",
-          a: "Ao invés de emitir chamadas mecânicas repetidas, o Humanization++ simula a presença física no DOM: curvas de Bézier para o ponteiro, micro-tremores e pausas gaussianas (1200ms–2800ms), garantindo 0 banimentos até hoje.",
+          a: "Ao invés de emitir chamadas mecânicas repetidas, o Humanization++ gera interações naturais no DOM: curvas de Bézier, micro-tremores e pausas gaussianas (1200ms–2800ms) para reduzir o risco de deteção. Sem relatos até à data, mas o risco existe nos termos da EA.",
         },
         {
           q: "Porque é que o processo local se revela mais veloz e seguro que bots de cloud?",

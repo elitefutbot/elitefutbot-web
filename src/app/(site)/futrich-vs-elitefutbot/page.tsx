@@ -4,24 +4,24 @@ import { futRichData } from "@/data/competitors/futrich";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUTRich vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTRich vs Elite FUT SNIPER: 5-Day Trial vs €19.90/yr",
   },
   description:
-    "FUTRich vs Elite FUT SNIPER: compare FUTRich's €14.99 to €79.99 plans and 5-day trial with Elite's €19.90/year Chrome extension.",
+    "FUTRich (5-day trial, fixed-term passes, AI SBC & Gallery solver) vs Elite FUT SNIPER (€19.90/yr flat, FC 27/26 Side Panel sniping, 2-day no-card trial).",
   keywords: [
     "futrich",
-    "futrich review",
     "futrich pricing",
     "futrich free trial",
     "futrich vs elite fut sniper",
-    "fut sniping bot",
-    "ea fc 27 autobuyer",
+    "futrich alternative",
+    "futrich.com review",
+    "futrich ai sbc solver",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futrich-vs-elitefutbot" },
   openGraph: {
-    title: "FUTRich vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTRich vs Elite FUT SNIPER: 5-Day Trial vs €19.90/yr",
     description:
-      "FUTRich vs Elite FUT SNIPER: compare FUTRich's €14.99 to €79.99 plans and 5-day trial with Elite's €19.90/year Chrome extension.",
+      "FUTRich (5-day trial, fixed-term passes, AI SBC & Gallery solver) vs Elite FUT SNIPER (€19.90/yr flat, FC 27/26 Side Panel sniping, 2-day no-card trial).",
     url: "https://www.elitefutbot.com/futrich-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUTRich vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTRich vs Elite FUT SNIPER: 5-Day Trial vs €19.90/yr",
     description:
-      "FUTRich vs Elite FUT SNIPER: compare FUTRich's €14.99 to €79.99 plans and 5-day trial with Elite's €19.90/year Chrome extension.",
+      "FUTRich (5-day trial, fixed-term passes, AI SBC & Gallery solver) vs Elite FUT SNIPER (€19.90/yr flat, FC 27/26 Side Panel sniping, 2-day no-card trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

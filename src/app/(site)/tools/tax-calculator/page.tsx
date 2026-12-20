@@ -22,13 +22,13 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
+    absolute: "EA 5% Tax Calculator (FC 27 & FUT Market) | Elite FUT Bot",
   },
   description:
     "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
   alternates: { canonical: "https://www.elitefutbot.com/tools/tax-calculator" },
   openGraph: {
-    title: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
+    title: "EA 5% Tax Calculator (FC 27 & FUT Market) | Elite FUT Bot",
     description:
       "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
     url: "https://www.elitefutbot.com/tools/tax-calculator",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
+    title: "EA 5% Tax Calculator (FC 27 & FUT Market) | Elite FUT Bot",
     description:
       "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
     images: ["https://www.elitefutbot.com/og-image.png"],
@@ -156,7 +156,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": "https://www.elitefutbot.com/tools/tax-calculator",
       url: "https://www.elitefutbot.com/tools/tax-calculator",
-      name: "EA Tax Calculator (5% FUT & FC 27 Transfer Tax) | Elite FUT Bot",
+      name: "EA 5% Tax Calculator (FC 27 & FUT Market) | Elite FUT Bot",
       description:
         "Free EA tax calculator for FC 27 & FUT. Instantly calculate EA's 5% transfer market tax, net coins received, and break-even sell price for any flip.",
       inLanguage: "en-US",
@@ -742,7 +742,7 @@ export default function TaxCalculatorPage() {
                       icon: MousePointerClick,
                       label: "Act Like Human + Human++ Mode",
                       description:
-                        "Randomised browse pauses, Bézier mouse curves, and natural scroll deceleration make the bot's fingerprint indistinguishable from a real trader.",
+                        "Randomised browse pauses, Bézier mouse curves, and natural scroll deceleration vary timing and movement to reduce detection risk.",
                     },
                     {
                       icon: Clock,
@@ -960,8 +960,7 @@ export default function TaxCalculatorPage() {
                 </Link>
               </div>
               <p className="text-xs text-gray-600">
-                No credit card required · Instant activation · 0 transfer
-                market bans across 14,000+ sessions
+                No credit card required · Chrome Web Store install · Humanization++ pacing (automation carries risk under EA&apos;s terms)
               </p>
             </div>
           </section>

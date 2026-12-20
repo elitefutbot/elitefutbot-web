@@ -22,7 +22,7 @@ export const enLocale: LocaleDictionary = {
       description:
         "Elite FUT Sniper is an EA FC 27 sniping bot, FUT snipe bot & Ultimate Team autobuyer Chrome extension. Install from Chrome Web Store with a 2-day free trial.",
       keywords:
-        "fut sniping bot, fut snipe bot, fifa sniping bot, fifa snipe bot, ea fc 27 fut sniping bot, fc 27 sniping bot, ea fc 27 autobuyer, fc 27 fut snipe bot, fifa 27 autobuyer, chrome extension autobuyer, ai sbc solver, buy players bot fc27",
+        "fut sniping bot, fut snipe bot, fifa sniping bot, fifa snipe bot, ea fc 27 fut sniping bot, fc 27 sniping bot, ea fc 27 autobuyer, fc 27 fut snipe bot, fifa 27 autobuyer, chrome extension autobuyer, buy players bot fc27",
       ogTitle: "EA FC 27 FUT Sniping Bot & Autobuyer | Elite FUT Sniper",
       ogDescription:
         "Elite FUT Sniper is the #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot & Ultimate Team autobuyer (FC 27 compatible). Install from Chrome Web Store with a 2-day free trial.",
@@ -158,7 +158,7 @@ export const enLocale: LocaleDictionary = {
         { feature: "Bézier Curve Mouse Physics", elite: true, typical: false },
         { feature: "Sub-20ms Trigger Latency", elite: true, typical: false },
         { feature: "Live Futbin Price HUD", elite: true, typical: false },
-        { feature: "AI SBC Solver Engine", elite: true, typical: false },
+        { feature: "Live FUTBIN & FUTGG Price Badges", elite: true, typical: false },
         { feature: "Zero Password Sharing (Full Security)", elite: true, typical: false },
         { feature: "Discord High-Margin Trading Filters", elite: true, typical: false },
         { feature: "Low Yearly Price (€19.90/yr, Cancel Anytime)", elite: true, typical: false },
@@ -210,7 +210,7 @@ export const enLocale: LocaleDictionary = {
           },
           { text: "Priority Updates & Early Patch Access" },
           { text: "10M+ Coins Earning Potential" },
-          { text: "AI SBC Solver", isSoon: true },
+          { text: "Chrome Web Store Auto-Updates", isSoon: false },
           { text: "Mobile App Access add-on · +€10/year", isSoon: true },
         ],
         cta: "Get Pro Sniper Access",
@@ -335,8 +335,8 @@ export const enLocale: LocaleDictionary = {
           a: "Yes! Elite FUT SNIPER was engineered for continuous cross-title compatibility across FC 27, FC 26, and FC 25. Our team continually updates search filters and Web App adapters.",
         },
         {
-          q: "How does the EA FC 27 & FC 26 SBC solver work?",
-          a: "Our EA FC 27 & FC 26 SBC solver integration operates inside your browser session to automatically find and purchase the cheapest players for any Squad Building Challenge.",
+          q: "Does Elite FUT SNIPER include live FUTBIN and FUTGG price badges?",
+          a: "Yes. Elite FUT SNIPER overlays live FUTBIN and FUTGG valuations directly on EA FC 27 & FC 26 Web App cards, paired with auto-sniping, auto-bidding, multi-filter search, and 5% tax-aware relisting.",
         },
         {
           q: "Is the bot truly safe from EA ban waves?",
@@ -389,7 +389,7 @@ export const enLocale: LocaleDictionary = {
       description:
         "Use Elite FUT SNIPER on the EA FC 27 Web App to snipe underpriced players, auto-buy and auto-list with smart filters, local Chrome execution and a free trial.",
       keywords:
-        "fc27 autobuyer, ea fc 27 autobuyer, fc 27 fut snipe bot, fc 27 sniping bot, fut 27 autobuyer, ea fc 27 trading bot, 59th minute snipe bot fc 27, fc 27 ai sbc solver",
+        "fc27 autobuyer, ea fc 27 autobuyer, fc 27 fut snipe bot, fc 27 sniping bot, fut 27 autobuyer, ea fc 27 trading bot, 59th minute snipe bot fc 27, chrome web store fut bot",
       ogTitle: "FC 27 FUT Sniping Bot & Autobuyer | Free UT Trading Tips & Guide",
       ogDescription:
         "Use Elite FUT SNIPER on the EA FC 27 Web App to snipe underpriced players, auto-buy and auto-list with smart filters, local Chrome execution and a free trial.",
@@ -399,13 +399,13 @@ export const enLocale: LocaleDictionary = {
       titleLine1: "FC 27 Autobuyer &",
       titleHighlight: "FUT Snipe Bot",
       directAnswerSnippet:
-        "Elite FUT SNIPER is a verified browser-based FC 27 autobuyer and sniping bot operating directly in the EA Sports FC 27 Web App. It executes transfer market searches and purchases in sub-20 milliseconds using local DOM injection, Humanization++ anti-ban heuristics, and an integrated 1-click AI SBC solver — completely eliminating third-party cloud servers and credential sharing.",
+        "Elite FUT SNIPER is a local Chrome extension FC 27 autobuyer and sniping bot operating directly in the EA Sports FC 27 Web App. Installed from the Chrome Web Store, it delivers auto-sniping, auto-bidding, live FUTBIN/FUTGG price badges, 5% tax-aware relisting, and Humanization++ risk-reduction pacing — with zero third-party cloud servers or EA password sharing.",
       ctaPrimary: "Download Free Beta",
       ctaSecondary: "Watch 20ms Live Demo",
       stats: {
         speed: "< 20ms Local Speed",
         bans: "Humanization++ Pacing",
-        solver: "1-Click AI SBC Solver",
+        solver: "Chrome Web Store Auto-Updates",
         sandbox: "100% Local Sandboxed",
       },
       demoTitle: "Live Snipe Bot Interface & Transfer Market HUD",
@@ -416,7 +416,7 @@ export const enLocale: LocaleDictionary = {
       title: "Engineered for Millisecond",
       titleHighlight: "Transfer Supremacy",
       subtitle:
-        "Explore the high-velocity features engineered to out-trade cloud bots and generate millions of coins with zero ban risk.",
+        "Explore the local Chrome extension features built for auto-sniping, auto-bidding, live price badges, and Humanization++ risk-reduction pacing.",
     },
     features: [
       {
@@ -453,18 +453,18 @@ export const enLocale: LocaleDictionary = {
       },
       {
         num: "03",
-        title: "1-Click AI SBC Solver",
-        badge: "Integrated Intelligence",
-        badgeColor: "bg-purple-500/15 text-purple-400 border-purple-500/30",
+        title: "Chrome Web Store & Auto-Updates",
+        badge: "Automatic Updates",
+        badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
         iconName: "Sparkles",
-        tagline: "Cheapest Squad Building Solutions in Seconds",
+        tagline: "1-Click Install With Automatic Patch Delivery",
         description:
-          "Automatically calculates mathematically optimal player combinations from your club inventory and transfer market listings to solve any Squad Building Challenge at the absolute lowest coin cost.",
+          "Installs directly from the Chrome Web Store with no manual ZIP unpacking. Chrome automatically pushes compatibility updates whenever EA updates the FC 27 or FC 26 Web App.",
         highlights: [
-          "Club inventory auto-fill priority",
-          "Cheapest market card procurement",
-          "Complete chem & rating constraint solving",
-          "Single-click solution submission",
+          "Official Chrome Web Store listing",
+          "Automatic background version updates",
+          "Docked Chrome Side Panel HUD",
+          "No developer-mode sideloading required",
         ],
       },
       {
@@ -548,10 +548,10 @@ export const enLocale: LocaleDictionary = {
           manual: "Safe · Logged in locally",
         },
         {
-          feature: "AI SBC Solver",
-          elite: "1-Click automated solver & market auto-buy",
-          cloud: "None or paid third-party add-on",
-          manual: "Manual external search on Futbin (15+ min)",
+          feature: "Install & Updates",
+          elite: "Chrome Web Store (auto-updates)",
+          cloud: "Hosted web app / manual scripts",
+          manual: "Browser only (no extension)",
         },
         {
           feature: "Live FUTBIN & FUTGG HUD Overlay",
@@ -632,8 +632,8 @@ export const enLocale: LocaleDictionary = {
           a: "Yes. Because Elite FUT SNIPER is a Google Chrome extension, it works seamlessly on Windows, macOS, Linux, and ChromeOS devices running Google Chrome, Brave, Edge, or Opera browsers.",
         },
         {
-          q: "How does the integrated 1-click AI SBC solver function?",
-          a: "The AI SBC solver reads your club's current untradeable and tradeable player inventory, compares missing positions with real-time transfer market prices, and calculates the mathematically cheapest combination to complete the challenge requirements.",
+          q: "How does Elite FUT SNIPER stay updated for Web App changes?",
+          a: "Because it installs directly from the Chrome Web Store, Chrome updates Elite FUT SNIPER automatically whenever EA changes the Web App — currently at v1.0.23. Note that it focuses on sniping, auto-bidding, multi-filter search, live FUTBIN/FUTGG price badges, and 5% tax-aware relisting rather than SBC solving.",
         },
       ],
     },
@@ -642,7 +642,7 @@ export const enLocale: LocaleDictionary = {
       title: "Dominate the FC 27 Transfer Market",
       titleHighlight: "Starting Today",
       subtitle:
-        "Join 5,000+ Ultimate Team traders generating millions of coins with sub-20ms local sniping and zero ban risk.",
+        "Test Elite FUT SNIPER free for 2 days with local Chrome Web Store install, docked Side Panel HUD, and Humanization++ risk-reduction pacing.",
       button: "Get Started Free",
       discord: "Join VIP Discord",
       perks: [
@@ -942,15 +942,15 @@ export const enLocale: LocaleDictionary = {
       ],
     },
     roadmap: {
-      badge: "In Active Development // Coming Soon",
-      title: "Coming Soon // AI SBC Solver Module",
+      badge: "v1.0.23 Live // Chrome Web Store",
+      title: "Automatic Chrome Web Store Updates",
       description:
-        "Currently in active development — our upcoming artificial intelligence engine will solve Squad Building Challenges using unassigned players and cards from your club, calculating the mathematically cheapest combination satisfying chemistry and rating requirements.",
-      status: "In Active Development",
-      licenseBadge: "Pro Plan",
-      licenseTitle: "Free Upgrade",
+        "No ZIP downloads or manual reloads. Install directly from the Chrome Web Store to receive Web App compatibility patches, filter improvements, and performance updates automatically.",
+      status: "Live on Chrome Web Store",
+      licenseBadge: "€19.90/yr Pro",
+      licenseTitle: "2-Day Free Trial",
       licenseDesc:
-        "All users with an active license will receive automatic access upon launch.",
+        "Try every shipped feature free for 2 days with no card required before subscribing.",
     },
     faqs: {
       badge: "VERIFIED INFORMATION",

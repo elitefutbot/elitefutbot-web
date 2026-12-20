@@ -4,23 +4,24 @@ import { futMakerData } from "@/data/competitors/futmaker";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT Maker vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTMaker vs Elite FUT SNIPER: 20k Trial vs €19.90/yr",
   },
   description:
-    "FUTmaker vs Elite FUT SNIPER: a Russian-language Windows transfer bot with a coin-based trial compared with Elite's Chrome extension.",
+    "FUTMaker (Windows RUB bot, ~468 RUB base, 20k-coin trial, Telegram & captcha solver) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store, 48h unlimited trial).",
   keywords: [
     "futmaker",
-    "fut maker",
-    "futmaker review",
-    "futmaker.com",
+    "futmaker pricing",
+    "futmaker 20000 coins trial",
     "futmaker vs elite fut sniper",
-    "ea fc 27 transfer bot",
+    "futmaker.com review",
+    "futmaker alternative",
+    "russian fut transfer bot",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futmaker-vs-elitefutbot" },
   openGraph: {
-    title: "FUT Maker vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTMaker vs Elite FUT SNIPER: 20k Trial vs €19.90/yr",
     description:
-      "FUTmaker vs Elite FUT SNIPER: a Russian-language Windows transfer bot with a coin-based trial compared with Elite's Chrome extension.",
+      "FUTMaker (Windows RUB bot, ~468 RUB base, 20k-coin trial, Telegram & captcha solver) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store, 48h unlimited trial).",
     url: "https://www.elitefutbot.com/futmaker-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -28,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT Maker vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTMaker vs Elite FUT SNIPER: 20k Trial vs €19.90/yr",
     description:
-      "FUTmaker vs Elite FUT SNIPER: a Russian-language Windows transfer bot with a coin-based trial compared with Elite's Chrome extension.",
+      "FUTMaker (Windows RUB bot, ~468 RUB base, 20k-coin trial, Telegram & captcha solver) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store, 48h unlimited trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

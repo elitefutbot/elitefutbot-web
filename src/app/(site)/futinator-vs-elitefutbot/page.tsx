@@ -4,24 +4,24 @@ import { futinatorData } from "@/data/competitors/futinator";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Futinator vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Futinator vs Elite FUT SNIPER: €42–€49 Season vs €19.90",
   },
   description:
-    "Futinator vs Elite FUT SNIPER: compare a 54,00 € one-time FC 26 autobuyer with Elite's €19.90/year extension covering FC 27 and FC 26.",
+    "Futinator (€0/€2.79 manual hotkeys, ~€42–€49 Futinator+ autobuyer) vs Elite FUT SNIPER (€19.90/yr full Chrome Web Store sniping, FC 27 & 26, 2-day trial).",
   keywords: [
     "futinator",
+    "futinator plus pricing",
     "futinator review",
-    "futinator price",
-    "futinator.com",
     "futinator vs elite fut sniper",
+    "futinator free vs plus",
+    "futinator.com alternative",
     "futinator fc 27",
-    "ea fc 27 autobuyer",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futinator-vs-elitefutbot" },
   openGraph: {
-    title: "Futinator vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Futinator vs Elite FUT SNIPER: €42–€49 Season vs €19.90",
     description:
-      "Futinator vs Elite FUT SNIPER: compare a 54,00 € one-time FC 26 autobuyer with Elite's €19.90/year extension covering FC 27 and FC 26.",
+      "Futinator (€0/€2.79 manual hotkeys, ~€42–€49 Futinator+ autobuyer) vs Elite FUT SNIPER (€19.90/yr full Chrome Web Store sniping, FC 27 & 26, 2-day trial).",
     url: "https://www.elitefutbot.com/futinator-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Futinator vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Futinator vs Elite FUT SNIPER: €42–€49 Season vs €19.90",
     description:
-      "Futinator vs Elite FUT SNIPER: compare a 54,00 € one-time FC 26 autobuyer with Elite's €19.90/year extension covering FC 27 and FC 26.",
+      "Futinator (€0/€2.79 manual hotkeys, ~€42–€49 Futinator+ autobuyer) vs Elite FUT SNIPER (€19.90/yr full Chrome Web Store sniping, FC 27 & 26, 2-day trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

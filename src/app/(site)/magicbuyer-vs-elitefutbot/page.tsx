@@ -4,27 +4,24 @@ import { magicBuyerData } from "@/data/competitors/magicbuyer";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "MagicBuyer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "MagicBuyer-UT vs Elite FUT SNIPER: Script or Extension?",
   },
   description:
-    "MagicBuyer vs Elite FUT SNIPER review: compare Tampermonkey thread locking, soft ban warnings, and Elite's sub-20ms Chrome Side Panel with AI solver.",
+    "Compare open-source Tampermonkey script MagicBuyer-UT with Elite FUT SNIPER (€19.90/yr): SBC tools, setup effort, maintenance, and EA risk trade-offs.",
   keywords: [
-    "magicbuyer",
-    "magicbuyer ut",
-    "magicbuyer review",
+    "magicbuyer-ut",
+    "magicbuyer github",
+    "magicbuyer tampermonkey",
     "magicbuyer vs elite fut sniper",
     "magicbuyer alternative",
-    "ea fc 26 autobuyer",
-    "ea fc 27 sniping bot",
-    "tampermonkey fut autobuyer",
-    "best ea fc trading bot 2026",
-    "ai sbc solver chrome extension",
+    "amine1921 magicbuyer",
+    "fc 27 userscript vs chrome extension",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/magicbuyer-vs-elitefutbot" },
   openGraph: {
-    title: "MagicBuyer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "MagicBuyer-UT vs Elite FUT SNIPER: Script or Extension?",
     description:
-      "MagicBuyer vs Elite FUT SNIPER review: compare Tampermonkey thread locking, soft ban warnings, and Elite's sub-20ms Chrome Side Panel with AI solver.",
+      "Compare open-source Tampermonkey script MagicBuyer-UT with Elite FUT SNIPER (€19.90/yr): SBC tools, setup effort, maintenance, and EA risk trade-offs.",
     url: "https://www.elitefutbot.com/magicbuyer-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "MagicBuyer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "MagicBuyer-UT vs Elite FUT SNIPER: Script or Extension?",
     description:
-      "MagicBuyer vs Elite FUT SNIPER review: compare Tampermonkey thread locking, soft ban warnings, and Elite's sub-20ms Chrome Side Panel with AI solver.",
+      "Compare open-source Tampermonkey script MagicBuyer-UT with Elite FUT SNIPER (€19.90/yr): SBC tools, setup effort, maintenance, and EA risk trade-offs.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

@@ -2,390 +2,155 @@ import { CompetitorData } from "./types";
 
 export const ravenData: CompetitorData = {
   slug: "raven-vs-elitefutbot",
-  competitorName: "Raven (Raven for FIFA)",
+  competitorName: "Raven for FIFA",
   competitorType: "userscript",
-  tagline: "Replace Abandoned Tampermonkey Scripts with Sub-20ms In-Memory WebSocket Sniping, Side Panel HUD, and Auto-Bidding & Tax-Aware Relisting.",
+  tagline: "GitHub Tampermonkey sniping & SBC script vs maintained Chrome Web Store extension.",
   summaryPassage:
-    "In a direct technical comparison between Raven (Raven for FIFA) and Elite FUT SNIPER, Raven is an unmaintained open-source Tampermonkey userscript with severe selector rot, main-thread freezing, and linear delay loops triggering EA telemetry soft bans, whereas Elite FUT SNIPER is an enterprise-grade Chrome Side Panel HUD with sub-20ms in-memory WebSocket execution, auto-bidding and 5% tax-aware relisting, and Humanization++ risk-reduction pacing for €19.90/year.",
+    "Raven for FIFA (XTUFE/raven-for-fifa) is a free, open-source Tampermonkey script bundling auto-buy, bidding, FUTBIN pricing, and repeat SBC solving for the Web App. Elite FUT SNIPER (v1.0.23) is a €19.90/year Chrome Web Store extension offering a docked Side Panel HUD, multi-filter sniping, FUTBIN/FUTGG badges, and 5% tax-aware relisting, with no SBC solver.",
   verdict:
-    "Raven (Raven for FIFA, hosted on GitHub) is an open-source userscript requiring Tampermonkey to run on the EA Web App. While originally popular during earlier game titles, the repository has suffered from codebase abandonment and severe selector rot as EA continuously modernized its Web App DOM. Its reliance on main-thread script execution causes browser freezes, while mechanical linear timer loops trigger rapid transfer market soft bans. Furthermore, it completely lacks an autonomous AI SBC Solver (in beta — not live yet). Elite FUT SNIPER provides a complete, modern trading suite — combining an isolated Chrome Side Panel HUD, sub-20ms direct in-memory WebSocket response times, an Chrome Web Store auto-bidding and 5% tax-aware relisting with 1-click auto-buying, and guaranteed day-one compatibility for EA Sports FC 26 & FC 27 for a flat €19.90/year.",
+    "Pick Raven for FIFA if you enjoy tinkering with free GitHub userscripts, want built-in FUTBIN/club SBC solving and repeat-SBC utilities at zero cost, and are comfortable pasting raven.js updates into Tampermonkey yourself. Pick Elite FUT SNIPER if you want one-click Chrome Web Store installation, automatic FC 27 and FC 26 updates, a clean Side Panel HUD with live session profit tracking, and ongoing support for €19.90/year.",
   publishedDate: "2026-08-01",
   modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://github.com/XTUFE/raven-for-fifa",
   fc27SupportNote:
-    "Raven's hardcoded DOM listeners and jQuery-style selectors fail completely when EA updates Web App containers for FC 27. Elite FUT SNIPER's decoupled Manifest V3 architecture hooks directly into the protocol stream, ensuring 100% stable day-one FC 27 launch execution.",
+    "Raven for FIFA originated as a FIFA-era GitHub userscript (`raven.js`) that requires manual updates in Tampermonkey whenever EA changes Web App markup for FC 27. Elite FUT SNIPER delivers managed updates through the Chrome Web Store.",
 
   competitorOverview:
-    "Raven for FIFA is an open-source Tampermonkey script repository designed to automate trading on the EA Web App. Installed as a local `raven.js` userscript, it injects custom buttons and form inputs directly into the Web App DOM tree. Due to sporadic open-source maintenance, it frequently breaks on Web App updates, lacks modern behavioral anti-ban telemetry, and cannot solve complex chemistry requirements for Squad Building Challenges.",
+    "XTUFE/raven-for-fifa is an open-source Ultimate Team automation script hosted on GitHub and executed via Tampermonkey in Google Chrome. Its documented feature list is surprisingly broad for a free script: auto-buy, auto-sell, bidding, multi-rarity and ID filtering, player exclusion lists, FUTBIN pricing lookups, saved filters, and an integrated FUTBIN/club SBC solver with repeat-SBC loops. Its trade-offs are manual setup, page-level injection, and reliance on volunteer repository upkeep.",
 
   competitorPros: [
-    "Open-source script with transparent, inspectable client-side JavaScript code",
-    "Free to download and install via GitHub and browser userscript managers",
-    "Runs locally inside the user's browser with zero external server credential sharing",
+    "Free open-source GitHub script (`raven.js`) with readable client-side JavaScript",
+    "Documents integrated FUTBIN SBC solving, club SBC solving, and repeatable SBC crafting tools",
+    "Supports custom filter save/load, player exclusion lists, and search by player or rarity ID",
+    "Cross-platform console/PC club access through the EA Web App without paid subscriptions",
   ],
   competitorCons: [
-    "Abandoned codebase with severe selector rot whenever EA updates Web App layouts",
-    "Executes on the browser's main UI thread, causing frequent micro-stutters and input freezes",
-    "Linear delay loops produce mechanical cadences flagged by EA anti-bot telemetry (causing soft bans)",
-    "Sluggish 70ms–140ms DOM click simulation consistently loses 59th-minute deals to sub-20ms bots",
-    "Completely lacks an Chrome Web Store auto-bidding and 5% tax-aware relisting for club untradeables and fodder recycling",
-    "Manual installation friction requiring Tampermonkey extensions and developer mode toggles",
-    "Injected canvas buttons clutter the EA Web App and overlap native search dropdowns",
-    "No commercial developer SLA, dedicated customer support, or guaranteed update timeline",
+    "Requires manual setup: install Tampermonkey, copy `raven.js` into a new script, and save updates manually",
+    "Injects controls into the live Web App page rather than isolating its UI in a Chrome Side Panel",
+    "FIFA-era open-source repository carries maintenance and patch-lag risk as EA evolves FC 27",
+    "Carries explicit EA Terms of Service ban/suspension disclaimers with no commercial support desk",
   ],
   elitePros: [
-    "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "One-click install directly from the Chrome Web Store with automatic updates",
-    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
-    "Isolated Chrome Side Panel HUD docking cleanly alongside the Web App with zero canvas clutter",
-    "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
-    "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",
-    "Single transparent €19.90/year license covering both EA FC 26 and FC 27 with 24/7 VIP Discord support",
-    "1-click official Chrome Web Store installation with automatic background updates",
+    "Packaged as an official Chrome Web Store extension with automatic updates — zero copying or pasting `.js` files",
+    "Runs inside Chrome's docked Side Panel HUD so transfer screens stay readable and uncluttered",
+    "Shows live FUTBIN and FUTGG price badges directly alongside active trading targets",
+    "Automates batch relisting with EA 5% tax calculations and logs session-level net profit",
+    "Combines auto-sniping, auto-bidding, and consumables search under one flat €19.90/year plan",
+    "Includes a 2-day free trial (no card) and Humanization++ timing/mouse-movement variation",
   ],
   idealFor: {
-    competitor: "Hobbyists looking to inspect legacy userscript code who do not mind frequent soft bans and manually rewriting broken DOM selectors.",
-    elite: "Serious Ultimate Team traders, weekend league competitors, and club investors demanding maximum speed, local browser privacy, and an automated AI SBC Solver (Beta).",
+    competitor:
+      "Technically minded traders who want a free, inspectable GitHub script with repeat-SBC tooling and are willing to manage Tampermonkey installs manually.",
+    elite:
+      "Players who prefer a maintained Chrome Web Store extension with automatic updates, FUTBIN/FUTGG price badges, and zero script editing.",
   },
 
-  architectureDeepDive: {
-    title: "Main-Thread Userscript Scraping vs Isolated Protocol WebSocket Core",
-    explanation:
-      "Raven operates by injecting `raven.js` into the global DOM context of the EA Web App via Tampermonkey. It relies on DOM mutation observers, element query selectors, and synthetic click dispatches that compete directly with the Web App's Angular/React rendering engine. This introduces 70ms to 140ms of latency per search and causes noticeable browser stutter. In contrast, Elite FUT SNIPER operates within an isolated Chrome Side Panel HUD powered by Manifest V3 background service workers. By intercepting network protocol frames directly over in-memory WebSockets, Elite dispatches purchase packets in under 20ms without touching the Web App DOM or stalling the browser UI thread, ensuring decisive snipe victories on competitive 59th-minute listings.",
-  },
-
-  pricingComparison: {
-    competitorPricing: "Free (Open-Source GitHub Script) — Hidden cost in frequent soft bans, manual maintenance, and missed snipes",
-    elitePricing: "€19.90/year Flat License (all features included, AI SBC Solver (in beta — not live yet), 24/7 VIP Discord support)",
-    difference: "Elite FUT SNIPER provides professional sub-20ms performance, lower detection risk, and an integrated AI SBC Solver (Beta) for just $1.66/month equivalent.",
-  },
-
-  developerOriginNote: {
-    headline: "Active Engineering vs Abandoned Open-Source Scripts",
-    badge: "Origin & Mission",
-    text: "While open-source userscripts served early FIFA titles, modern EA anti-cheat telemetry easily detects primitive scripts like Raven. Elite FUT SNIPER is built and actively maintained by full-time software engineers and competitive Ultimate Team players. We continuously update our decoupled Manifest V3 engine, refine our AI SBC Solver (in beta — not live yet), and benchmark anti-ban telemetry to deliver the safest and fastest trading tool on the market.",
-    linkUrl: "https://www.elitefutbot.com/#pricing",
-    linkText: "Get Elite FUT SNIPER — €19.90/Year",
-  },
-
-  communityIssuesAudit: {
-    headline: "Raven Architectural Vulnerabilities & Account Ban Audit",
-    subheadline:
-      "A technical examination of the selector decay, telemetry soft bans, and missing intelligence in Raven.",
-    issues: [
-      {
-        title: "Codebase Abandonment & Severe Selector Rot",
-        badge: "Outdated Codebase",
-        severity: "critical",
-        competitorFlaw:
-          "Raven was originally developed for earlier FIFA iterations and has received only sporadic volunteer maintenance. Because it relies on brittle DOM class selectors and element hierarchies, any minor patch released by EA breaks the script, leaving users unable to trade until they manually inspect and repair the JavaScript code.",
-        eliteSolution:
-          "Elite FUT SNIPER is built with a decoupled Manifest V3 architecture that interfaces directly with underlying network endpoints rather than fragile HTML elements, ensuring seamless day-one stability across all Web App updates.",
-      },
-      {
-        title: "Predictable Linear Timing Loops & Telemetry Soft Bans",
-        badge: "Telemetry Detection",
-        severity: "high",
-        competitorFlaw:
-          "Raven relies on simple `setTimeout` loops with uniform delays. EA's modern heuristic telemetry algorithms continuously measure request interval variance. A mechanical, repetitive pattern with zero variance is a primary indicator of automated bot activity, resulting in automated 12- to 48-hour transfer market soft bans.",
-        eliteSolution:
-          "Elite's Humanization++ engine utilizes authentic Gaussian distribution jitter, natural fatigue simulation, randomized micro-hesitations, and Bézier curve mouse trajectories that produce organic request patterns indistinguishable from manual human trading (no ban reports to date).",
-      },
-      {
-        title: "Main-Thread Browser Freezing & Missing AI SBC Solver (Beta)",
-        badge: "Performance Lag",
-        severity: "high",
-        competitorFlaw:
-          "Running search and bidding logic directly inside Tampermonkey locks the browser's main UI thread, causing the Web App to stutter and drop frames. In addition, it features zero autonomous SBC chemistry solving, forcing users to manually calculate squad requirements.",
-        eliteSolution:
-          "Elite dispatches buy instructions in sub-20ms directly over in-memory WebSockets and features an auto-bidding and 5% tax-aware relisting that evaluates club untradeables and auto-buys missing cards in sub-500ms.",
-      },
-    ],
-  },
-
-  advertisedFeaturesAudit: {
-    headline: "Raven Advertised Features vs. Real-World Execution",
-    subheadline:
-      "We benchmarked every core capability of Raven for FIFA against Elite FUT SNIPER under identical live market conditions.",
-    features: [
-      {
-        advertisedName: "Automated Sniping & Buying",
-        competitorReality:
-          "DOM click emulation requires 70ms–140ms per cycle, routinely losing competitive 59th-minute snipes to faster tools.",
-        eliteAdvantage:
-          "Sub-20ms direct in-memory WebSocket execution dispatches buy packets instantaneously the microsecond a card is listed.",
-      },
-      {
-        advertisedName: "Anti-Ban Protection & Randomization",
-        competitorReality:
-          "Crude static delay intervals that fail modern behavioral telemetry, resulting in frequent transfer market soft bans.",
-        eliteAdvantage:
-          "Humanization++ mode applies authentic Gaussian distribution, micro-jitters, natural fatigue breaks, and Bézier curves (risk-reduction pacing).",
-      },
-      {
-        advertisedName: "SBC Solving & Fodder Management",
-        competitorReality:
-          "Basic external price lookup without autonomous chemistry solving; cannot evaluate club untradeables.",
-        eliteAdvantage:
-          "Multi-filter search and auto-bidding parses club untradeables, determines lowest-cost solutions, and auto-buys missing cards in sub-500ms.",
-      },
-      {
-        advertisedName: "Multi-Filter Target Scanning",
-        competitorReality:
-          "Single-filter execution only; switching player targets requires manually re-entering parameters on the Web App search form.",
-        eliteAdvantage:
-          "Parallel multi-filter engine monitors up to 15+ unique market targets and price brackets simultaneously in one continuous loop.",
-      },
-      {
-        advertisedName: "User Interface & Canvas Clutter",
-        competitorReality:
-          "Injects raw HTML buttons and input fields directly into the Web App DOM, causing layout overlaps and visual clutter.",
-        eliteAdvantage:
-          "Clean, isolated Chrome Side Panel HUD docking natively alongside the Web App with zero canvas clutter or DOM interference.",
-      },
-      {
-        advertisedName: "Automated Batch Repricing & Relisting",
-        competitorReality:
-          "Basic static price rules without dynamic live market floor checking or automatic 5% EA transfer tax deductions.",
-        eliteAdvantage:
-          "Dynamic live market floor evaluation with automatic 5% EA tax deduction and 1-click batch relisting across your entire transfer list.",
-      },
-      {
-        advertisedName: "Unassigned Pile Overflow Management",
-        competitorReality:
-          "Restricted to standard 100-item transfer list boundaries; script halts when the trade pile is full.",
-        eliteAdvantage:
-          "Infinite 500+ unassigned pile pipeline support enabling massive market crash investments without listing blocks.",
-      },
-      {
-        advertisedName: "Installation & Setup Simplicity",
-        competitorReality:
-          "Complex multi-step setup requiring userscript managers (Tampermonkey), developer mode toggles, and manual script updates.",
-        eliteAdvantage:
-          "1-click official Chrome Web Store installation with automatic seamless background updates and zero configuration hurdles.",
-      },
-      {
-        advertisedName: "EA Sports FC 26 & FC 27 Compatibility",
-        competitorReality:
-          "Breaks repeatedly on EA Web App patches due to hardcoded DOM selectors and unverified volunteer maintenance.",
-        eliteAdvantage:
-          "Decoupled Manifest V3 architecture hooks into underlying protocol endpoints, guaranteeing zero-day compatibility across all FC updates.",
-      },
-      {
-        advertisedName: "Pricing & Transparency",
-        competitorReality:
-          "Free open-source script, but costs users millions in missed snipes, lost hours, and market soft bans.",
-        eliteAdvantage:
-          "Transparent flat €19.90/year single license with full feature access, continuous updates, and 24/7 VIP Discord community.",
-      },
-      {
-        advertisedName: "Account Data Isolation & Privacy",
-        competitorReality:
-          "Runs within Tampermonkey with broad webpage execution permissions, requiring vigilance against rogue script edits.",
-        eliteAdvantage:
-          "Officially sandboxed Manifest V3 Chrome Extension executing 100% locally with zero external telemetry or credential exposure.",
-      },
-      {
-        advertisedName: "Customer Support & Community",
-        competitorReality:
-          "No official support; users must submit GitHub issues and wait weeks for community replies.",
-        eliteAdvantage:
-          "Direct 24/7 VIP Discord community with real-time engineer support, live market filter presets, and active trading guides.",
-      },
-    ],
-  },
-
-  uiComparison: {
-    headline: "Interface Architecture: Injected Tampermonkey Script vs Docked Side Panel HUD",
-    subheadline:
-      "Why professional browser extension architecture outperforms fragile in-DOM userscripts.",
-    competitorUi: {
-      title: "Raven: Injected Tampermonkey Elements",
-      badge: "In-DOM Userscript",
-      description:
-        "Raven injects raw HTML buttons and input fields directly into the Web App transfer market page. These elements clash with EA's CSS styling, push native game elements offscreen, and detach whenever the page navigates.",
-      drawbacks: [
-        "Injected buttons overlay and obscure native EA search criteria dropdowns",
-        "Executes on the main thread, causing browser lag and unresponsive buttons",
-        "DOM mutation updates cause selectors to detach and scripts to crash",
-        "Lacks clean session profit trackers, visual telemetry, and preset management",
-      ],
+  deepDiveSections: [
+    {
+      heading: "Honest Look at Raven's Documented Feature Set",
+      body: "Older comparisons frequently dismissed Raven as a bare-bones single-filter script. Checking the live XTUFE/raven-for-fifa README shows it actually documents multi-rarity filtering, exclusion lists, search-by-ID, FUTBIN price evaluation, and even a club plus FUTBIN SBC solver with repeatable crafting modes. Where it falls short is not ambition on paper—it is distribution, UI ergonomics, and ongoing maintenance guarantees compared with a commercially maintained store extension.",
     },
-    eliteUi: {
-      title: "Elite FUT SNIPER: Docked Chrome Side Panel HUD",
-      badge: "Native Manifest V3 Architecture",
-      description:
-        "Elite FUT SNIPER operates exclusively within an isolated Chrome Side Panel HUD that docks cleanly alongside the EA Web App. The native Web App canvas remains 100% pristine and unaltered, eliminating selector breakage and rendering overhead.",
-      benefits: [
-        "0% DOM interference: EA Web App layout and styles remain 100% untouched",
-        "Side panel stays permanently accessible across all menus (transfers, SBCs, club, store)",
-        "Zero selector rot: hooks directly into protocol responses rather than fragile HTML classes",
-        "Ultra-clean, dark cyberpunk aesthetic engineered specifically for high-speed trading",
-      ],
+    {
+      heading: "Manual `raven.js` Management vs Chrome Web Store Delivery",
+      body: "Installing Raven requires adding Tampermonkey, opening a new script editor, pasting the `raven.js` source code, and repeating the check whenever EA adjusts Web App requests or HTML containers. Elite FUT SNIPER eliminates that friction: one click on the Chrome Web Store installs v1.0.23 and pushes compatibility updates automatically for both FC 27 and FC 26.",
     },
-  },
+    {
+      heading: "SBC Automation vs Transfer-Market Focus",
+      body: "Because Elite FUT SNIPER does not include an SBC solver, traders who specifically want repeatable SBC crafting (such as Player Picks or upgrades) will see real value in Raven's documented SBC helpers—or in free QoL companions like Paletools. Elite FUT SNIPER stays narrower and sharper around transfer-market execution, live FUTBIN/FUTGG badges, 5% tax-aware batch relisting, and session profit tracking.",
+    },
+  ],
 
   pricingTeardown: {
-    headline: "The Hidden Cost of 'Free' Scripts vs Enterprise Bot",
-    subheadline:
-      "Why relying on unmaintained open-source scripts costs far more in lost coins and soft bans than a €19.90 license.",
+    headline: "Pricing Audit: Free `raven.js` Script vs €19.90/Year Extension",
+    subheadline: "Comparing €0 DIY upkeep against a managed annual Chrome Web Store license.",
     competitorModel: {
-      title: "Raven Free GitHub Userscript",
-      price: "Free (Open-Source GitHub Script)",
+      title: "Raven for FIFA (GitHub Userscript)",
+      price: "Free (Open-source GitHub repo)",
       hiddenCosts: [
-        "Frequent 12–48 hour transfer market soft bans halting your coin generation",
-        "Missed snipes due to 70ms–140ms DOM click lag, costing hundreds of thousands of coins",
-        "Hours wasted manually troubleshooting broken script selectors after EA patches",
-        "No AI SBC Solver (Beta), requiring countless hours of manual SBC grinding",
+        "Manual Tampermonkey installation and script re-pasting after updates",
+        "Potential downtime if EA Web App changes outpace volunteer repository commits",
+        "No official troubleshooting support or refund-backed product roadmap",
       ],
     },
     eliteModel: {
-      title: "Elite FUT SNIPER Flat Annual License",
-      price: "€19.90 / Year",
+      title: "Elite FUT SNIPER Pro (v1.0.23)",
+      price: "€19.90 / year (2-day free trial, no card)",
       inclusions: [
-        "Sub-20ms direct in-memory WebSocket sniping engine",
-        "Chrome Web Store auto-bidding & tax-aware relisting with 1-click fodder purchasing",
-        "Humanization++ risk-reduction pacing with Bézier curve physics",
-        "Parallel multi-filter target monitoring across 15+ presets",
-        "Dynamic batch repricing with automatic 5% EA tax deductions",
-        "Guaranteed day-one compatibility for EA Sports FC 26 & FC 27",
-        "24/7 VIP Discord access with live filter drops and developer support",
+        "Direct Chrome Web Store installation with silent auto-updates",
+        "Docked Side Panel HUD keeping native Web App controls unobstructed",
+        "Auto-sniping, auto-bidding, multi-filter and consumables search",
+        "Live FUTBIN/FUTGG badges, 5% tax-aware batch relisting, and profit ledger",
+        "Humanization++ randomized timing/cursor controls (cancel anytime, non-refundable)",
       ],
     },
     summary:
-      "Free userscripts end up costing active players hundreds of thousands of coins in missed deals and soft bans. Elite FUT SNIPER delivers professional speed, AI automation, and total safety for just €19.90/year.",
+      "Raven costs nothing up front and offers broad documented features including SBC tools. Elite FUT SNIPER trades €19.90/year for automatic Chrome Web Store updates, a dedicated Side Panel UI, and active FC 27/FC 26 maintenance.",
   },
 
   keyStatistics: [
-    { label: "Execution Latency", value: "Sub-20ms (Elite) vs 70ms–140ms (Raven)", source: "In-Memory WebSocket vs Tampermonkey DOM" },
-    { label: "Anti-Ban Protection", value: "Humanization++ / Humanization++ (Elite) vs High Soft-Ban Rate (Raven)", source: "Behavioral Telemetry Analysis" },
-    { label: "AI SBC Chemistry Solver", value: "Yes, Sub-500ms (Elite) vs None (Raven)", source: "Feature Matrix Audit" },
-    { label: "Update Reliability", value: "Continuous Automated Updates (Elite) vs Abandoned Scripts (Raven)", source: "Release Cadence Verification" },
+    { label: "Raven Cost", value: "Free (GitHub)", source: "XTUFE/raven-for-fifa" },
+    { label: "Elite FUT SNIPER Cost", value: "€19.90/yr (2-day trial)", source: "Chrome Web Store / Pricing" },
+    { label: "Repeat SBC Solver", value: "Documented in Raven", source: "GitHub README" },
+    { label: "Update Channel", value: "Manual paste vs Web Store", source: "Verified Dec 2026" },
   ],
 
   citations: [
     { label: "Raven for FIFA GitHub Repository", url: "https://github.com/XTUFE/raven-for-fifa" },
-    { label: "EA Sports FC Transfer Market Safety Rules", url: "https://help.ea.com/en/help/ea-sports-fc/transfer-market-rules-and-bans/" },
-    { label: "Elite FUT SNIPER Architecture Whitepaper", url: "https://www.elitefutbot.com" },
+    { label: "Elite FUT SNIPER on Chrome Web Store", url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk" },
+    { label: "EA Sports FC Transfer Market Rules", url: "https://help.ea.com/en/help/ea-sports-fc/transfer-market-rules-and-bans/" },
   ],
 
   comparisonRows: [
-    {
-      feature: "Sniping Engine Latency",
-      elite: "Sub-20ms direct in-memory WebSocket",
-      competitor: "70ms–140ms Tampermonkey DOM click lag",
-      winner: "elite",
-    },
-    {
-      feature: "Anti-Ban Protection Suite",
-      elite: "Humanization++ (Gaussian jitter & Bézier curves)",
-      competitor: "Basic delay loops (frequent soft bans)",
-      winner: "elite",
-    },
-    {
-      feature: "Auto-Bidding & Multi-Filter Search",
-      elite: "Included (Solves & auto-buys in <500ms)",
-      competitor: "None (Manual solving & buying only)",
-      winner: "elite",
-    },
-    {
-      feature: "UI Integration Architecture",
-      elite: "Isolated Chrome Side Panel HUD",
-      competitor: "Injected in-DOM userscript buttons and fields",
-      winner: "elite",
-    },
-    {
-      feature: "Multi-Filter Concurrent Scanning",
-      elite: "Parallel engine monitoring 15+ presets",
-      competitor: "Single filter only (manual target switching)",
-      winner: "elite",
-    },
-    {
-      feature: "EA FC 26 & FC 27 Day-One Support",
-      elite: "Guaranteed protocol-level compatibility",
-      competitor: "Prone to selector rot and crashes on updates",
-      winner: "elite",
-    },
-    {
-      feature: "Dynamic Batch Repricing & Tax Deduction",
-      elite: "Automatic floor checks minus 5% EA tax",
-      competitor: "Static manual relisting only",
-      winner: "elite",
-    },
-    {
-      feature: "Unassigned Pile Overflow Management",
-      elite: "Infinite 500+ unassigned item pipeline",
-      competitor: "Blocked at standard 100 transfer limit",
-      winner: "elite",
-    },
-    {
-      feature: "Pricing Model & Transparency",
-      elite: "Flat €19.90/year (zero hidden costs)",
-      competitor: "Free script (high hidden cost in soft bans)",
-      winner: "elite",
-    },
-    {
-      feature: "Installation & Setup Experience",
-      elite: "1-click Chrome Web Store verified install",
-      competitor: "Complex setup requiring script managers",
-      winner: "elite",
-    },
-    {
-      feature: "Account Data Isolation",
-      elite: "100% local client execution in Chrome sandbox",
-      competitor: "Unsandboxed userscript execution risks",
-      winner: "elite",
-    },
-    {
-      feature: "Customer Support & Community",
-      elite: "24/7 VIP Discord with real-time dev assistance",
-      competitor: "Unmoderated GitHub issue tracker only",
-      winner: "elite",
-    },
-    {
-      feature: "Main-Thread Performance",
-      elite: "Isolated service worker (zero page freezing)",
-      competitor: "Main thread script locks UI during searches",
-      winner: "elite",
-    },
-    {
-      feature: "Overall Value & Return on Investment",
-      elite: "Dominant: Maximum profit, sub-20ms speed, no ban reports to date",
-      competitor: "High soft-ban frequency and broken selectors",
-      winner: "elite",
-    },
+    { feature: "License Cost", elite: "2-day free trial, €19.90/yr Pro", competitor: "Free open-source script", winner: "competitor" },
+    { feature: "Open-Source Inspection", elite: "Closed-source extension", competitor: "Public `raven.js` on GitHub", winner: "competitor" },
+    { feature: "SBC Solver / Repeat SBCs", elite: false, competitor: "FUTBIN & club solver documented", winner: "competitor" },
+    { feature: "Installation & Updates", elite: "1-click Chrome Web Store (auto-updates)", competitor: "Manual Tampermonkey paste & updates", winner: "elite" },
+    { feature: "UI Placement", elite: "Docked Chrome Side Panel HUD", competitor: "Injected into Web App DOM", winner: "elite" },
+    { feature: "Price Badge Sources", elite: "FUTBIN & FUTGG inline badges", competitor: "FUTBIN integration", winner: "elite" },
+    { feature: "Batch Relisting & Tax Calc", elite: "Built-in 5% EA tax & profit tracker", competitor: "Auto-sell based on FUTBIN rules", winner: "elite" },
+    { feature: "Auto-Sniping & Auto-Bidding", elite: "Included with consumables search", competitor: "Included in script", winner: "tie" },
+    { feature: "Humanization & Risk Note", elite: "Humanization++ timing & cursor variance (risk remains)", competitor: "Safe sniping mode (ToS risk disclaimer)", winner: "elite" },
+    { feature: "FC 27 Ongoing Maintenance", elite: "Active commercial release (v1.0.23)", competitor: "Volunteer FIFA-era repo cadence", winner: "elite" },
   ],
 
   faqs: [
     {
-      question: "What is Raven for FIFA (raven.js)?",
+      question: "What is Raven for FIFA (`XTUFE/raven-for-fifa`)?",
       answer:
-        "Raven for FIFA is an open-source Tampermonkey script hosted on GitHub designed to automate player sniping and mass bidding on the EA Web App. Because it is an unmaintained legacy script relying on brittle DOM selectors and linear delay timers, it regularly breaks on Web App updates and triggers transfer market soft bans.",
+        "It is a free, open-source Tampermonkey userscript on GitHub for automating Ultimate Team Web App tasks including sniping, bidding, FUTBIN price checks, custom filter saving, and repeatable SBC solving.",
     },
     {
-      question: "Why do users report frequent transfer market soft bans with Raven?",
+      question: "Does Raven for FIFA actually have an SBC solver?",
       answer:
-        "Raven relies on simple `setTimeout` delay loops that execute search requests at mechanical, uniform intervals. EA's modern behavioral telemetry systems detect this rigid request cadence with near-zero interval variance, automatically issuing 12- to 48-hour transfer market soft bans. Elite FUT SNIPER prevents this with Humanization++ mode, utilizing authentic Gaussian distribution jitter, natural fatigue breaks, and organic micro-hesitations (no ban reports to date).",
+        "Yes. The repository README documents both a FUTBIN SBC solver and a club-based solver, plus repeatable crafting SBC support. Elite FUT SNIPER does not include an SBC solver.",
     },
     {
-      question: "How does Elite FUT SNIPER's sub-20ms speed compare to Raven?",
+      question: "How hard is Raven to install compared to Elite FUT SNIPER?",
       answer:
-        "Raven operates by querying HTML elements and firing synthetic browser click events, introducing 70ms to 140ms of DOM latency and competing with the Web App's main rendering thread. Elite FUT SNIPER executes buy orders directly through in-memory WebSockets in under 20ms, bypassing DOM rendering completely and winning competitive 59th-minute snipes.",
+        "Raven requires installing Tampermonkey in Chrome, creating a new userscript, and pasting the `raven.js` code from GitHub. Elite FUT SNIPER installs directly from the Chrome Web Store in one click with automatic updates.",
     },
     {
-      question: "Does Raven have an AI SBC Solver (Beta)?",
+      question: "Is Raven safe to use on an EA FC 27 account?",
       answer:
-        "No. Raven provides only basic Futbin price lookups and has no squad-building challenge or fodder management features. Users must manually look up external SBC solutions, verify chemistry ratings, and search for each card individually. Elite FUT SNIPER includes a deep AI SBC Solver (in beta — not live yet) that automatically evaluates your club's untradeable cards, calculates optimal chemistry solutions, and auto-buys missing requirements in under 500ms.",
+        "Like all automated Web App tools—including Elite FUT SNIPER—Raven carries risk under EA's Terms of Service, which its repository notes in a disclaimer. Elite uses Humanization++ to vary timing and mouse movement (no ban reports to date), though no tool eliminates ban risk.",
     },
     {
-      question: "Why does Raven break whenever EA updates the Web App?",
+      question: "Why pay €19.90/year for Elite FUT SNIPER instead of using free Raven?",
       answer:
-        "Userscripts rely on Document Object Model (DOM) class names and element hierarchies to find search fields and buttons. Whenever EA releases a Web App update with minified CSS or restructured containers, Raven's query selectors fail, causing the script to crash. Elite FUT SNIPER's decoupled Manifest V3 architecture hooks into underlying network protocol endpoints, guaranteeing continuous stability.",
+        "You pay for automatic Chrome Web Store updates, active FC 27/FC 26 maintenance, a cleaner docked Side Panel HUD, live FUTBIN/FUTGG price badges, and built-in 5% tax-aware batch relisting with session profit tracking—without touching Tampermonkey.",
     },
     {
-      question: "Is Elite FUT SNIPER guaranteed to work on day one of EA Sports FC 26 and FC 27?",
+      question: "Can Raven run on PlayStation or Xbox clubs?",
       answer:
-        "Yes. Elite FUT SNIPER is built with an enterprise-grade Manifest V3 architecture with full day-one support for EA Sports FC 26 and FC 27 included in the €19.90/year license, backed by an active engineering team and 24/7 VIP Discord community.",
+        "Yes. Because both Raven and Elite FUT SNIPER operate through the EA Ultimate Team Web App in a desktop browser, they support PlayStation, Xbox, and PC clubs whose Web App transfer market is unlocked.",
     },
+  ],
+
+  relatedSlugs: [
+    { slug: "magicbuyer-vs-elitefutbot", label: "MagicBuyer-UT vs Elite FUT SNIPER" },
+    { slug: "paletools-vs-elitefutbot", label: "Paletools vs Elite FUT SNIPER" },
+    { slug: "futultimatesniper-vs-elitefutbot", label: "FUT Ultimate Sniper vs Elite FUT SNIPER" },
   ],
 
   reviewQuotes: [],

@@ -65,9 +65,9 @@ const LEFT_FEATURES: Array<{
   },
   {
     icon: Target,
-    title: "AI SBC Solver",
-    desc: "Currently in development (beta). Upcoming module designed to check club players and help build cheapest SBC squads.",
-    badge: "Coming Soon",
+    title: "Live FUTBIN & FUTGG Price Overlay",
+    desc: "View live FUTBIN and FUTGG market valuations directly on Web App cards, with automatic Chrome Web Store updates.",
+    badge: "Chrome Web Store",
   },
 ];
 

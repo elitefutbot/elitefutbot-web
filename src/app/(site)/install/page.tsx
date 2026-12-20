@@ -18,7 +18,7 @@ export const metadata: Metadata = {
       "How to Install FC 27 Sniping Bot & Autobuyer | Elite FUT Bot",
   },
   description:
-    "Official setup guide for Elite FUT Bot Chrome extension on EA FC 27 & FC 26 Web App. Add it from the Chrome Web Store, pin it, and set up your first snipe in 2 minutes.",
+    "Install Elite FUT Bot from the Chrome Web Store for EA FC 27 & FC 26 Web App. Pin the Side Panel HUD and configure your first snipe in about 2 minutes.",
   keywords: [
     "how to install fc 27 autobuyer",
     "fc 27 sniping bot installation",
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title:
       "How to Install FC 27 Sniping Bot & Autobuyer | Elite FUT Bot",
     description:
-      "Official setup guide for Elite FUT Bot Chrome extension on EA FC 27 & FC 26 Web App. Add it from the Chrome Web Store, pin it, and set up your first snipe in 2 minutes.",
+      "Install Elite FUT Bot from the Chrome Web Store for EA FC 27 & FC 26 Web App. Pin the Side Panel HUD and configure your first snipe in about 2 minutes.",
     type: "article",
     url: "https://www.elitefutbot.com/install",
     images: [
@@ -176,11 +176,14 @@ export default function InstallPage() {
     name: "Elite FUT SNIPER Extension",
     applicationCategory: "BrowserExtension",
     operatingSystem: "Windows, macOS, Linux, ChromeOS",
+    softwareVersion: "1.0.23",
+    downloadUrl: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk",
+    installUrl: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk",
     offers: {
       "@type": "Offer",
       price: "0",
-      priceCurrency: "USD",
-      description: "2-Day Free Trial",
+      priceCurrency: "EUR",
+      description: "2-Day Free Trial (then €19.90/yr Pro)",
     },
   };
 

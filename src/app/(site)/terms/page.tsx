@@ -3,11 +3,11 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "Read the Terms of Service for Elite FUT SNIPER. Understand user agreements, Stripe billing terms, our strict no-refund SaaS policy, and 2-day free trial conditions.",
+  description: "Read Elite FUT SNIPER's Terms of Service: user agreements, Stripe billing, no-refund SaaS policy, account risk notice, and 2-day free trial terms.",
   alternates: { canonical: "https://www.elitefutbot.com/terms" },
   openGraph: {
     title: "Terms of Service | Elite FUT SNIPER",
-    description: "Read the Terms of Service for Elite FUT SNIPER. Understand user agreements, Stripe billing terms, our strict no-refund SaaS policy, and 2-day free trial conditions.",
+    description: "Read Elite FUT SNIPER's Terms of Service: user agreements, Stripe billing, no-refund SaaS policy, account risk notice, and 2-day free trial terms.",
     url: "https://www.elitefutbot.com/terms",
     siteName: "Elite FUT SNIPER",
     type: "website",

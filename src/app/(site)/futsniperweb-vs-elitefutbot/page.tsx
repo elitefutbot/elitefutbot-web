@@ -4,23 +4,24 @@ import { futSniperWebData } from "@/data/competitors/futsniperweb";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT Sniper Web vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FutSniperWeb vs Elite FUT SNIPER: Brazil Bot Breakdown",
   },
   description:
-    "FutSniperWeb vs Elite FUT SNIPER: compare a 3-day trial, cloud dashboard and Auto DME with Elite's €19.90/year extension and auto bidder.",
+    "Compare Brazilian extension FutSniperWeb (3-day trial, Auto DME, Mercado Pago plans) with Elite FUT SNIPER (€19.90/yr, Chrome Web Store, Side Panel HUD).",
   keywords: [
     "futsniperweb",
-    "fut sniper web",
-    "futsniperweb review",
     "futsniperweb.com.br",
     "futsniperweb vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "futsniperweb preco",
+    "futsniperweb auto dme",
+    "futsniperweb alternative",
+    "brazilian fc 27 sniping bot",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futsniperweb-vs-elitefutbot" },
   openGraph: {
-    title: "FUT Sniper Web vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FutSniperWeb vs Elite FUT SNIPER: Brazil Bot Breakdown",
     description:
-      "FutSniperWeb vs Elite FUT SNIPER: compare a 3-day trial, cloud dashboard and Auto DME with Elite's €19.90/year extension and auto bidder.",
+      "Compare Brazilian extension FutSniperWeb (3-day trial, Auto DME, Mercado Pago plans) with Elite FUT SNIPER (€19.90/yr, Chrome Web Store, Side Panel HUD).",
     url: "https://www.elitefutbot.com/futsniperweb-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -28,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT Sniper Web vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FutSniperWeb vs Elite FUT SNIPER: Brazil Bot Breakdown",
     description:
-      "FutSniperWeb vs Elite FUT SNIPER: compare a 3-day trial, cloud dashboard and Auto DME with Elite's €19.90/year extension and auto bidder.",
+      "Compare Brazilian extension FutSniperWeb (3-day trial, Auto DME, Mercado Pago plans) with Elite FUT SNIPER (€19.90/yr, Chrome Web Store, Side Panel HUD).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

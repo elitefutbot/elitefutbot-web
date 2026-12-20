@@ -20,12 +20,12 @@ export const arLocale: LocaleDictionary = {
     meta: {
       title: "بوت سنايب EA FC 27 FUT وأوتوبايير | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper هو بوت سنايب وأوتوبايير EA FC 27 FUT لتطبيق الويب. متاح مباشرة على Chrome Web Store مع تجربة مجانية لمدة يومين.",
+        "Elite FUT Sniper هو بوت سنايب وأوتوبايير EA FC 27 و FC 26 محلي على Chrome Web Store مع تجربة مجانية لمدة يومين دون مشاركة كلمة مرور EA.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, بوت سنايب fc 27, اوتوبايير فيفا 27, تجارة كوينز fc 27, بوت شراء لاعبين تلقائي, روبوت سوق الانتقالات التيميت تيم, حل تحديات sbc, سكريبت سنايب فيفا, برنامج تجميع كوينز fc27",
       ogTitle: "بوت سنايب EA FC 27 FUT وأوتوبايير | Elite FUT Sniper",
       ogDescription:
-        "Elite FUT Sniper هو #1 بوت سنايب EA FC 27 FUT Sniping Bot و FUT FIFA Snipe Bot وأوتوبايير ألتيميت تيم (متوافق مع FC 27). 0 حظر في سوق الانتقالات وتجربة مجانية.",
+        "Elite FUT Sniper هو بوت سنايب وأوتوبايير EA FC 27 و FC 26 محلي على Chrome Web Store. تجربة مجانية لمدة يومين دون مشاركة كلمة مرور EA أو بطاقة دفع.",
     },
     creatorBadge: {
       originalCreator: "المطوّر الأصلي",
@@ -222,7 +222,7 @@ export const arLocale: LocaleDictionary = {
           },
           { text: "تحديثات ذات أولوية ووصول سريع للتصحيحات" },
           { text: "إمكانية ربح تتجاوز 10M عملة" },
-          { text: "SBC Solver بالذكاء الاصطناعي", isSoon: true },
+          { text: "تحديثات تلقائية عبر Chrome Web Store", isSoon: false },
           { text: "Complemento Acceso App Móvil · +€10/año", isSoon: true },
         ],
         cta: "احصل على وصول Pro Sniper",
@@ -347,8 +347,8 @@ export const arLocale: LocaleDictionary = {
           a: "نعم! صُمم Elite FUT SNIPER للتوافق الكامل بين الإصدارات في FC 27 و FC 26 و FC 25. يحدّث فريقنا باستمرار فلاتر البحث ومحولات الويب آب لتبقى ميزات الأوتوبايير لـ FC 27 و FC 26 تعمل مع كل تحديث للعبة.",
         },
         {
-          q: "كيف يعمل SBC Solver في EA FC 27 و FC 26؟",
-          a: "يعمل تكامل SBC Solver الخاص بنا لـ EA FC 27 و FC 26 مباشرة داخل جلسة متصفحك للعثور تلقائياً على أرخص اللاعبين المطلوبين لأي تحدي بناء تشكيلة وشرائهم، موفراً عليك ساعات من البحث اليدوي.",
+          q: "هل يعرض Elite FUT SNIPER أسعار Futbin وFUTGG المباشرة؟",
+          a: "نعم. يعرض Elite FUT SNIPER أسعار Futbin وFUTGG المباشرة فوق كروت اللاعبين داخل تطبيق ويب EA FC 27 وFC 26، مع السنايب والمزايدة التلقائية والفلاتر المتعددة وإعادة العرض مع ضريبة EA بنسبة 5%.",
         },
         {
           q: "هل هو آمن فعلاً ضد الحظر؟",
@@ -397,7 +397,7 @@ export const arLocale: LocaleDictionary = {
   },
   snipeBot: {
     meta: {
-      title: "بوت سنايب وشراء تلقائي FC 27 FUT | نصائح ودليل التجارة المجاني UT",
+      title: "أوتوبايير ويب آب EA FC 27: الدليل والإعداد | Elite FUT",
       description:
         "استخدم Elite FUT SNIPER على تطبيق ويب EA FC 27 لصيد اللاعبين بأقل من سعرهم والشراء والبيع التلقائي بفلاتر ذكية وتشغيل محلي على كروم مع تجربة مجانية.",
       keywords:
@@ -417,10 +417,10 @@ export const arLocale: LocaleDictionary = {
       stats: {
         speed: "< 20ms سرعة السنايب",
         bans: "0 حالات حظر مسجلة",
-        solver: "SBC Solver بالذكاء الاصطناعي بنقرة واحدة",
+        solver: "تحديثات تلقائية Chrome Web Store",
         sandbox: "محلي 100% داخل المتصفح",
       },
-      demoTitle: "واجهة HUD مباشرة لسنايب وSBC Solver في EA FC 27",
+      demoTitle: "واجهة HUD مباشرة لسنايب وأسعار Futbin في EA FC 27",
       demoBadge: "فيديو تجريبي",
     },
     featuresHeading: {
@@ -463,17 +463,17 @@ export const arLocale: LocaleDictionary = {
       },
       {
         num: "03",
-        title: "SBC Solver بالذكاء الاصطناعي بنقرة واحدة",
-        badge: "محرك ذكاء اصطناعي بنقرة واحدة",
+        title: "Chrome Web Store وتحديثات تلقائية",
+        badge: "تحديثات تلقائية",
         badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
         iconName: "Sparkles",
-        tagline: "حلول تناغم بأقل تكلفة في ثوانٍ",
+        tagline: "تثبيت بنقرة واحدة دون ملفات ZIP",
         description:
-          "يحسب رياضياً أرخص تركيبة كروت من ناديك أو من السوق النشط، ويملأ التحدي ويرسله بنقرة واحدة.",
+          "يتثبت مباشرة من Chrome Web Store. يرسل كروم تحديثات التوافق تلقائياً كلما حدّثت EA تطبيق ويب FC 27 وFC 26.",
         highlights: [
-          "يحل تناغمات معقدة متعددة الدوريات",
-          "يعطي الأولوية لكروت النادي غير القابلة للتداول",
-          "شراء وإدراج تلقائي للكروت",
+          "إدراج رسمي على Chrome Web Store",
+          "تحديثات تلقائية في الخلفية",
+          "دون الحاجة إلى ملفات ZIP يدوية",
         ],
       },
       {
@@ -618,10 +618,10 @@ export const arLocale: LocaleDictionary = {
           manual: "لا خطر حظر",
         },
         {
-          feature: "SBC Solver بالذكاء الاصطناعي بنقرة واحدة",
-          elite: "محرك ذكاء اصطناعي مدمج بنقرة واحدة",
-          cloud: "غير متاح / موقع خارجي",
-          manual: "أكثر من 20 دقيقة بحث يدوي",
+          feature: "التثبيت والتحديثات",
+          elite: "Chrome Web Store (تحديثات تلقائية)",
+          cloud: "لوحة ويب / سكربتات يدوية",
+          manual: "المتصفح فقط (بدون إضافة)",
         },
         {
           feature: "أسعار Futbin في الوقت الفعلي",
@@ -685,7 +685,7 @@ export const arLocale: LocaleDictionary = {
       paragraphs: [
         "خلال نوافذ ارتفاع حجم السوق — مثل إطلاق المحتوى اليومي عند الساعة 19:00 وكروت Marquee ومكافآت Weekend League — يعرض آلاف اللاعبين كروتاً بأقل بكثير من قيمتها الحقيقية.",
         "لا يستطيع المتداولون اليدويون التحديث والنقر بسرعة كافية لمجاراة البوتات. يعادل Elite FUT SNIPER الكفة بتنفيذ عمليات الشراء محلياً في أقل من 20 مللي ثانية، ويؤمّن الأرباح قبل أن تظهر على الشاشات الأخرى.",
-        "وبالتزامن مع SBC Solver بالذكاء الاصطناعي بنقرة واحدة وإعادة العرض التلقائية مع ضريبة EA البالغة 5%، تضاعف عملاتك دون المخاطرة بكلمات مرورك.",
+        "وبالتزامن مع أسعار Futbin/FUTGG المباشرة وإعادة العرض التلقائية مع ضريبة EA البالغة 5%، تتداول دون المخاطرة بكلمات مرورك.",
       ],
       ctaPrimary: "أنشئ حساب تجربة",
       ctaSecondary: "اقرأ الدليل الكامل للسنايب",
@@ -695,7 +695,7 @@ export const arLocale: LocaleDictionary = {
       title: "كل ما تحتاج",
       titleHighlight: "إلى معرفته",
       subtitle:
-        "إجابات مباشرة حول الأمان والسرعة وSBC Solver بالذكاء الاصطناعي وأسعار Futbin والإعداد.",
+        "إجابات مباشرة حول الأمان والسرعة وتحديثات Chrome Web Store وأسعار Futbin والإعداد.",
       items: [
         {
           q: "ما هو FC 27 FUT Snipe Bot وكيف يعمل؟",
@@ -710,8 +710,8 @@ export const arLocale: LocaleDictionary = {
           a: "لا. على عكس البوتات السحابية التي تتطلب رفع بيانات دخولك إلى سيرفرات خارجية، يعمل Elite FUT SNIPER محلياً 100% في متصفح Google Chrome الخاص بك. كلمات مرورك والتوكنات لا تغادر جهازك أبداً.",
         },
         {
-          q: "كيف يعمل SBC Solver بالذكاء الاصطناعي بنقرة واحدة؟",
-          a: "يحلل محركنا متطلبات تحديات بناء التشكيلة مباشرة داخل الويب آب. يحسب أرخص تركيبة باستخدام كروت ناديك أو السوق ويكمل التشكيلة في ثوانٍ.",
+          q: "كيف تتحدث الإضافة عند تغيير تطبيق الويب من EA؟",
+          a: "لأن الإضافة تُثبّت مباشرة من Chrome Web Store، يقوم كروم بتحديث Elite FUT SNIPER تلقائياً (حالياً v1.0.23). تركز الإضافة على السنايب والمزايدة التلقائية والفلاتر المتعددة وأسعار Futbin/FUTGG وإعادة العرض بضريبة 5%.",
         },
         {
           q: "كيف يعمل تكامل أسعار Futbin المباشرة؟",
@@ -748,7 +748,7 @@ export const arLocale: LocaleDictionary = {
   },
   featuresPage: {
     meta: {
-      title: "مميزات بوت السنايب والشراء التلقائي المجانية FC 27 | Elite FUT Bot",
+      title: "مميزات بوت السنايب والأوتوبايير FC 27 | Elite FUT Bot",
       description:
         "اكتشف مميزات Elite FUT Bot للعبة EA FC 27: سنايب تلقائي، شراء وعرض تلقائي، فلاتر ذكية، أسعار فتبن، فلاتر تجارة مجانية وتجربة مجانية لمدة يومين.",
       keywords:
@@ -967,7 +967,7 @@ export const arLocale: LocaleDictionary = {
       jitterDesc:
         "ارتعاشات دقيقة بمستوى ما دون البكسل وتوقيتات نقر متغيرة في كل الأزرار.",
       safetyRecordLabel: "سجل الأمان",
-      bansCount: "0 حظر",
+      bansCount: "محلي",
       verifiedBadge: "سجل نظيف موثّق",
       testSessionDesc:
         "تم التحقق منه عبر أكثر من 14,000 جلسة مستخدم في FC 26 و FC 27.",
@@ -1092,15 +1092,15 @@ export const arLocale: LocaleDictionary = {
       ],
     },
     roadmap: {
-      badge: "قيد التطوير // قريباً",
-      title: "قريباً // وحدة SBC Solver بالذكاء الاصطناعي",
+      badge: "v1.0.23 متاح // Chrome Web Store",
+      title: "تحديثات تلقائية عبر Chrome Web Store",
       description:
-        "قيد التطوير النشط حالياً — سيحل محرك الذكاء الاصطناعي القادم تحديات بناء التشكيلة باستخدام اللاعبين غير المعيّنين وكروت ناديك، ويحسب رياضياً أرخص تركيبة تحقق متطلبات التقييم والتناغم.",
-      status: "قيد التطوير النشط",
-      licenseBadge: "خطة Pro",
-      licenseTitle: "تحديث مجاني",
+        "بدون ملفات ZIP أو إعادة تحميل يدوية. ثبّت مباشرة من Chrome Web Store لتحصل تلقائياً على تحديثات التوافق وتحسينات الفلاتر والأداء.",
+      status: "متاح على Chrome Web Store",
+      licenseBadge: "€19.90/سنوياً Pro",
+      licenseTitle: "تجربة مجانية ليومين",
       licenseDesc:
-        "سيحصل كل المستخدمين ذوي التراخيص النشطة على وصول تلقائي عند الإطلاق.",
+        "جرّب كل المميزات المتاحة مجاناً لمدة يومين دون بطاقة قبل الاشتراك.",
     },
     faqs: {
       badge: "معلومات موثّقة",

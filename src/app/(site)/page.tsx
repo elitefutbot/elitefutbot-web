@@ -140,10 +140,10 @@ export default function Home() {
       },
       {
         "@type": "Question",
-        "name": "How does the EA FC 27 & FC 26 SBC Solver work?",
+        "name": "Does Elite FUT SNIPER include live FUTBIN and FUTGG price badges?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our AI SBC Solver is currently in beta development and is not live yet. Today, Elite FUT SNIPER focuses on auto-sniping, auto-bidding, multi-filter search, live FUTBIN/FUTGG price badges, and 5% tax-aware relisting. Join our Discord for beta waitlist updates."
+          "text": "Yes. Elite FUT SNIPER overlays live FUTBIN and FUTGG market valuations directly on EA FC 27 & FC 26 Web App cards, pairs them with auto-sniping, auto-bidding, multi-filter search, and 5% tax-aware relisting, and updates automatically via the Chrome Web Store."
         }
       },
       {
@@ -246,17 +246,17 @@ export default function Home() {
             </div>
           </div>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-5 tracking-tight leading-tight text-white">
-            The World&apos;s Fastest &amp; Safest <br />
+            The Local Chrome Extension <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-primary uppercase drop-shadow-[0_0_8px_rgba(204,255,0,0.35)]">
               FC 27
             </span> <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary via-white to-primary uppercase drop-shadow-[0_0_8px_rgba(204,255,0,0.35)]">
               FUT SNIPING BOT &amp; AUTOBUYER
             </span><br />
-            Engineered by Elites.
+            Built for Speed &amp; Control.
           </h1>
           <p className="text-gray-400 text-base sm:text-lg max-w-xl mx-auto mb-7 leading-relaxed font-medium">
-            Elite FUT SNIPER is the world&apos;s fastest and safest EA FC 27 FUT sniping bot, FUT snipe bot, and Ultimate Team autobuyer — fully compatible with FC 27 &amp; FC 26. It operates as a 100% local Chrome extension running directly in your browser, enabling sub-20ms market search speeds while completely protecting your account from cloud-server bans.
+            Elite FUT SNIPER (v1.0.23) is a 100% local Chrome extension for the EA FC 27 &amp; FC 26 Ultimate Team Web App. Install directly from the Chrome Web Store for docked Side Panel controls, auto-sniping, auto-bidding, live FUTBIN/FUTGG price badges, and Humanization++ risk-reduction pacing.
           </p>
           <div className="flex flex-col sm:flex-row gap-3.5 justify-center items-center mb-8">
             <Link className="group relative px-7 py-3.5 bg-primary text-dark font-black text-base rounded-xl transition-all hover:scale-105 hover:shadow-[0_0_35px_rgba(204,255,0,0.4)] overflow-hidden" href="/register">
@@ -875,9 +875,8 @@ export default function Home() {
                   10M+ Coins Earning Potential
                 </li>
                 <li className="flex items-center gap-3 text-sm font-medium text-white pt-3.5 first:pt-0">
-                  <Clock className="w-4 h-4 text-amber-400 shrink-0" />
-                  AI SBC Solver
-                  <span className="text-[10px] text-amber-400 bg-amber-400/10 border border-amber-400/30 px-1.5 py-0.5 rounded uppercase tracking-wide">Soon</span>
+                  <CheckCircle2 className="w-4 h-4 text-primary shrink-0" />
+                  Live FUTBIN &amp; FUTGG Price Badges + Auto-Updates
                 </li>
                 <li className="flex items-center gap-3 text-sm font-medium text-white pt-3.5 first:pt-0">
                   <Clock className="w-4 h-4 text-amber-400 shrink-0" />
@@ -1210,11 +1209,11 @@ export default function Home() {
             </div>
             <div className="glass-card rounded-2xl overflow-hidden border border-white/10 hover:border-primary/30 transition-all">
               <button type="button" aria-expanded="true" className="w-full flex items-center justify-between p-6 text-left focus:outline-none">
-                <span className="font-bold text-white">How does the EA FC 27 &amp; FC 26 SBC Solver work?</span>
+                <span className="font-bold text-white">Does Elite FUT SNIPER include live FUTBIN and FUTGG price badges?</span>
                 <ChevronDown className="w-5 h-5 text-primary shrink-0" aria-hidden="true" />
               </button>
               <div className="px-6 pb-6 text-gray-400 text-sm">
-                Our <strong>AI SBC Solver</strong> is currently in beta development and is not live yet. Today, Elite FUT SNIPER focuses on auto-sniping, auto-bidding, multi-filter search, live FUTBIN/FUTGG price badges, and 5% tax-aware relisting. Join our Discord for beta waitlist updates.
+                Yes. Elite FUT SNIPER overlays live <strong>FUTBIN and FUTGG</strong> market valuations directly on EA FC 27 &amp; FC 26 Web App cards, pairs them with auto-sniping, auto-bidding, multi-filter search, and 5% tax-aware relisting, and updates automatically via the Chrome Web Store.
               </div>
             </div>
             <div className="glass-card rounded-2xl overflow-hidden border border-white/10 hover:border-primary/30 transition-all">
@@ -1223,7 +1222,7 @@ export default function Home() {
                 <ChevronDown className="w-5 h-5 text-primary shrink-0" aria-hidden="true" />
               </button>
               <div className="px-6 pb-6 text-gray-400 text-sm">
-                Security is our priority. Since our bot runs locally in your browser instead of on remote cloud servers, you never share passwords or cookies with third parties. We also utilize human-like delays, jitter clicks, and behavioral patterns to ensure account safety.
+                Using any automation tool carries risk under EA&apos;s terms. Elite FUT SNIPER runs locally inside your Chrome browser (no EA password sharing) and uses Humanization++ timing and mouse curves to reduce detection risk, with no ban reports to date.
               </div>
             </div>
             <div className="glass-card rounded-2xl overflow-hidden border border-white/10 hover:border-primary/30 transition-all">
@@ -1325,7 +1324,14 @@ export default function Home() {
               Add to Chrome
             </a>
           </div>
-          <p className="mt-6 text-xs text-gray-400 uppercase tracking-widest font-bold">No credit card required for the 2-day free trial</p>
+          <p className="mt-6 text-xs text-gray-400 uppercase tracking-widest font-bold">
+            No credit card required for the 2-day free trial ·{" "}
+            <Link href="/tools/tax-calculator" className="text-primary hover:underline">Tax Calculator</Link> ·{" "}
+            <Link href="/tools/sniping-guide" className="text-primary hover:underline">Sniping Guide</Link> ·{" "}
+            <Link href="/tools/comparison-guide" className="text-primary hover:underline">Compare Tools</Link> ·{" "}
+            <Link href="/fut-sniping-bot-free-trial" className="text-primary hover:underline">Free Trial</Link> ·{" "}
+            <Link href="/install" className="text-primary hover:underline">Install Guide</Link>
+          </p>
         </div>
       </section>
 

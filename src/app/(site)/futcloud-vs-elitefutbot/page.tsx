@@ -4,24 +4,24 @@ import { futCloudData } from "@/data/competitors/futcloud";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUTCloud vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTCLOUD vs Elite FUT SNIPER: 50/50 Cloud vs Local Tool",
   },
   description:
-    "FUTCLOUD vs Elite FUT SNIPER: compare a free cloud bot with a 50/50 profit split to Elite's flat €19.90/year Chrome extension.",
+    "FUTCLOUD ($0 upfront, 50/50 profit split, needs EA backup codes) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% commission, never asks EA password).",
   keywords: [
     "futcloud",
-    "fut cloud",
-    "futcloud review",
-    "futcloud.com",
-    "futcloud 50/50",
+    "futcloud backup codes",
+    "futcloud profit share",
     "futcloud vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "futcloud review",
+    "futcloud alternative",
+    "ea fc 27 cloud autobuyer",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futcloud-vs-elitefutbot" },
   openGraph: {
-    title: "FUTCloud vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTCLOUD vs Elite FUT SNIPER: 50/50 Cloud vs Local Tool",
     description:
-      "FUTCLOUD vs Elite FUT SNIPER: compare a free cloud bot with a 50/50 profit split to Elite's flat €19.90/year Chrome extension.",
+      "FUTCLOUD ($0 upfront, 50/50 profit split, needs EA backup codes) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% commission, never asks EA password).",
     url: "https://www.elitefutbot.com/futcloud-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUTCloud vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTCLOUD vs Elite FUT SNIPER: 50/50 Cloud vs Local Tool",
     description:
-      "FUTCLOUD vs Elite FUT SNIPER: compare a free cloud bot with a 50/50 profit split to Elite's flat €19.90/year Chrome extension.",
+      "FUTCLOUD ($0 upfront, 50/50 profit split, needs EA backup codes) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% commission, never asks EA password).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

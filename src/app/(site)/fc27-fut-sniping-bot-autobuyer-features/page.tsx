@@ -33,10 +33,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FC 27 FUT Sniping Bot & Autobuyer Features | Elite FUT Sniper",
+    absolute: "FC 27 Sniping Bot & Autobuyer Features | Elite FUT Sniper",
   },
   description:
-    "Explore Elite FUT Sniper's EA FC 27 sniping bot & autobuyer features: sub-20ms sniping, auto-bidding, multi-filter search, FUTBIN/FUT.GG auto-pricing & 2-day free trial.",
+    "Explore Elite FUT Sniper's EA FC 27 sniping bot features: auto-sniping, auto-bidding, multi-filter search, FUTBIN/FUTGG price badges & 2-day free trial.",
   keywords:
     "fut sniping bot features, fc 27 fut sniping bot, fut snipe bot, fc 27 autobuyer features, fut auto bidder, futbin auto pricing bot, humanization anti ban fut bot, elite fut sniper features",
   alternates: {
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
     languages: getHreflangAlternates("/fc27-fut-sniping-bot-autobuyer-features"),
   },
   openGraph: {
-    title: "FC 27 FUT Sniping Bot & Autobuyer Features | Elite FUT Sniper",
+    title: "FC 27 Sniping Bot & Autobuyer Features | Elite FUT Sniper",
     description:
-      "Explore Elite FUT Sniper's EA FC 27 sniping bot & autobuyer features: sub-20ms sniping, auto-bidding, multi-filter search, FUTBIN/FUT.GG auto-pricing & 2-day free trial.",
+      "Explore Elite FUT Sniper's EA FC 27 sniping bot features: auto-sniping, auto-bidding, multi-filter search, FUTBIN/FUTGG price badges & 2-day free trial.",
     type: "website",
     url: "https://www.elitefutbot.com/fc27-fut-sniping-bot-autobuyer-features",
     images: [
@@ -60,9 +60,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FC 27 FUT Sniping Bot & Autobuyer Features | Elite FUT Sniper",
+    title: "FC 27 Sniping Bot & Autobuyer Features | Elite FUT Sniper",
     description:
-      "Explore Elite FUT Sniper's EA FC 27 sniping bot & autobuyer features: sub-20ms sniping, auto-bidding, multi-filter search, FUTBIN/FUT.GG auto-pricing & 2-day free trial.",
+      "Explore Elite FUT Sniper's EA FC 27 sniping bot features: auto-sniping, auto-bidding, multi-filter search, FUTBIN/FUTGG price badges & 2-day free trial.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
@@ -827,39 +827,48 @@ export default function FC27FeaturesPage() {
         </div>
       </section>
 
-      {/* On The Roadmap Section */}
+      {/* Chrome Web Store & Continuous Updates Section */}
       <section className="py-24 max-w-6xl mx-auto px-6">
         <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-white/[0.04] to-dark border border-white/10 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-80 h-80 bg-primary/5 blur-[100px] pointer-events-none"></div>
 
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
             <div className="max-w-2xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-400 text-xs font-mono font-bold uppercase tracking-wider mb-4">
-                <Clock className="w-3.5 h-3.5" />
-                <span>On the Roadmap // Actively in Development</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-400/10 border border-emerald-400/30 text-emerald-400 text-xs font-mono font-bold uppercase tracking-wider mb-4">
+                <CheckCircle2 className="w-3.5 h-3.5" />
+                <span>v1.0.23 Live // Chrome Web Store</span>
               </div>
               <h2 className="font-display text-3xl sm:text-4xl font-black text-white mb-3">
-                Soon // AI SBC Solver Module
+                Automatic Chrome Web Store Updates
               </h2>
               <p className="text-gray-300 text-sm sm:text-base leading-relaxed mb-4 font-normal">
-                Actively in development, not live yet — our upcoming AI engine auto-solves Squad Building Challenges using unassigned players and club fodder, calculating the mathematical cheapest combination to satisfy rating, chemistry, and league requirements.
+                No ZIP files or manual developer-mode reloads. Install Elite FUT SNIPER directly from the Chrome Web Store to receive automatic Web App compatibility patches, filter updates, and performance fixes as soon as they ship.
               </p>
               <div className="flex items-center gap-2 text-xs text-gray-400 font-mono">
-                <span className="size-2 rounded-full bg-amber-400 animate-pulse"></span>
-                <span>In Active Core Development</span>
+                <span className="size-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>EA FC 27 &amp; FC 26 Compatible</span>
               </div>
             </div>
 
-            <div className="p-6 rounded-2xl bg-dark/90 border border-white/10 text-center shrink-0 min-w-[240px]">
-              <div className="text-xs text-primary font-mono font-bold uppercase tracking-widest mb-1">
-                365-Day License
+            <div className="p-6 rounded-2xl bg-dark/90 border border-white/10 text-center shrink-0 min-w-[240px] space-y-3">
+              <div className="text-xs text-primary font-mono font-bold uppercase tracking-widest">
+                €19.90 / Year Pro
               </div>
-              <div className="text-2xl font-black text-white font-display mb-2">
-                Free Feature Update
+              <div className="text-2xl font-black text-white font-display">
+                2-Day Free Trial
               </div>
               <p className="text-xs text-gray-400">
-                All active license holders receive automatic access on deployment.
+                No card required to start. Cancel anytime; purchases are non-refundable.
               </p>
+              <a
+                href="https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-dark font-black text-xs uppercase tracking-wider hover:brightness-110 transition-all"
+              >
+                Add to Chrome
+                <ArrowRight className="w-3.5 h-3.5" />
+              </a>
             </div>
           </div>
         </div>

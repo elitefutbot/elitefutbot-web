@@ -4,24 +4,22 @@ import { fcAutoBuyerData } from "@/data/competitors/fcautobuyer";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FC AutoBuyer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FC AutoBuyer vs Elite FUT SNIPER: £7.99/mo vs €19.90/yr",
   },
   description:
-    "FC AutoBuyer vs Elite FUT SNIPER: compare a £7.99 one-month extension and 2-hour trial with Elite's €19.90/year license and 2-day trial.",
+    "FC AutoBuyer costs £7.99/mo or £29.99/season with loss-prevention caps & a 2h trial. Compare it with Elite FUT SNIPER (€19.90/yr, auto-bidder, 48h trial).",
   keywords: [
-    "fc autobuyer",
-    "fcautobuyer",
-    "fcautobuyer.com",
-    "fc autobuyer review",
-    "fc autobuyer price",
-    "fc autobuyer vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "fcautobuyer vs elite fut sniper",
+    "fcautobuyer.com review",
+    "fc autobuyer pricing",
+    "fc autobuyer free trial",
+    "fcautobuyer alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/fcautobuyer-vs-elitefutbot" },
   openGraph: {
-    title: "FC AutoBuyer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FC AutoBuyer vs Elite FUT SNIPER: £7.99/mo vs €19.90/yr",
     description:
-      "FC AutoBuyer vs Elite FUT SNIPER: compare a £7.99 one-month extension and 2-hour trial with Elite's €19.90/year license and 2-day trial.",
+      "FC AutoBuyer costs £7.99/mo or £29.99/season with loss-prevention caps & a 2h trial. Compare it with Elite FUT SNIPER (€19.90/yr, auto-bidder, 48h trial).",
     url: "https://www.elitefutbot.com/fcautobuyer-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FC AutoBuyer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FC AutoBuyer vs Elite FUT SNIPER: £7.99/mo vs €19.90/yr",
     description:
-      "FC AutoBuyer vs Elite FUT SNIPER: compare a £7.99 one-month extension and 2-hour trial with Elite's €19.90/year license and 2-day trial.",
+      "FC AutoBuyer costs £7.99/mo or £29.99/season with loss-prevention caps & a 2h trial. Compare it with Elite FUT SNIPER (€19.90/yr, auto-bidder, 48h trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

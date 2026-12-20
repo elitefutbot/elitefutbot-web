@@ -33,7 +33,7 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "EA FC 27 Web App Autobuyer: Setup & Compatibility | Elite FUT",
+    absolute: "EA FC 27 Web App Autobuyer Setup & Updates | Elite FUT",
   },
   description:
     "EA FC 27 Web App autobuyer setup guide & compatibility log: 59th-minute sniping, auto-bidding, 5% tax relisting & Chrome Web Store install.",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     languages: getHreflangAlternates("/fc27-fut-snipe-bot"),
   },
   openGraph: {
-    title: "EA FC 27 Web App Autobuyer: Setup & Compatibility | Elite FUT",
+    title: "EA FC 27 Web App Autobuyer Setup & Updates | Elite FUT",
     description:
       "EA FC 27 Web App autobuyer setup guide & compatibility log: 59th-minute sniping, auto-bidding, 5% tax relisting & Chrome Web Store install.",
     type: "website",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EA FC 27 Web App Autobuyer: Setup & Compatibility | Elite FUT",
+    title: "EA FC 27 Web App Autobuyer Setup & Updates | Elite FUT",
     description:
       "EA FC 27 Web App autobuyer setup guide & compatibility log: 59th-minute sniping, auto-bidding, 5% tax relisting & Chrome Web Store install.",
     images: ["https://www.elitefutbot.com/og-image.png"],
@@ -108,17 +108,17 @@ const FEATURE_MODULES = [
   },
   {
     num: "03",
-    title: "AI SBC Solver (Beta — Coming Soon)",
-    badge: "In Development",
-    badgeColor: "bg-amber-500/15 text-amber-300 border-amber-500/30",
+    title: "Chrome Web Store & Auto-Updates",
+    badge: "v1.0.23 Live",
+    badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
     icon: Sparkles,
-    tagline: "Not Live Yet — Join Discord for Beta Updates",
+    tagline: "1-Click Install With Automatic Patch Delivery",
     description:
-      "Currently in beta development (not live yet). Planned to evaluate club players and assist with Squad Building Challenge solutions once released.",
+      "Installs directly from the Chrome Web Store with no manual ZIP unpacking or sideloading. Chrome automatically delivers compatibility patches whenever EA updates the FC 27 or FC 26 Web App.",
     highlights: [
-      "In development — not included in current release",
-      "Beta waitlist open in Discord",
-      "Auto-delivered via Chrome Web Store on launch",
+      "Official Chrome Web Store listing",
+      "Automatic background version updates",
+      "Zero unpacked developer-mode hassle",
     ],
   },
   {
@@ -304,10 +304,10 @@ const COMPARISON_ROWS = [
     manual: "Lowest risk (manual play)",
   },
   {
-    feature: "AI SBC Solver",
-    elite: "In beta (not live yet)",
-    cloud: "Varies by tool",
-    manual: "20+ minutes manual card search",
+    feature: "Distribution & Updates",
+    elite: "Chrome Web Store (auto-updates)",
+    cloud: "Hosted web dashboard / manual scripts",
+    manual: "Browser only (no extension)",
   },
   {
     feature: "FUTBIN & FUTGG Real-Time Price Sync",
@@ -372,8 +372,8 @@ const FAQS = [
     a: "No. Unlike cloud-based autobuyers that require uploading your EA account credentials to third-party servers, Elite FUT SNIPER runs 100% locally in your Google Chrome browser sandbox. Your EA password, session cookies, and persona tokens never leave your computer.",
   },
   {
-    q: "Is the AI SBC Solver live in the FC 27 autobuyer?",
-    a: "Not yet. The AI SBC Solver is currently in beta development and is not live in the extension. Active Chrome Web Store subscribers will receive it automatically when released. Today, the extension focuses on sniping, auto-bidding, multi-filter search, live FUTBIN/FUTGG prices, and 5% tax-aware relisting.",
+    q: "How are updates delivered when EA changes the FC 27 Web App?",
+    a: "Elite FUT SNIPER installs directly from the Chrome Web Store, so Chrome automatically updates the extension to the latest version (currently v1.0.23) with zero manual ZIP downloads or re-importing. Note that Elite FUT SNIPER focuses on sniping, auto-bidding, multi-filter search, live FUTBIN/FUTGG price badges, and 5% tax-aware relisting rather than SBC solving.",
   },
   {
     q: "Does the autobuyer automatically calculate the 5% EA transfer market tax?",
@@ -522,7 +522,7 @@ export default function FC27FutSnipeBotPage() {
                 <Link href="/" className="text-primary hover:underline font-bold">
                   EA FC 27 sniping bot and FUT autobuyer overview
                 </Link>
-                ? This page covers Web App setup, module specifications, and compatibility updates for Elite FUT SNIPER v1.0.23. It installs directly from the Chrome Web Store and runs locally in your browser with sub-20ms sniping, multi-filter search, auto-bidding, live FUTBIN/FUTGG prices, 5% tax-aware relisting, and Humanization++ risk-reduction pacing (AI SBC Solver is still in beta).
+                ? This page covers Web App setup, module specifications, and compatibility updates for Elite FUT SNIPER v1.0.23. It installs directly from the Chrome Web Store and runs locally in your browser with sub-20ms sniping, multi-filter search, auto-bidding, live FUTBIN/FUTGG prices, 5% tax-aware relisting, and Humanization++ risk-reduction pacing.
               </p>
             </div>
 

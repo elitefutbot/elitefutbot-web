@@ -17,7 +17,7 @@ import { PRO_PRICE_LABEL } from "@/lib/pricing";
 const PAGE_URL = "https://www.elitefutbot.com/fut-sniping-bot-free-trial";
 const TITLE = "FUT Sniping Bot Free Trial (EA FC 27) | Elite FUT SNIPER";
 const DESCRIPTION =
-  "Try the Elite FUT SNIPER FUT sniping bot and autobuyer free for 2 days. All features, no credit card, quick Chrome setup. See what is included and how to start.";
+  "Try Elite FUT SNIPER free for 2 days on EA FC 27 & FC 26. All shipped features, no credit card, Chrome Web Store install. See what is included and start now.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -194,7 +194,7 @@ const webPageJsonLd = {
   isPartOf: { "@id": "https://www.elitefutbot.com/#website" },
   about: { "@id": "https://www.elitefutbot.com/#software" },
   datePublished: "2026-11-05",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-21",
 };
 
 export default function FutSnipingBotFreeTrialPage() {
@@ -301,8 +301,7 @@ export default function FutSnipingBotFreeTrialPage() {
               ))}
             </ul>
             <p className="text-sm text-gray-400 mt-6 max-w-3xl">
-              Not available yet: the AI SBC Solver is still in development, and mobile access is coming
-              soon. Neither is part of the trial.
+              Note: Elite FUT SNIPER focuses on transfer market sniping, auto-bidding, live price badges, and 5% tax-aware relisting. It runs on desktop Chromium browsers (Chrome, Brave, Edge, Opera) and does not include an SBC solver.
             </p>
           </section>
 
@@ -509,7 +508,7 @@ export default function FutSnipingBotFreeTrialPage() {
               </Link>
               {" · "}
               <Link href="/tools/comparison-guide" className="text-primary hover:underline">
-                compare 54 FUT tools
+                compare FUT tools
               </Link>
               {" · "}
               <Link href="/tools/tax-calculator" className="text-primary hover:underline">

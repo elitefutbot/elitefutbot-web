@@ -4,206 +4,153 @@ export const shortFutsData: CompetitorData = {
   slug: "shortfuts-vs-elitefutbot",
   competitorName: "Shortfuts",
   competitorType: "extension",
-  tagline: "shortfuts Binds Keyboard Shortcuts. Elite FUT SNIPER Automates Trading.",
-  summaryPassage: "shortfuts is a Chrome extension that augments the FUT web app with keybinds so common actions are easier to do. Its Chrome Web Store listing shows about 20,000 users and a 3.7 rating from 771 ratings, states no prices, and says the developer will not collect your data. Elite FUT SNIPER is a Chrome extension focused on automated sniping, bidding and relisting for €19.90/year with a free 2-day trial.",
-  verdict: "shortfuts and Elite FUT SNIPER do different jobs: shortfuts makes manual actions faster with keyboard shortcuts, while Elite FUT SNIPER automates searching, buying, bidding and relisting. They can be used side by side.",
+  tagline: "Iconic hotkey extension ($0 / $30/yr Pro) + $50 Auto bot vs €19.90/yr all-in-one sniper.",
+  summaryPassage:
+    "Shortfuts (shortfuts.com) splits its lineup into Free Chrome keybinds (€0), Shortfuts Premium ($3.50/mo or $30/yr, with Hands-Free BIN, Sniping Guard, 5 presets, and non-PC FUT Alert pricing), and Shortfuts Auto ($50/season autobuyer & bidder with Discord alerts). Elite FUT SNIPER (v1.0.23) bundles full auto-sniping, auto-bidding, and PC-compatible FUTBIN/FUTGG badges at €19.90/year.",
+  verdict:
+    "Pick Shortfuts if you want free manual Chrome Web Store keybinds (with speed warnings and BPM tab-switching) or specifically want Shortfuts Premium's $3.50/month hotkey ergonomics without full automation. Pick Elite FUT SNIPER if you want full autonomous sniping and auto-bidding—at €19.90/year flat, it costs less than half of Shortfuts Auto ($50/season) and over $10 less than Shortfuts Premium yearly ($30/yr), while supporting PC market pricing too.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
-  fc27SupportNote: "shortfuts is described as a FIFA Ultimate Team web app extension, with version 14.4.0 updated September 17, 2026. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://shortfuts.com/",
+  fc27SupportNote:
+    "Shortfuts is distributed on the Chrome Web Store alongside its separate Shortfuts Auto add-on. Elite FUT SNIPER ships unified EA FC 27 and FC 26 updates inside one €19.90/year Chrome Web Store extension.",
 
-  competitorOverview: "shortfuts augments the FIFA Ultimate Team web app, primarily with keybinds that make common tasks easier. Its Chrome Web Store listing (developer site shortfuts.com) shows about 20,000 users, a 3.7 rating from 771 ratings, version 14.4.0 and a last update in September 2026. It shows no pricing and says the developer will not collect or use your data. The listing notes that EA does not support third-party extensions.",
+  competitorOverview:
+    "Shortfuts (`shortfuts.com`) is one of the longest-running names in Ultimate Team browser extensions, famous for fast keyboard shortcuts (keybinds) that streamline manual Web App trading and the Bronze Pack Method (BPM). Today it sells three layers: Free Chrome keybinds with speed warnings, Shortfuts Premium ($3.50/mo or $30/yr adding Hands-Free BIN, Sniping Guard, ratings filter, smart card selection, 5 presets, and FUT Alert integration—excluding PC market pricing), and Shortfuts Auto ($50 per season for autonomous sniping, bidding, auto-listing, and Discord alerts).",
 
   competitorPros: [
-    "Keyboard shortcuts for common actions",
-    "About 20,000 users on the Chrome Web Store",
-    "No pricing shown on the listing",
-    "Developer states it will not collect your data"
+    "Established, widely trusted brand with a genuinely free Chrome Web Store keybind extension",
+    "Premium ($3.50/mo) is ideal for manual traders who want Sniping Guard, Hands-Free BIN, BPM tab-switching, and smart card selection",
+    "Shortfuts Auto adds Discord trade alerts alongside automated sniping, bidding, and listing",
+    "Low monthly entry ($3.50/mo) for Premium lets casual players pause during slow months",
   ],
   competitorCons: [
-    "The listing does not describe automated sniping or relisting",
-    "A 3.7 rating from 771 ratings"
+    "Shortfuts Auto ($50/season) costs more than double Elite FUT SNIPER (€19.90/yr); adding 12 months of Premium ($30) reaches $80 list",
+    "FUT Alert real-time price integration in Premium explicitly excludes the PC transfer market",
+    "Premium presets cap at 5 saved filter configurations and still rely on manual hotkey sessions",
+    "Splitting QoL shortcuts and true autobuying into separate purchases increases total annual spend",
   ],
-
   elitePros: [
-    "100% hands-free autonomous background loop searching, buying, and listing cards 24/7",
-    "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "One-click install directly from the Chrome Web Store with automatic updates",
-    "Humanization++ mode with cubic Bézier mouse curves and Gaussian intervals — built to reduce detection risk (all automation carries risk)",
-    "Docked Chrome Side Panel HUD keeping your Web App workspace clean, organized, and responsive",
-    "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
-    "Flat €19.90/year single license covering both EA Sports FC 26 and FC 27",
+    "Combines full auto-sniping and auto-bidding inside one €19.90/year license — far below Shortfuts Auto ($50) or combined ($80)",
+    "Live FUTBIN and FUTGG price badges work on PC as well as PlayStation and Xbox Web App clubs",
+    "2-day card-free free trial lets you evaluate full automation (not just manual hotkeys) before paying",
+    "Docked Chrome Side Panel HUD separates filters, profit tracking, and controls from EA's native buttons",
+    "Includes consumables search, multi-filter workflows, and batch relisting with automatic 5% EA tax math",
+    "Humanization++ varies timing and mouse trajectories during automated runs (Chrome Web Store v1.0.23)",
   ],
   idealFor: {
-    "competitor": "Players who want faster manual actions through keybinds.",
-    "elite": "Traders who want automated sniping, bidding and relisting."
+    competitor:
+      "Manual Web App traders and BPM grinders who love keyboard shortcuts, want a $0 free tier or $3.50/mo Premium pass, or want Discord alerts on Shortfuts Auto.",
+    elite:
+      "Traders who want full automated sniping, auto-bidding, and PC-compatible FUTBIN/FUTGG price badges for €19.90/year instead of $30–$80 across Shortfuts tiers.",
   },
 
-  communityIssuesAudit: {
-    "headline": "Different Jobs: Keybinds vs Automated Trading",
-    "subheadline": "shortfuts and Elite FUT SNIPER are built for different tasks.",
-    "issues": [
-      {
-        "title": "What it does",
-        "badge": "Different focus",
-        "severity": "warning",
-        "competitorFlaw": "shortfuts binds common actions to keyboard keys so you can do them faster by hand.",
-        "eliteSolution": "Elite FUT SNIPER searches the transfer market and buys, bids and relists automatically."
-      },
-      {
-        "title": "Automation",
-        "badge": "Automation",
-        "severity": "warning",
-        "competitorFlaw": "The shortfuts listing does not describe automated sniping.",
-        "eliteSolution": "Elite FUT SNIPER automates buying and selling with a live profit display."
-      },
-      {
-        "title": "Price",
-        "badge": "Pricing",
-        "severity": "warning",
-        "competitorFlaw": "The shortfuts listing shows no pricing.",
-        "eliteSolution": "Elite FUT SNIPER costs €19.90 a year, with a free 2-day trial."
-      }
-    ]
-  },
-
-  advertisedFeaturesAudit: {
-    "headline": "Feature Comparison: shortfuts vs Elite FUT SNIPER",
-    "subheadline": "What each tool says it does, side by side.",
-    "features": [
-      {
-        "advertisedName": "Keyboard shortcuts",
-        "competitorReality": "Yes. Main feature.",
-        "eliteAdvantage": "Not a focus of Elite FUT SNIPER."
-      },
-      {
-        "advertisedName": "Automated sniping",
-        "competitorReality": "Not described.",
-        "eliteAdvantage": "Searches continuously and buys matching cards automatically (sub-20ms)."
-      },
-      {
-        "advertisedName": "Bidding and relisting",
-        "competitorReality": "Not described.",
-        "eliteAdvantage": "Built-in auto bidder and batch relisting."
-      },
-      {
-        "advertisedName": "Price",
-        "competitorReality": "No pricing shown.",
-        "eliteAdvantage": "€19.90/year, free 2-day trial."
-      }
-    ]
-  },
+  deepDiveSections: [
+    {
+      heading: "Three-Layer Pricing: $0 Hotkeys vs $30 Premium vs $50 Auto",
+      body: "Shortfuts' biggest trap is comparing the wrong tier. Free Shortfuts (€0) and Shortfuts Premium ($3.50/mo or $30/yr) are hotkey accelerators—not autonomous autobuyers. To match Elite FUT SNIPER's hands-free sniping and bidding, you have to buy Shortfuts Auto at $50 per season (~€46+). Stacked with 12 months of Premium ($30), list pricing hits $80—unless you catch a seasonal bundle discount—versus €19.90/year flat for Elite.",
+    },
+    {
+      heading: "PC Market Pricing Gap & Preset Caps",
+      body: "Shortfuts Premium's documentation notes two specific limits worth flagging: its FUT Alert real-time price integration does not support the PC market, and saved sniping filter presets cap at 5. Elite FUT SNIPER surfaces both FUTBIN and FUTGG live price badges on PC, PlayStation, and Xbox Web App clubs alongside multi-filter and consumables searches in the Side Panel.",
+    },
+    {
+      heading: "Manual Ergonomics vs Hands-Free Automation",
+      body: "For players who actively dislike automated loops and strictly want snappy keyboard ergonomics—like BPM auto tab-switching, Sniping Guard to stop accidental back presses, and smart card selection—Shortfuts Free and Premium are genuinely better tools. Elite FUT SNIPER is built for traders who want the extension executing searches, bids, snipes, and 5% tax-aware relisting on its own.",
+    },
+  ],
 
   pricingTeardown: {
-    "headline": "Pricing: Free-Looking Listing vs Paid Trading Tool",
-    "subheadline": "shortfuts' listing shows no pricing.",
-    "competitorModel": {
-      "title": "shortfuts",
-      "price": "No pricing shown on its listing",
-      "hiddenCosts": [
-        "Check shortfuts.com for any premium options"
-      ]
+    headline: "Pricing Audit: Shortfuts ($0 / $30 / $50) vs €19.90/Year Unified",
+    subheadline: "Comparing manual shortcut tiers and the separate Auto add-on against Elite Pro.",
+    competitorModel: {
+      title: "Shortfuts (shortfuts.com)",
+      price: "$0 Free · $3.50/mo ($30/yr) Premium · $50 Auto/season",
+      hiddenCosts: [
+        "Buying both 12-month Premium and Auto separately costs $80 list (before bundle discounts)",
+        "Shortfuts Auto alone ($50) is more than 2× Elite FUT SNIPER (€19.90/yr)",
+        "Premium's FUT Alert pricing excludes PC Ultimate Team accounts",
+      ],
     },
-    "eliteModel": {
-      "title": "Elite FUT SNIPER",
-      "price": "€19.90 / year",
-      "inclusions": [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27"
-      ]
+    eliteModel: {
+      title: "Elite FUT SNIPER Pro (v1.0.23)",
+      price: "€19.90 / year (2-day free trial, no card)",
+      inclusions: [
+        "Full auto-sniping, auto-bidding, multi-filter & consumables search included",
+        "Official Chrome Web Store package with silent automatic updates",
+        "Live FUTBIN & FUTGG badges (works for PC, PlayStation & Xbox clubs)",
+        "Docked Side Panel HUD, 5% EA tax batch relisting & profit ledger",
+        "Humanization++ pacing controls covering EA FC 27 & FC 26",
+      ],
     },
-    "summary": "shortfuts and Elite FUT SNIPER do different jobs and can run side by side."
+    summary:
+      "Shortfuts Free wins for zero-cost manual keybinds. Once you want true autonomous sniping and bidding, Elite FUT SNIPER saves $25–$60 compared with Shortfuts Auto and bundled Premium.",
   },
 
   keyStatistics: [
-    {
-      "label": "shortfuts users",
-      "value": "About 20,000",
-      "source": "Chrome Web Store listing"
-    },
-    {
-      "label": "shortfuts rating",
-      "value": "3.7 from 771 ratings",
-      "source": "Chrome Web Store listing"
-    },
-    {
-      "label": "Elite price",
-      "value": "€19.90/year",
-      "source": "elitefutbot.com"
-    },
-    {
-      "label": "Elite free trial",
-      "value": "2 days",
-      "source": "elitefutbot.com"
-    }
+    { label: "Shortfuts Premium", value: "$3.50/mo or $30/yr", source: "shortfuts.com" },
+    { label: "Shortfuts Auto", value: "$50 / season", source: "shortfuts.com" },
+    { label: "PC Price Alerts", value: "Excluded (Shortfuts Pro)", source: "shortfuts.com" },
+    { label: "Elite FUT SNIPER", value: "€19.90 / year flat", source: "elitefutbot.com" },
   ],
 
   citations: [
-    {
-      "label": "shortfuts on the Chrome Web Store",
-      "url": "https://chromewebstore.google.com/detail/shortfuts/piepdojghinggmddebidfkhfbdaggnmh"
-    },
-    {
-      "label": "Elite FUT SNIPER comparison guide",
-      "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
-    }
+    { label: "Shortfuts Official Site", url: "https://shortfuts.com/" },
+    { label: "Elite FUT SNIPER on Chrome Web Store", url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk" },
+    { label: "EA Sports FC Transfer Market Rules", url: "https://help.ea.com/en/help/ea-sports-fc/transfer-market-rules-and-bans/" },
   ],
 
   comparisonRows: [
-    {
-      "feature": "Keyboard shortcuts",
-      "elite": "Not a focus",
-      "competitor": "Yes",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Automated sniping",
-      "elite": "Yes, sub-20ms",
-      "competitor": "Not described",
-      "winner": "elite"
-    },
-    {
-      "feature": "Bidding and relisting",
-      "elite": "Built-in",
-      "competitor": "Not described",
-      "winner": "elite"
-    },
-    {
-      "feature": "Price",
-      "elite": "€19.90/year",
-      "competitor": "No pricing shown",
-      "winner": "tie"
-    }
+    { feature: "Free Keybind Extension", elite: "2-day full trial only", competitor: "Free forever basic hotkeys", winner: "competitor" },
+    { feature: "BPM Tab-Switch & Sniping Guard", elite: false, competitor: "Signature manual QoL features", winner: "competitor" },
+    { feature: "Discord Trade Alerts", elite: false, competitor: "Included in Shortfuts Auto", winner: "competitor" },
+    { feature: "Autonomous Bot Price", elite: "€19.90/yr flat", competitor: "$50/season Auto ($80 w/ Pro list)", winner: "elite" },
+    { feature: "PC Market Price Badges", elite: "FUTBIN & FUTGG work on PC", competitor: "FUT Alert excludes PC market", winner: "elite" },
+    { feature: "Docked Side Panel HUD", elite: "Native Chrome Side Panel", competitor: "In-page overlay / separate Auto UI", winner: "elite" },
+    { feature: "Auto-Sniping & Auto-Bidding", elite: "Included in base €19.90/yr tier", competitor: "Requires $50 Shortfuts Auto", winner: "elite" },
+    { feature: "Chrome Web Store Auto-Updates", elite: "Yes (v1.0.23)", competitor: "Yes (keybind extension)", winner: "tie" },
+    { feature: "5% Tax Batch Relisting & Profit Log", elite: "Built-in Side Panel tracker", competitor: "Auto-list in Auto add-on", winner: "elite" },
+    { feature: "EA ToS Risk Controls", elite: "Humanization++ pacing (risk remains)", competitor: "Speed warnings / human-like Auto settings", winner: "tie" },
   ],
 
   faqs: [
     {
-      "question": "What does shortfuts do?",
-      "answer": "It adds keybinds to the FUT web app so common actions are easier to do. It is not an autobuyer."
+      question: "Is Shortfuts free or paid?",
+      answer:
+        "Both. Shortfuts offers a free Chrome Web Store keybind extension, Shortfuts Premium ($3.50/month or $30/year) for advanced manual shortcuts, and Shortfuts Auto ($50/season) for autonomous sniping and bidding.",
     },
     {
-      "question": "Can I use shortfuts with Elite FUT SNIPER?",
-      "answer": "They do different jobs, so many traders use both."
+      question: "Does Shortfuts Premium include an autobuyer?",
+      answer:
+        "No. Shortfuts Premium speeds up manual keyboard sniping with Hands-Free BIN, Sniping Guard, and 5 filter presets. Fully automated buying and bidding require purchasing Shortfuts Auto separately at $50.",
     },
     {
-      "question": "Does Elite FUT SNIPER show profit statistics?",
-      "answer": "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour."
+      question: "Does Shortfuts Premium show prices for PC Ultimate Team?",
+      answer:
+        "No. Shortfuts notes that its FUT Alert real-time price integration is not available for the PC market. Elite FUT SNIPER displays live FUTBIN and FUTGG price badges across PC, PlayStation, and Xbox Web App clubs.",
     },
     {
-      "question": "Can I try Elite FUT SNIPER for free?",
-      "answer": "Yes. Every new account gets a free 2-day trial with all features and no card needed. After that, Pro costs €19.90 per year. Purchases are not refundable, so the trial is the time to test it."
-    }
+      question: "How much does Elite FUT SNIPER save versus Shortfuts Auto?",
+      answer:
+        "Elite FUT SNIPER is €19.90/year (~$21–$22 USD depending on exchange rates), which is less than half of Shortfuts Auto's $50 seasonal price—and includes a 2-day card-free trial.",
+    },
+    {
+      question: "When is Shortfuts the better pick?",
+      answer:
+        "Choose Shortfuts if you strictly want manual keyboard shortcuts, Bronze Pack Method tab switching, Sniping Guard, or Discord alerts on Shortfuts Auto.",
+    },
+    {
+      question: "Are Shortfuts or Elite FUT SNIPER free from EA ban risk?",
+      answer:
+        "No. Shortfuts includes speed warnings precisely because rapid Web App actions can trigger soft bans. Any automation carries risk under EA's Terms of Service; Elite uses Humanization++ timing and mouse variation (no ban reports to date).",
+    },
+  ],
+
+  relatedSlugs: [
+    { slug: "paletools-vs-elitefutbot", label: "Paletools vs Elite FUT SNIPER" },
+    { slug: "fcenhancer-vs-elitefutbot", label: "FC Enhancer vs Elite FUT SNIPER" },
+    { slug: "nokafut-vs-elitefutbot", label: "NokaFut vs Elite FUT SNIPER" },
   ],
 
   reviewQuotes: [],

@@ -4,24 +4,24 @@ import { futEarnData } from "@/data/competitors/futearn";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUTEarn vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTEarn vs Elite FUT SNIPER: Mobile Cloud vs Local Sniping",
   },
   description:
-    "FUTEarn vs Elite FUT SNIPER: a free cloud service that keeps 50% of profit compared with Elite's flat €19.90/year Chrome extension.",
+    "FUTEarn (mobile cloud trader, $0 upfront, 50% profit cut, PS/Xbox/PC) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% cut, auto-bidding, 2-day trial).",
   keywords: [
     "futearn",
-    "fut earn",
+    "futearn profit share",
     "futearn review",
-    "futearn.com",
-    "futearn 50% profit",
     "futearn vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "futearn alternative",
+    "futearn.com safe",
+    "fc 27 cloud trading bot",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futearn-vs-elitefutbot" },
   openGraph: {
-    title: "FUTEarn vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTEarn vs Elite FUT SNIPER: Mobile Cloud vs Local Sniping",
     description:
-      "FUTEarn vs Elite FUT SNIPER: a free cloud service that keeps 50% of profit compared with Elite's flat €19.90/year Chrome extension.",
+      "FUTEarn (mobile cloud trader, $0 upfront, 50% profit cut, PS/Xbox/PC) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% cut, auto-bidding, 2-day trial).",
     url: "https://www.elitefutbot.com/futearn-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUTEarn vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTEarn vs Elite FUT SNIPER: Mobile Cloud vs Local Sniping",
     description:
-      "FUTEarn vs Elite FUT SNIPER: a free cloud service that keeps 50% of profit compared with Elite's flat €19.90/year Chrome extension.",
+      "FUTEarn (mobile cloud trader, $0 upfront, 50% profit cut, PS/Xbox/PC) vs Elite FUT SNIPER (€19.90/yr local Chrome bot, 0% cut, auto-bidding, 2-day trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

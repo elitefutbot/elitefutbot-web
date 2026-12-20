@@ -4,24 +4,23 @@ import { steviesSniperData } from "@/data/competitors/steviessniper";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Stevie's Sniper vs Elite FUT SNIPER: 2026 Review",
+    absolute: "Stevie's Sniper vs Elite: Silver €35 & Gold €79 Audited",
   },
   description:
-    "Stevie's Sniper vs Elite FUT SNIPER: compare one-time Silver (£29) and Gold (£69) licenses with Elite's €19.90/year extension and free trial.",
+    "Compare Stevie's Sniper (€35 Silver, €79 Gold, 24h trial, mobile apps) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, 2-day trial, Side Panel).",
   keywords: [
     "stevies sniper",
-    "steviessniper",
-    "steviessniper.com",
-    "stevie's sniper review",
-    "stevie's sniper price",
-    "stevie's sniper vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "stevie's sniper pricing",
+    "stevies sniper silver vs gold",
+    "stevies sniper vs elite fut sniper",
+    "stevies sniper review",
+    "stevies sniper alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/steviessniper-vs-elitefutbot" },
   openGraph: {
-    title: "Stevie's Sniper vs Elite FUT SNIPER: 2026 Review",
+    title: "Stevie's Sniper vs Elite: Silver €35 & Gold €79 Audited",
     description:
-      "Stevie's Sniper vs Elite FUT SNIPER: compare one-time Silver (£29) and Gold (£69) licenses with Elite's €19.90/year extension and free trial.",
+      "Compare Stevie's Sniper (€35 Silver, €79 Gold, 24h trial, mobile apps) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, 2-day trial, Side Panel).",
     url: "https://www.elitefutbot.com/steviessniper-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Stevie's Sniper vs Elite FUT SNIPER: 2026 Review",
+    title: "Stevie's Sniper vs Elite: Silver €35 & Gold €79 Audited",
     description:
-      "Stevie's Sniper vs Elite FUT SNIPER: compare one-time Silver (£29) and Gold (£69) licenses with Elite's €19.90/year extension and free trial.",
+      "Compare Stevie's Sniper (€35 Silver, €79 Gold, 24h trial, mobile apps) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, 2-day trial, Side Panel).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

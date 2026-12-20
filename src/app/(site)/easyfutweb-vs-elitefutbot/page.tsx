@@ -4,27 +4,23 @@ import { easyFutWebData } from "@/data/competitors/easyfutweb";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "EasyFUTWeb vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "EasyFutWeb vs Elite FUT SNIPER: Userscript vs MV3 Bot",
   },
   description:
-    "EasyFUTWeb vs Elite FUT SNIPER comparison: compare Tampermonkey script crashes, CSP blocks, and Elite's sandboxed 20ms Chrome extension with AI solver.",
+    "EasyFutWeb uses Tampermonkey/Firefox scripts & reseller passes; Elite FUT SNIPER is a Chrome Web Store MV3 bot at €19.90/yr with a 2-day free trial.",
   keywords: [
-    "easyfutweb",
-    "easy fut web",
-    "easyfutweb review",
     "easyfutweb vs elite fut sniper",
-    "tampermonkey fifa bot",
-    "tampermonkey ea fc autobuyer",
-    "fc 26 userscript sniper",
-    "ea fc 27 chrome extension bot",
-    "easyfutweb ban risk",
-    "best ea fc sniping bot 2026",
+    "easyfutweb review",
+    "easyfutweb pricing",
+    "easyfutweb tampermonkey",
+    "easyfutweb alternative",
+    "ea fc userscript autobuyer",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/easyfutweb-vs-elitefutbot" },
   openGraph: {
-    title: "EasyFUTWeb vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "EasyFutWeb vs Elite FUT SNIPER: Userscript vs MV3 Bot",
     description:
-      "EasyFUTWeb vs Elite FUT SNIPER comparison: compare Tampermonkey script crashes, CSP blocks, and Elite's sandboxed 20ms Chrome extension with AI solver.",
+      "EasyFutWeb uses Tampermonkey/Firefox scripts & reseller passes; Elite FUT SNIPER is a Chrome Web Store MV3 bot at €19.90/yr with a 2-day free trial.",
     url: "https://www.elitefutbot.com/easyfutweb-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EasyFUTWeb vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "EasyFutWeb vs Elite FUT SNIPER: Userscript vs MV3 Bot",
     description:
-      "EasyFUTWeb vs Elite FUT SNIPER comparison: compare Tampermonkey script crashes, CSP blocks, and Elite's sandboxed 20ms Chrome extension with AI solver.",
+      "EasyFutWeb uses Tampermonkey/Firefox scripts & reseller passes; Elite FUT SNIPER is a Chrome Web Store MV3 bot at €19.90/yr with a 2-day free trial.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

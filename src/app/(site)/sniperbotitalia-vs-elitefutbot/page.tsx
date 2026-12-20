@@ -4,24 +4,23 @@ import { sniperBotItaliaData } from "@/data/competitors/sniperbotitalia";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "SniperBot Italia vs Elite FUT SNIPER: 2026 Review",
+    absolute: "SniperBot Italia vs Elite: €29.98 Season vs €19.90/yr",
   },
   description:
-    "SniperBot Italia vs Elite FUT SNIPER: compare an Italian-language bot at €29.98 with Elite's €19.90/year extension, auto bidding and free trial.",
+    "Compare SniperBot Italia (€14.98/mo or €29.98/season PC/mobile, Telegram group) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, 2-day free trial).",
   keywords: [
     "sniperbot italia",
-    "sniperbotitalia",
-    "sniperbot italia recensione",
     "sniperbotitalia.it",
+    "sniperbot italia prezzo",
     "sniperbot italia vs elite fut sniper",
-    "sniperbot fc 27",
-    "ea fc 27 autobuyer",
+    "sniperbot italia recensione",
+    "sniperbot italia alternativa",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/sniperbotitalia-vs-elitefutbot" },
   openGraph: {
-    title: "SniperBot Italia vs Elite FUT SNIPER: 2026 Review",
+    title: "SniperBot Italia vs Elite: €29.98 Season vs €19.90/yr",
     description:
-      "SniperBot Italia vs Elite FUT SNIPER: compare an Italian-language bot at €29.98 with Elite's €19.90/year extension, auto bidding and free trial.",
+      "Compare SniperBot Italia (€14.98/mo or €29.98/season PC/mobile, Telegram group) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, 2-day free trial).",
     url: "https://www.elitefutbot.com/sniperbotitalia-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "SniperBot Italia vs Elite FUT SNIPER: 2026 Review",
+    title: "SniperBot Italia vs Elite: €29.98 Season vs €19.90/yr",
     description:
-      "SniperBot Italia vs Elite FUT SNIPER: compare an Italian-language bot at €29.98 with Elite's €19.90/year extension, auto bidding and free trial.",
+      "Compare SniperBot Italia (€14.98/mo or €29.98/season PC/mobile, Telegram group) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, 2-day free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
