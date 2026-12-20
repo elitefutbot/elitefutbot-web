@@ -44,14 +44,14 @@ interface AffiliatePageClientProps {
 
 export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) {
   const [referrals, setReferrals] = useState(100);
-  const [priceTier, setPriceTier] = useState<20 | 35>(20);
+  const [planRate, setPlanRate] = useState<50 | 60>(50);
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [copiedLink, setCopiedLink] = useState(false);
 
-  // Commission calculations
-  const commissionPercentage = referrals >= 250 ? 60 : 50;
-  const revenuePerSale = (priceTier * (commissionPercentage / 100)).toFixed(2);
-  const monthlyEarnings = (referrals * priceTier * (commissionPercentage / 100)).toFixed(2);
+  const PRO_PRICE = 19.9;
+  const commissionPercentage = referrals >= 250 || planRate === 60 ? 60 : 50;
+  const revenuePerSale = (PRO_PRICE * (commissionPercentage / 100)).toFixed(2);
+  const monthlyEarnings = (referrals * PRO_PRICE * (commissionPercentage / 100)).toFixed(2);
   const annualEarnings = (parseFloat(monthlyEarnings) * 12).toFixed(2);
   const sliderProgress = `${((referrals - 5) / (500 - 5)) * 100}%`;
 
@@ -60,7 +60,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
       return {
         name: "VIP Creator Tier",
         rate: "60% RevShare",
-        cut: priceTier === 20 ? "$12.00 / sale" : "$21.00 / sale",
+        cut: "€11.94 / sale",
         perk: "Custom Promo Code + Up to 60% RevShare + Upfront Paid Video Sponsorships + Free Giveaways",
         color: "text-primary",
         border: "border-primary/50",
@@ -73,7 +73,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
       return {
         name: "Gold Ambassador",
         rate: "50% RevShare",
-        cut: priceTier === 20 ? "$10.00 / sale" : "$17.50 / sale",
+        cut: "€9.95 / sale",
         perk: "Custom Follower Discount Code + Instant Daily Payouts + Dedicated Account Manager",
         color: "text-amber-400",
         border: "border-amber-500/40",
@@ -86,8 +86,8 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
       return {
         name: "Silver Partner",
         rate: "50% RevShare",
-        cut: priceTier === 20 ? "$10.00 / sale" : "$17.50 / sale",
-        perk: "Free Lifetime Pro Bot License + Ready-Made Media Kits, Video Overlays & Graphics",
+        cut: "€9.95 / sale",
+        perk: "Free Pro Bot License + Ready-Made Media Kits, Video Overlays & Graphics",
         color: "text-blue-400",
         border: "border-blue-500/40",
         badgeBg: "bg-blue-500/15 text-blue-300 border-blue-500/40 shadow-[0_0_15px_rgba(59,130,246,0.2)]",
@@ -98,8 +98,8 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
     return {
       name: "Starter Partner",
       rate: "50% RevShare",
-      cut: priceTier === 20 ? "$10.00 / sale" : "$17.50 / sale",
-      perk: "50% Standard Lifetime Commission on all licenses ($10/sale now, $17.50/sale at $35)",
+      cut: "€9.95 / sale",
+      perk: "50% Standard Lifetime Commission on €19.90/yr Pro plans (€9.95/sale; €11.94/sale at 60% VIP)",
       color: "text-gray-300",
       border: "border-white/10",
       badgeBg: "bg-white/10 text-gray-200 border-white/20",
@@ -153,7 +153,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               
               {/* Subtitle */}
               <p className="text-gray-300 text-lg sm:text-xl leading-relaxed font-medium">
-                Earn <span className="text-primary font-bold">50% lifetime commission</span> (<span className="text-white font-bold">$10.00 to $17.50+ per sale</span>) promoting the #1 FC 26 &amp; FC 27 Bot. Insane conversion rates. Instant <span className="text-emerald-400 font-bold">Daily Payouts</span> via Crypto &amp; PayPal.
+                Earn <span className="text-primary font-bold">50% lifetime commission</span> (<span className="text-white font-bold">€9.95 to €11.94 per Pro sale</span>{" "}on €19.90/yr) promoting Elite FUT SNIPER for EA FC 26 &amp; FC 27. Daily payouts via Crypto &amp; PayPal.
               </p>
               
               {/* Action Buttons */}
@@ -208,7 +208,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
                     <DollarSign className="w-3.5 h-3.5 text-primary" />
                     <span className="text-[10px] text-gray-300 font-bold uppercase tracking-wider">Cut Per Sale</span>
                   </div>
-                  <div className="text-2xl font-black text-primary font-technical">$10–$17.50</div>
+                  <div className="text-2xl font-black text-primary font-technical">€9.95–€11.94</div>
                 </div>
               </div>
 
@@ -268,9 +268,9 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
                     </div>
 
                     {[
-                      { user: "FC_SnipingKing", amount: "+$17.50", time: "2m ago", plan: "FC 27 Pro License", platform: "YT", color: "bg-red-500/20 text-red-400 border-red-500/30" },
-                      { user: "UltimateTrader99", amount: "+$17.50", time: "14m ago", plan: "FC 26/27 Pro License", platform: "TT", color: "bg-pink-500/20 text-pink-400 border-pink-500/30" },
-                      { user: "FUT_SniperGod", amount: "+$10.00", time: "1h ago", plan: "Launch License ($20)", platform: "DC", color: "bg-indigo-500/20 text-indigo-400 border-indigo-500/30" },
+                      { user: "FC_SnipingKing", amount: "+€11.94", time: "2m ago", plan: "Pro Annual (VIP 60%)", platform: "YT", color: "bg-red-500/20 text-red-400 border-red-500/30" },
+                      { user: "UltimateTrader99", amount: "+€9.95", time: "14m ago", plan: "Pro Annual (€19.90/yr)", platform: "TT", color: "bg-pink-500/20 text-pink-400 border-pink-500/30" },
+                      { user: "FUT_SniperGod", amount: "+€9.95", time: "1h ago", plan: "Pro Annual (€19.90/yr)", platform: "DC", color: "bg-indigo-500/20 text-indigo-400 border-indigo-500/30" },
                     ].map((tx, i) => (
                       <div key={i} className="flex items-center justify-between p-3 rounded-xl bg-white/[0.02] border border-white/5 hover:bg-white/[0.05] transition-colors hover:border-primary/30">
                         <div className="flex items-center gap-3">
@@ -345,7 +345,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
             Calculate Your <span className="text-primary">Daily &amp; Monthly Payout</span>
           </h2>
           <p className="text-gray-300 text-sm sm:text-base max-w-2xl mx-auto mt-3 font-medium">
-            Switch between current launch pricing ($20 / $10 cut) and upcoming release ($35 / $17.50 cut) with instant daily payouts.
+            Switch between Standard 50% RevShare (€9.95/sale on €19.90/yr Pro) and VIP Creator 60% (€11.94/sale) with daily payouts.
           </p>
         </div>
 
@@ -355,37 +355,37 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
 
           <div className="space-y-8 relative z-10">
 
-            {/* Price Switcher Segmented Control */}
-            <div className="bg-black/70 border border-white/15 p-1.5 rounded-2xl flex flex-col sm:flex-row gap-2 max-w-xl mx-auto" role="group" aria-label="Select Pricing Tier">
+            {/* Commission Tier Switcher */}
+            <div className="bg-black/70 border border-white/15 p-1.5 rounded-2xl flex flex-col sm:flex-row gap-2 max-w-xl mx-auto" role="group" aria-label="Select Commission Tier">
               <button
                 type="button"
-                onClick={() => setPriceTier(20)}
-                aria-pressed={priceTier === 20}
+                onClick={() => setPlanRate(50)}
+                aria-pressed={planRate === 50}
                 className={`flex-1 py-3.5 px-4 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer min-h-[48px] ${
-                  priceTier === 20
+                  planRate === 50
                     ? "bg-primary text-dark shadow-[0_0_20px_rgba(204,255,0,0.35)]"
                     : "text-gray-300 hover:text-white hover:bg-white/5"
                 }`}
               >
-                <span>Launch Price ($20)</span>
-                <span className={`text-[10px] px-2 py-0.5 rounded font-bold ${priceTier === 20 ? "bg-black/20 text-black" : "bg-primary/10 text-primary"}`}>
-                  $10.00 / Sale
+                <span>Standard (50%)</span>
+                <span className={`text-[10px] px-2 py-0.5 rounded font-bold ${planRate === 50 ? "bg-black/20 text-black" : "bg-primary/10 text-primary"}`}>
+                  €9.95 / Sale
                 </span>
               </button>
 
               <button
                 type="button"
-                onClick={() => setPriceTier(35)}
-                aria-pressed={priceTier === 35}
+                onClick={() => setPlanRate(60)}
+                aria-pressed={planRate === 60}
                 className={`flex-1 py-3.5 px-4 rounded-xl text-xs sm:text-sm font-black uppercase tracking-wider transition-all flex items-center justify-center gap-2 cursor-pointer min-h-[48px] ${
-                  priceTier === 35
+                  planRate === 60
                     ? "bg-emerald-400 text-dark shadow-[0_0_20px_rgba(52,211,153,0.35)]"
                     : "text-gray-300 hover:text-white hover:bg-white/5"
                 }`}
               >
-                <span>Official Price ($35)</span>
-                <span className={`text-[10px] px-2 py-0.5 rounded font-bold ${priceTier === 35 ? "bg-black/20 text-black" : "bg-emerald-500/10 text-emerald-400"}`}>
-                  $17.50 / Sale
+                <span>VIP Creator (60%)</span>
+                <span className={`text-[10px] px-2 py-0.5 rounded font-bold ${planRate === 60 ? "bg-black/20 text-black" : "bg-emerald-500/10 text-emerald-400"}`}>
+                  €11.94 / Sale
                 </span>
               </button>
             </div>
@@ -460,10 +460,10 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               <div className="p-6 rounded-2xl bg-[#161616] border border-white/10 text-center flex flex-col justify-center shadow-sm">
                 <div className="text-xs font-bold text-gray-300 uppercase tracking-widest mb-2">Revenue Per Sale</div>
                 <div className="text-3xl sm:text-4xl font-black text-white font-technical">
-                  ${revenuePerSale}
+                  €{revenuePerSale}
                 </div>
                 <div className="text-[11px] text-gray-300 mt-2 font-medium">
-                  {commissionPercentage}% cut on ${priceTier} license
+                  {commissionPercentage}% cut on €{PRO_PRICE.toFixed(2)}/yr Pro
                 </div>
               </div>
 
@@ -473,7 +473,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
                   <span>ESTIMATED MONTHLY PAYOUT</span>
                 </div>
                 <div className="text-4xl sm:text-5xl font-black text-primary font-technical drop-shadow-[0_0_15px_rgba(204,255,0,0.35)]">
-                  ${monthlyEarnings}
+                  €{monthlyEarnings}
                 </div>
                 <div className="text-xs text-emerald-400 font-bold mt-2 flex items-center justify-center gap-1">
                   <DollarSign className="w-4 h-4 text-emerald-400" />
@@ -484,7 +484,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               <div className="p-6 rounded-2xl bg-[#161616] border border-white/10 text-center flex flex-col justify-center shadow-sm">
                 <div className="text-xs font-bold text-gray-300 uppercase tracking-widest mb-2">Projected Annual Total</div>
                 <div className="text-3xl sm:text-4xl font-black text-emerald-400 font-technical">
-                  ${annualEarnings}
+                  €{annualEarnings}
                 </div>
                 <div className="text-[11px] text-gray-300 mt-2 font-medium">
                   12-month passive creator income
@@ -498,7 +498,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               <div className="flex items-center gap-2">
                 <Percent className="w-4 h-4 text-primary" />
                 <span>
-                  <strong>Formula:</strong> {referrals} Sales × ${priceTier}.00 × {commissionPercentage}% Commission = <span className="text-primary font-bold font-technical">${monthlyEarnings} / Month</span>
+                  <strong>Formula:</strong> {referrals} Sales × €{PRO_PRICE.toFixed(2)} × {commissionPercentage}% Commission = <span className="text-primary font-bold font-technical">€{monthlyEarnings} / Month</span>
                 </span>
               </div>
               <Link
@@ -585,7 +585,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
                 </div>
                 <h3 className="text-xl font-bold text-white mb-2">YouTube Channels</h3>
                 <p className="text-gray-300 text-xs leading-relaxed mb-5">
-                  Post FC 27 filter setup tutorials, SBC solver walkthroughs, or trade reviews. Put your affiliate link in pinned comments and video descriptions.
+                  Post FC 27 filter setup tutorials, price-badge walkthroughs, or trade reviews. Put your affiliate link in pinned comments and video descriptions.
                 </p>
                 <ul className="space-y-2.5 mb-6 text-xs text-gray-300">
                   <li className="flex items-center gap-2">
@@ -690,7 +690,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               </div>
               <div>
                 <blockquote className="text-base sm:text-lg text-gray-200 leading-relaxed font-medium">
-                  Elite FUT SNIPER has the highest conversion rate I have ever seen in the FIFA &amp; FC 27 trading niche. The instant daily payouts have never missed a beat, and my Discord members love it because the 100% local Chrome extension keeps their EA accounts completely safe with zero bans.
+                  Elite FUT SNIPER has the highest conversion rate I have ever seen in the FIFA &amp; FC 27 trading niche. The instant daily payouts have never missed a beat, and my Discord members love the 1-click Chrome Web Store install and 100% local pacing.
                 </blockquote>
                 <div className="mt-5 text-xs text-gray-300 font-bold uppercase tracking-widest flex flex-wrap items-center gap-2.5">
                   <span className="text-white font-black text-sm">Matt D.</span>
@@ -713,7 +713,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
                 <div className="text-xs font-black uppercase tracking-widest text-primary mb-1">VIP CREATOR PROGRAM</div>
                 <h3 className="text-lg sm:text-xl font-bold text-white">Got 5,000+ Followers or Discord Members?</h3>
                 <p className="text-xs sm:text-sm text-gray-300">
-                  Qualify for <span className="text-primary font-bold">60% RevShare ($12 to $21/sale)</span>, upfront video sponsorship fees, and free community bot giveaways.
+                  Qualify for <span className="text-primary font-bold">60% RevShare (€11.94/sale)</span>, upfront video sponsorship fees, and free community bot giveaways.
                 </p>
               </div>
             </div>
@@ -761,7 +761,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
             </p>
             <div className="mt-8 inline-flex items-center gap-2 text-xs font-bold text-primary bg-primary/10 border border-primary/20 px-3.5 py-1.5 rounded-lg">
               <Lock className="w-3.5 h-3.5" />
-              <span>100% Account Safety = Unmatched Conversion Rate</span>
+              <span>Zero EA Password Sharing Builds Buyer Trust</span>
             </div>
           </div>
 
@@ -776,14 +776,14 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
             </p>
           </div>
 
-          {/* Card 3: AI SBC Solver */}
+          {/* Card 3: Chrome Web Store + Free Trial */}
           <div className="bg-[#111111] border border-white/10 rounded-[2.5rem] p-8 sm:p-10 group hover:border-primary/40 transition-colors shadow-md">
             <div className="w-14 h-14 rounded-2xl bg-primary/10 border border-primary/25 flex items-center justify-center text-primary mb-6">
               <Bot className="w-7 h-7" />
             </div>
-            <h3 className="text-2xl font-bold text-white mb-3">AI SBC Solver Included</h3>
+            <h3 className="text-2xl font-bold text-white mb-3">Chrome Web Store + 2-Day Trial</h3>
             <p className="text-gray-300 text-sm leading-relaxed font-medium">
-              Features the world&apos;s first in-browser AI SBC Solver that automatically calculates cheapest combinations and buys them with 1 click. Massive perceived value.
+              1-click install directly from the Chrome Web Store with a free 2-day trial (no card required) — frictionless onboarding that turns clicks into active subscribers.
             </p>
           </div>
 
@@ -794,7 +794,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
             </div>
             <h3 className="text-2xl font-bold text-white mb-3">Anti-Ban Behavioral Jitter Architecture</h3>
             <p className="text-gray-300 text-sm leading-relaxed max-w-2xl font-medium">
-              Randomized delays, humanized mouse movements, and natural cooldowns mimic organic player behavior. Zero automated bans ensure your followers thank you rather than blame you.
+              Randomized delays, humanized mouse movements, and natural cooldowns vary timing to reduce detection risk (though any automation carries risk under EA&apos;s terms).
             </p>
           </div>
 
@@ -839,7 +839,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
                   <tr className="hover:bg-white/[0.02] transition-colors">
                     <th scope="row" className="py-5 px-7 font-semibold text-white">Revenue Per Sale</th>
                     <td className="py-5 px-7 text-center font-bold text-primary bg-primary/5 border-x border-primary/10">
-                      $10.00 (Launch) → $17.50 (Regular)
+                      €9.95 (50%) → €11.94 (60% VIP)
                     </td>
                     <td className="py-5 px-7 text-center text-gray-300">$2.00 – $5.00</td>
                   </tr>
@@ -934,7 +934,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
             </div>
             <h3 className="text-2xl font-bold text-white mb-3">Collect 50% Daily</h3>
             <p className="text-gray-300 text-sm leading-relaxed font-medium">
-              Earn $10.00 to $17.50+ on every single sale. Withdraw your earnings daily via Crypto (USDT), PayPal, or Direct Bank Wire.
+              Earn €9.95 to €11.94 per Pro sale (€19.90/yr). Withdraw your earnings daily via Crypto (USDT), PayPal, or Direct Bank Wire.
             </p>
           </div>
 
@@ -1001,7 +1001,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               Ready to Earn <span className="text-primary">50% Lifetime Commission?</span>
             </h2>
             <p className="text-gray-300 text-sm sm:text-base max-w-xl mx-auto mb-8 font-medium">
-              Start earning $10.00 to $17.50+ per sale today with instant daily payouts. Instant approval for YouTube, TikTok, Twitch, and Discord creators.
+              Start earning €9.95 to €11.94 per Pro sale today with daily payouts. Instant approval for YouTube, TikTok, Twitch, and Discord creators.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
               <Link

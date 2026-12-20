@@ -4,23 +4,22 @@ import { eafcSnipingBotData } from "@/data/competitors/eafcsnipingbot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "EAFC Sniping Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "EAFC Sniping Bot vs Elite FUT SNIPER: 12h vs 48h Trial",
   },
   description:
-    "EAFC Sniping Bot vs Elite FUT SNIPER: compare a one-time FC 27 license and 12-hour trial with Elite's €19.90/year extension and 2-day trial.",
+    "EAFC Sniping Bot offers a 12h trial, FUTWIZ/FUTBIN pricing & Telegram alerts on a one-time FC 27 pass. Compare with Elite FUT SNIPER (€19.90/yr, 48h trial).",
   keywords: [
-    "eafc sniping bot",
-    "eafcsnipingbot",
-    "eafcsnipingbot.com",
-    "eafc sniping bot review",
-    "eafc sniping bot vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "eafcsnipingbot vs elite fut sniper",
+    "eafcsnipingbot review",
+    "eafcsnipingbot pricing",
+    "eafcsnipingbot free trial",
+    "eafcsnipingbot alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/eafcsnipingbot-vs-elitefutbot" },
   openGraph: {
-    title: "EAFC Sniping Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "EAFC Sniping Bot vs Elite FUT SNIPER: 12h vs 48h Trial",
     description:
-      "EAFC Sniping Bot vs Elite FUT SNIPER: compare a one-time FC 27 license and 12-hour trial with Elite's €19.90/year extension and 2-day trial.",
+      "EAFC Sniping Bot offers a 12h trial, FUTWIZ/FUTBIN pricing & Telegram alerts on a one-time FC 27 pass. Compare with Elite FUT SNIPER (€19.90/yr, 48h trial).",
     url: "https://www.elitefutbot.com/eafcsnipingbot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -28,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EAFC Sniping Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "EAFC Sniping Bot vs Elite FUT SNIPER: 12h vs 48h Trial",
     description:
-      "EAFC Sniping Bot vs Elite FUT SNIPER: compare a one-time FC 27 license and 12-hour trial with Elite's €19.90/year extension and 2-day trial.",
+      "EAFC Sniping Bot offers a 12h trial, FUTWIZ/FUTBIN pricing & Telegram alerts on a one-time FC 27 pass. Compare with Elite FUT SNIPER (€19.90/yr, 48h trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

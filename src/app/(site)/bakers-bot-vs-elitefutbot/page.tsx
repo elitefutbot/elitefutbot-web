@@ -4,27 +4,23 @@ import { bakersBotData } from "@/data/competitors/bakers-bot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Baker's Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Baker's Bot vs Elite FUT SNIPER: £25.50+ vs €19.90/yr",
   },
   description:
-    "Honest Baker's Bot vs Elite FUT SNIPER review: sub-20ms speed, 0 bans, clean Side Panel HUD & AI SBC solver for EA FC 27.",
+    "Baker's Bot costs £25.50/365d (+£9.99/mo Pro) with a live SBC Solver & no trial. Compare it against Elite FUT SNIPER (€19.90/yr, 2-day free trial).",
   keywords: [
-    "baker's bot",
-    "bakers bot",
-    "bakers-bot.com",
+    "bakers bot vs elite fut sniper",
+    "bakers bot pricing",
+    "bakers bot review",
+    "bakers bot pro add-on",
     "bakers bot alternative",
-    "bakers bot vs elitefutbot",
-    "bakers bot ban",
-    "fc 26 sniping bot",
-    "fc 27 sniping bot",
-    "fut autobuyer",
-    "ai sbc solver",
+    "bakers bot free trial",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/bakers-bot-vs-elitefutbot" },
   openGraph: {
-    title: "Baker's Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Baker's Bot vs Elite FUT SNIPER: £25.50+ vs €19.90/yr",
     description:
-      "Honest Baker's Bot vs Elite FUT SNIPER review: sub-20ms speed, 0 bans, clean Side Panel HUD & AI SBC solver for EA FC 27.",
+      "Baker's Bot costs £25.50/365d (+£9.99/mo Pro) with a live SBC Solver & no trial. Compare it against Elite FUT SNIPER (€19.90/yr, 2-day free trial).",
     url: "https://www.elitefutbot.com/bakers-bot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Baker's Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Baker's Bot vs Elite FUT SNIPER: £25.50+ vs €19.90/yr",
     description:
-      "Honest Baker's Bot vs Elite FUT SNIPER review: sub-20ms speed, 0 bans, clean Side Panel HUD & AI SBC solver for EA FC 27.",
+      "Baker's Bot costs £25.50/365d (+£9.99/mo Pro) with a live SBC Solver & no trial. Compare it against Elite FUT SNIPER (€19.90/yr, 2-day free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

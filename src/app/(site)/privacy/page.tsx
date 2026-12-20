@@ -3,11 +3,11 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
-  description: "Read the Privacy Policy for Elite FUT SNIPER. Learn how we collect, use, and safeguard personal information, 2-day trial eligibility data, and transaction records.",
+  description: "Read Elite FUT SNIPER's Privacy Policy: how we collect, use, and safeguard account data, 2-day trial eligibility, Chrome permissions, and billing.",
   alternates: { canonical: "https://www.elitefutbot.com/privacy" },
   openGraph: {
     title: "Privacy Policy | Elite FUT SNIPER",
-    description: "Read the Privacy Policy for Elite FUT SNIPER. Learn how we collect, use, and safeguard personal information, 2-day trial eligibility data, and transaction records.",
+    description: "Read Elite FUT SNIPER's Privacy Policy: how we collect, use, and safeguard account data, 2-day trial eligibility, Chrome permissions, and billing.",
     url: "https://www.elitefutbot.com/privacy",
     siteName: "Elite FUT SNIPER",
     type: "website",

@@ -4,23 +4,22 @@ import { fcEnhancerData } from "@/data/competitors/fcenhancer";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FC Enhancer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FC Enhancer vs Elite FUT SNIPER: SBC Toolkit vs Trading",
   },
   description:
-    "FC27 Enhancer vs Elite FUT SNIPER: a 200,000-user SBC and shortcuts toolkit compared with an automated trading extension at €19.90/year.",
+    "FC27 Enhancer (~200k users, 4.5★) dominates SBCs, Evos & shortcuts (FUTNext IAP ~$10/mo). Compare with Elite FUT SNIPER (€19.90/yr sniping & bidding).",
   keywords: [
-    "fc enhancer",
-    "fc27 enhancer",
-    "fcenhancer",
-    "fc enhancer review",
-    "fc enhancer vs elite fut sniper",
-    "ea fc 27 sbc solver",
+    "fcenhancer vs elite fut sniper",
+    "fc27 enhancer review",
+    "futnext pricing",
+    "fc enhancer autobuyer",
+    "fc enhancer alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/fcenhancer-vs-elitefutbot" },
   openGraph: {
-    title: "FC Enhancer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FC Enhancer vs Elite FUT SNIPER: SBC Toolkit vs Trading",
     description:
-      "FC27 Enhancer vs Elite FUT SNIPER: a 200,000-user SBC and shortcuts toolkit compared with an automated trading extension at €19.90/year.",
+      "FC27 Enhancer (~200k users, 4.5★) dominates SBCs, Evos & shortcuts (FUTNext IAP ~$10/mo). Compare with Elite FUT SNIPER (€19.90/yr sniping & bidding).",
     url: "https://www.elitefutbot.com/fcenhancer-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -28,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FC Enhancer vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FC Enhancer vs Elite FUT SNIPER: SBC Toolkit vs Trading",
     description:
-      "FC27 Enhancer vs Elite FUT SNIPER: a 200,000-user SBC and shortcuts toolkit compared with an automated trading extension at €19.90/year.",
+      "FC27 Enhancer (~200k users, 4.5★) dominates SBCs, Evos & shortcuts (FUTNext IAP ~$10/mo). Compare with Elite FUT SNIPER (€19.90/yr sniping & bidding).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

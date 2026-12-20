@@ -5,7 +5,7 @@ import { CheckCircle2, Zap, ArrowRight, ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Official Links & Socials",
-  description: "Start your 2-day free trial for the #1 FC 27 sniping bot & autobuyer. Connect on Discord, TikTok, Instagram, X/Twitter, and Telegram.",
+  description: "Install Elite FUT SNIPER v1.0.23 from the Chrome Web Store, start a 2-day free trial, and connect on Discord, TikTok, Instagram, X, and Telegram.",
   alternates: {
     canonical: "https://www.elitefutbot.com/bio",
   },
@@ -28,10 +28,10 @@ export const metadata: Metadata = {
 
 export default function BioPage() {
   const featuredAction = {
-    title: "Claim Free Beta Access",
-    subtitle: "20ms local Chrome extension bot for FC 26 & FC 27",
-    href: "/#pricing",
-    badge: "FREE BETA",
+    title: "Start 2-Day Free Trial",
+    subtitle: "Local Chrome extension (v1.0.23) for EA FC 27 & FC 26 — no card required",
+    href: "/fut-sniping-bot-free-trial",
+    badge: "FREE TRIAL",
     icon: "bolt"
   };
 
@@ -53,7 +53,7 @@ export default function BioPage() {
     {
       title: "Follow Our TikTok",
       subtitle: "Watch daily FC 26 & FC 27 sniping bot clips & results",
-      handle: "@elitefutbotx",
+      handle: "@elitefutbot",
       href: "https://www.tiktok.com/@elitefutbot",
       badge: "CLIPS",
       icon: (
@@ -108,22 +108,41 @@ export default function BioPage() {
 
   const tools = [
     {
-      title: "Earn 50% Lifetime Commission",
-      desc: "Promote Elite FUT SNIPER & keep half of subscription fees",
-      href: "/affiliate",
-      badge: "50% REVSHARE"
+      title: "Install on Chrome Web Store",
+      desc: "Official v1.0.23 extension with Side Panel HUD & live price badges",
+      href: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk",
+      badge: "CHROME",
+      external: true
     },
     {
-      title: "AI SBC Solver Hub",
-      desc: "Solve and submit squad building challenges automatically",
-      href: "/ai-sbc-solver",
-      badge: "AI TOOL"
+      title: "Install & Setup Guide",
+      desc: "Step-by-step setup for EA FC 27 & FC 26 Web App",
+      href: "/install",
+      badge: "SETUP"
     },
     {
       title: "EA FC Tax & Profit Calculator",
       desc: "Calculate EA 5% tax and net profits in 1 click",
       href: "/tools/tax-calculator",
       badge: "FREE"
+    },
+    {
+      title: "FC 27 Sniping Guide",
+      desc: "Filters, bidding basics, tax math, and risk-reduction tips",
+      href: "/tools/sniping-guide",
+      badge: "GUIDE"
+    },
+    {
+      title: "Compare Trading Bots",
+      desc: "Side-by-side reviews of FC 27 sniping bots and tools",
+      href: "/tools/comparison-guide",
+      badge: "REVIEWS"
+    },
+    {
+      title: "Earn 50% Lifetime Commission",
+      desc: "Promote Elite FUT SNIPER & keep half of subscription fees",
+      href: "/affiliate",
+      badge: "50% REVSHARE"
     },
     {
       title: "Contact Support Team",
@@ -145,9 +164,9 @@ export default function BioPage() {
       "alternateName": "EliteFUTBot",
       "url": "https://www.elitefutbot.com",
       "image": "https://www.elitefutbot.com/logo-elite.png",
-      "description": "The World's Fastest FC 26 & FC 27 Sniping Bot & Autobuyer Suite.",
+      "description": "Local Chrome Web Store extension for EA FC 27 & FC 26 with auto-sniping, auto-bidding, and tax-aware relisting.",
       "sameAs": [
-        "https://www.tiktok.com/@elitefutbotx",
+        "https://www.tiktok.com/@elitefutbot",
         "https://www.instagram.com/elitefutbot/",
         "https://x.com/FutSnipeBot",
         "https://discord.gg/Rkb9nF6WG6",
@@ -193,7 +212,7 @@ export default function BioPage() {
                 Elite FUT <span className="text-primary italic">SNIPER</span>
               </h1>
               <p className="text-xs text-gray-400 mt-1 max-w-xs mx-auto font-medium">
-                The World&apos;s Fastest EA FC 27 Sniping Bot &amp; Autobuyer Suite
+                Local Chrome Extension for EA FC 27 &amp; FC 26 Trading
               </p>
             </div>
           </div>
@@ -270,30 +289,48 @@ export default function BioPage() {
               Tools &amp; Partners
             </h2>
             <div className="grid grid-cols-1 gap-2.5">
-              {tools.map((t) => (
-                <Link
-                  key={t.href}
-                  href={t.href}
-                  className="group flex items-center justify-between p-3.5 rounded-xl bg-white/[0.01] hover:bg-white/[0.04] border border-white/5 hover:border-white/15 transition-all duration-300"
-                >
-                  <div className="text-left">
-                    <div className="flex items-center gap-2">
-                      <span className="font-bold text-xs text-gray-200 group-hover:text-white transition-colors">
-                        {t.title}
-                      </span>
-                      {t.badge && (
-                        <span className="text-[8px] font-black tracking-wider uppercase px-1.5 py-0.5 bg-white/5 border border-white/10 rounded text-gray-400">
-                          {t.badge}
+              {tools.map((t) => {
+                const content = (
+                  <>
+                    <div className="text-left">
+                      <div className="flex items-center gap-2">
+                        <span className="font-bold text-xs text-gray-200 group-hover:text-white transition-colors">
+                          {t.title}
                         </span>
-                      )}
+                        {t.badge && (
+                          <span className="text-[8px] font-black tracking-wider uppercase px-1.5 py-0.5 bg-white/5 border border-white/10 rounded text-gray-400">
+                            {t.badge}
+                          </span>
+                        )}
+                      </div>
+                      <p className="text-[10px] text-gray-400 group-hover:text-gray-400 transition-colors mt-0.5 font-medium">
+                        {t.desc}
+                      </p>
                     </div>
-                    <p className="text-[10px] text-gray-400 group-hover:text-gray-400 transition-colors mt-0.5 font-medium">
-                      {t.desc}
-                    </p>
-                  </div>
-                  <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-primary transition-colors group-hover:translate-x-1 transition-transform" />
-                </Link>
-              ))}
+                    <ArrowRight className="w-4 h-4 text-gray-400 group-hover:text-primary transition-colors group-hover:translate-x-1 transition-transform" />
+                  </>
+                );
+                const cls = "group flex items-center justify-between p-3.5 rounded-xl bg-white/[0.01] hover:bg-white/[0.04] border border-white/5 hover:border-white/15 transition-all duration-300";
+                return t.external ? (
+                  <a
+                    key={t.href}
+                    href={t.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={cls}
+                  >
+                    {content}
+                  </a>
+                ) : (
+                  <Link
+                    key={t.href}
+                    href={t.href}
+                    className={cls}
+                  >
+                    {content}
+                  </Link>
+                );
+              })}
             </div>
           </div>
 
@@ -301,10 +338,10 @@ export default function BioPage() {
           <div className="p-4 rounded-xl bg-white/[0.01] border border-white/5 text-center space-y-1.5">
             <div className="flex items-center justify-center gap-2 text-xs font-bold text-gray-300">
               <ShieldCheck className="w-4 h-4 text-primary font-black" />
-              <span className="text-[11px]">100% Local Chrome Extension • Undetected Safety</span>
+              <span className="text-[11px]">100% Local Chrome Extension • Chrome Web Store</span>
             </div>
             <div className="text-[9px] text-gray-400 font-bold uppercase tracking-widest">
-              Trusted by 50,000+ FC Traders Worldwide
+              2-Day Free Trial • €19.90/yr Pro
             </div>
           </div>
         </div>

@@ -116,18 +116,78 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/sbc-solver",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/ai-sbc-solver",
+        destination: "/",
+        permanent: true,
+      },
+      {
         source: "/ai-sbc-solver/engineering",
-        destination: "/ai-sbc-solver",
+        destination: "/",
         permanent: true,
       },
       {
         source: "/ai-sbc-solver/tactical",
-        destination: "/ai-sbc-solver",
+        destination: "/",
         permanent: true,
       },
       {
         source: "/ai-sbc-solver/command",
-        destination: "/ai-sbc-solver",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/blog",
+        destination: "/tools/sniping-guide",
+        permanent: true,
+      },
+      {
+        source: "/article",
+        destination: "/tools/sniping-guide",
+        permanent: true,
+      },
+      {
+        source: "/article/tactical-intel",
+        destination: "/tools/sniping-guide",
+        permanent: true,
+      },
+      {
+        source: "/volt-velocity",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/links",
+        destination: "/",
+        permanent: true,
+      },
+      {
+        source: "/bakers-bot-developer",
+        destination: "/bakers-bot-vs-elitefutbot",
+        permanent: true,
+      },
+      {
+        source: "/futcoinbuddy-vs-elitefutbot",
+        destination: "/tools/comparison-guide",
+        permanent: true,
+      },
+      {
+        source: "/futdroid-vs-elitefutbot",
+        destination: "/tools/comparison-guide",
+        permanent: true,
+      },
+      {
+        source: "/futsnipingbot24-vs-elitefutbot",
+        destination: "/tools/comparison-guide",
+        permanent: true,
+      },
+      {
+        source: "/futtradebuddy-vs-elitefutbot",
+        destination: "/tools/comparison-guide",
         permanent: true,
       },
       {

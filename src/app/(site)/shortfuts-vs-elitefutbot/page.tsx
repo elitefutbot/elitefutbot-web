@@ -4,23 +4,24 @@ import { shortFutsData } from "@/data/competitors/shortfuts";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Shortfuts vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Shortfuts vs Elite FUT SNIPER: Hotkeys, $30 Pro & $50 Auto",
   },
   description:
-    "shortfuts vs Elite FUT SNIPER: a keyboard-shortcut extension compared with an automated sniping, bidding and relisting extension.",
+    "Compare Shortfuts (free hotkeys, $3.50/mo or $30/yr Pro, $50 Auto bot) with Elite FUT SNIPER (€19.90/yr all-in-one Chrome Web Store extension).",
   keywords: [
     "shortfuts",
-    "shortfuts review",
-    "shortfuts fut",
-    "shortfuts.com",
+    "shortfuts pricing",
+    "shortfuts auto $50",
+    "shortfuts premium",
     "shortfuts vs elite fut sniper",
-    "fut keyboard shortcuts",
+    "shortfuts pc market",
+    "shortfuts alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/shortfuts-vs-elitefutbot" },
   openGraph: {
-    title: "Shortfuts vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Shortfuts vs Elite FUT SNIPER: Hotkeys, $30 Pro & $50 Auto",
     description:
-      "shortfuts vs Elite FUT SNIPER: a keyboard-shortcut extension compared with an automated sniping, bidding and relisting extension.",
+      "Compare Shortfuts (free hotkeys, $3.50/mo or $30/yr Pro, $50 Auto bot) with Elite FUT SNIPER (€19.90/yr all-in-one Chrome Web Store extension).",
     url: "https://www.elitefutbot.com/shortfuts-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -28,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shortfuts vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Shortfuts vs Elite FUT SNIPER: Hotkeys, $30 Pro & $50 Auto",
     description:
-      "shortfuts vs Elite FUT SNIPER: a keyboard-shortcut extension compared with an automated sniping, bidding and relisting extension.",
+      "Compare Shortfuts (free hotkeys, $3.50/mo or $30/yr Pro, $50 Auto bot) with Elite FUT SNIPER (€19.90/yr all-in-one Chrome Web Store extension).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

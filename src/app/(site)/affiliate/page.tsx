@@ -3,15 +3,15 @@ import AffiliatePageClient from "./AffiliatePageClient";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Earn 50% Lifetime Commission: FUT Affiliate | Elite FUT Bot",
+    absolute: "FUT Affiliate Program: 50% RevShare | Elite FUT SNIPER",
   },
-  description: "Join the Elite FUT Bot Affiliate Program. Earn 50% lifetime recurring commission promoting the #1 FC 27 sniping bot. Instant daily crypto & wire payouts.",
+  description: "Earn 50% lifetime revshare (€9.95/yr per Pro sale at €19.90/yr, up to 60% for VIP creators) promoting Elite FUT SNIPER on EA FC 27 & FC 26.",
   alternates: {
     canonical: "https://www.elitefutbot.com/affiliate",
   },
   openGraph: {
-    title: "Earn 50% Lifetime Commission: FUT Affiliate | Elite FUT Bot",
-    description: "Earn 50% lifetime recurring commission promoting the world's fastest FC 27 sniping bot. Instant daily payouts and 90-day cookies.",
+    title: "FUT Affiliate Program: 50% RevShare | Elite FUT SNIPER",
+    description: "Earn 50% lifetime revshare (€9.95/yr per Pro sale at €19.90/yr, up to 60% for VIP creators) promoting Elite FUT SNIPER on EA FC 27 & FC 26.",
     url: "https://www.elitefutbot.com/affiliate",
     siteName: "Elite FUT SNIPER",
     type: "website",
@@ -20,14 +20,14 @@ export const metadata: Metadata = {
         url: "https://www.elitefutbot.com/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Elite FUT SNIPER Affiliate Program - Earn 50% Lifetime Commission",
+        alt: "Elite FUT SNIPER Affiliate Program - 50% RevShare",
       }
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Earn 50% Lifetime Commission: FUT Affiliate | Elite FUT Bot",
-    description: "Earn 50% lifetime commission promoting the fastest FC 27 sniping bot.",
+    title: "FUT Affiliate Program: 50% RevShare | Elite FUT SNIPER",
+    description: "Earn 50% lifetime revshare (€9.95/yr per Pro sale at €19.90/yr, up to 60% for VIP creators) promoting Elite FUT SNIPER on EA FC 27 & FC 26.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
@@ -36,11 +36,11 @@ export default function Page() {
   const faqs = [
     {
       q: "How does the 50% Lifetime Commission work for FC 26 & FC 27?",
-      a: "You earn a guaranteed 50% cut on every purchase made through your affiliate referral link or custom promo code. At our current launch price of $20, you earn $10.00 pure revenue per sale. When the price increases to $35, your payout automatically scales to $17.50 per sale! As long as referred users remain active or renew for upcoming seasons (FC 26 & FC 27), you continue to receive recurring 50% commission."
+      a: "You earn a guaranteed 50% cut on every purchase made through your affiliate referral link or custom promo code. On the current €19.90/year Pro plan, you earn €9.95 per annual sale (or €11.94/sale at the 60% VIP Creator tier). As long as referred users stay subscribed and renew across upcoming seasons, you continue to earn recurring 50% commission."
     },
     {
       q: "What is the current bot price and commission per sale?",
-      a: "Elite FUT SNIPER is currently priced at an introductory $20 flat license (earning you $10.00 revenue per sale). As we roll out advanced AI SBC solving and FC 27 modules, the price will increase to $35, delivering an enhanced $17.50 revenue per sale directly to your affiliate balance at 50% revshare."
+      a: "Elite FUT SNIPER Pro is currently priced at €19.90/year (cancel anytime; purchases are non-refundable), after a 2-day free trial with no card required. Standard affiliates earn 50% (€9.95 per Pro sale) and VIP Creators earn up to 60% (€11.94 per Pro sale)."
     },
     {
       q: "When and how do I receive my affiliate payouts?",
@@ -48,15 +48,15 @@ export default function Page() {
     },
     {
       q: "Are TikTok, YouTube, and Twitch content creators eligible for special VIP rates?",
-      a: "Yes! Content creators with active audiences on TikTok, YouTube, Twitch, Instagram, or Discord trading servers qualify for VIP Creator status. Perks include boosted commission rates up to 60% ($12 to $21+ per sale), custom follower promo discount codes, free lifetime bot review licenses, and upfront video sponsorship bonuses."
+      a: "Yes! Content creators with active audiences on TikTok, YouTube, Twitch, Instagram, or Discord trading servers qualify for VIP Creator status. Perks include boosted commission rates up to 60% (€11.94 per Pro sale), custom follower promo discount codes, free review licenses, and upfront video sponsorship bonuses."
     },
     {
       q: "What is the cookie tracking duration for referral links?",
-      a: "We offer an industry-leading 90-day cookie window with first-click/last-touch persistent tracking. If a visitor clicks your referral link and buys anytime within 90 days, you receive full 50% credit for the sale."
+      a: "We offer a 90-day cookie window with persistent tracking. If a visitor clicks your referral link and buys anytime within 90 days, you receive full 50% credit for the sale."
     },
     {
-      q: "Why does Elite FUT SNIPER have such a high conversion rate (14.8%+)?",
-      a: "Elite FUT SNIPER operates as a 100% local Chrome extension that never requires the user's EA account password or session tokens. Because it eliminates the security concerns associated with dangerous cloud bots while providing unmatched sub-20ms search speeds and a built-in AI SBC solver, traffic converts at over 14.8% on average."
+      q: "Why does Elite FUT SNIPER convert well with FC traders?",
+      a: "Elite FUT SNIPER is a 100% local Chrome extension installed directly from the Chrome Web Store that never asks for EA passwords or session cookies. With docked Side Panel controls, auto-sniping, auto-bidding, live FUTBIN/FUTGG price badges, 5% tax-aware relisting, and a 2-day no-card free trial, traders can test the extension before subscribing."
     },
     {
       q: "Do I need to pay to join the affiliate program?",
@@ -92,7 +92,7 @@ export default function Page() {
       {
         "@type": "Service",
         "name": "Elite FUT SNIPER Affiliate Program",
-        "description": "Earn 50% lifetime recurring commission promoting the #1 FC 26 & FC 27 sniping bot and autobuyer. $10 to $17.50+ revenue per sale with daily automated payouts.",
+        "description": "Earn 50% lifetime recurring commission (€9.95/yr per Pro sale at €19.90/yr, up to 60% for VIP creators) promoting Elite FUT SNIPER for EA FC 26 & FC 27.",
         "provider": {
           "@type": "Organization",
           "name": "Elite FUT SNIPER",

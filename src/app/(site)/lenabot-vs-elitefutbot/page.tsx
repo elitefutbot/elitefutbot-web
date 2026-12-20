@@ -4,24 +4,23 @@ import { lenaBotData } from "@/data/competitors/lenabot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Lena Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Lena Bot vs Elite FUT SNIPER: Console Farming vs Sniper",
   },
   description:
-    "Lena Bot vs Elite FUT SNIPER: console-farming software at $10 per console a month compared with Elite's €19.90/year Chrome extension.",
+    "Compare Lena Bot ($10/mo per console, Squad Battles AI, coin muling) with Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension).",
   keywords: [
     "lena bot",
-    "lenabot",
     "lenabot.com",
-    "lena bot review",
+    "lena bot pricing",
     "lena bot vs elite fut sniper",
-    "ea fc console farming",
-    "ea fc 27 autobuyer",
+    "console farming bot ea fc",
+    "lena bot alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/lenabot-vs-elitefutbot" },
   openGraph: {
-    title: "Lena Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Lena Bot vs Elite FUT SNIPER: Console Farming vs Sniper",
     description:
-      "Lena Bot vs Elite FUT SNIPER: console-farming software at $10 per console a month compared with Elite's €19.90/year Chrome extension.",
+      "Compare Lena Bot ($10/mo per console, Squad Battles AI, coin muling) with Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension).",
     url: "https://www.elitefutbot.com/lenabot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Lena Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Lena Bot vs Elite FUT SNIPER: Console Farming vs Sniper",
     description:
-      "Lena Bot vs Elite FUT SNIPER: console-farming software at $10 per console a month compared with Elite's €19.90/year Chrome extension.",
+      "Compare Lena Bot ($10/mo per console, Squad Battles AI, coin muling) with Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

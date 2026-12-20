@@ -1,30 +1,27 @@
 import type { Metadata } from "next";
 import CompetitorComparisonPage from "@/components/CompetitorComparisonPage";
-import { palEToolsData } from "@/data/competitors/paletools";
+import { paleToolsData } from "@/data/competitors/paletools";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Paletools vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Paletools vs Elite FUT SNIPER: Free Helper vs Autobuyer",
   },
   description:
-    "Paletools vs Elite FUT SNIPER review: audit manual hotkey delay, rapid keypress soft bans, and Elite's autonomous sub-20ms Chrome bot with AI solver.",
+    "Paletools is a free Web App helper with SBC tools and shortcuts; Elite FUT SNIPER (€19.90/yr) automates sniping and bidding. See when to use either.",
   keywords: [
     "paletools",
-    "paletools review",
+    "pale.tools",
     "paletools vs elite fut sniper",
     "paletools autobuyer",
-    "paletools ban risk",
-    "paletools alternative",
-    "ea fc 26 autonomous bot",
-    "ea fc 27 sniping bot",
-    "best ea fc autobuyer 2026",
-    "ai sbc solver extension",
+    "paledroid vs chrome extension",
+    "paletools sbc templates",
+    "paletools alternative for sniping",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/paletools-vs-elitefutbot" },
   openGraph: {
-    title: "Paletools vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Paletools vs Elite FUT SNIPER: Free Helper vs Autobuyer",
     description:
-      "Paletools vs Elite FUT SNIPER review: audit manual hotkey delay, rapid keypress soft bans, and Elite's autonomous sub-20ms Chrome bot with AI solver.",
+      "Paletools is a free Web App helper with SBC tools and shortcuts; Elite FUT SNIPER (€19.90/yr) automates sniping and bidding. See when to use either.",
     url: "https://www.elitefutbot.com/paletools-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,13 +29,13 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Paletools vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Paletools vs Elite FUT SNIPER: Free Helper vs Autobuyer",
     description:
-      "Paletools vs Elite FUT SNIPER review: audit manual hotkey delay, rapid keypress soft bans, and Elite's autonomous sub-20ms Chrome bot with AI solver.",
+      "Paletools is a free Web App helper with SBC tools and shortcuts; Elite FUT SNIPER (€19.90/yr) automates sniping and bidding. See when to use either.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
 
 export default function Page() {
-  return <CompetitorComparisonPage data={palEToolsData} />;
+  return <CompetitorComparisonPage data={paleToolsData} />;
 }

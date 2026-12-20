@@ -4,242 +4,152 @@ export const nokaFutData: CompetitorData = {
   slug: "nokafut-vs-elitefutbot",
   competitorName: "NokaFut",
   competitorType: "extension",
-  tagline: "NokaFut Is a Free Toolkit With Paid Tiers. Elite FUT SNIPER Is One Focused Trading Extension.",
-  summaryPassage: "NokaFut (nokafut.com) is a Spanish-language browser extension and iPhone/iPad app that adds tools to the EA FC 27 Web App: card prices, shortcuts, sniping tools, a free SBC solver called NOK-AI and duplicate management. Most features are free, PREMIUM starts at €5.99 per month and SUPERPREMIUM at €16.99 per month. Elite FUT SNIPER is a Chrome extension focused on sniping, bidding and relisting for €19.90/year with a free 2-day trial.",
-  verdict: "NokaFut is a broad toolkit with a generous free tier, which makes it hard to beat on price if you only need prices, shortcuts and SBC help. Elite FUT SNIPER is built for automated sniping, bidding and relisting, with one price of €19.90 a year. Many players could use both.",
+  tagline: "Freemium SBC & QoL toolkit (€0 / €34.99 / €16.99/mo) vs €19.90/yr dedicated sniper.",
+  summaryPassage:
+    "NokaFut (nokafut.com) is a freemium EA FC Web App and iOS companion extension: Free (€0) includes the unlimited NOK-AI SBC Solver and hourly prices, Premium (€5.99/mo or €34.99/yr) adds fast-buy, 20-min price refreshes, and NokaLimbo, and Super Premium starts at €16.99/mo. Elite FUT SNIPER (v1.0.23) is a €19.90/year Chrome Web Store extension focused on sniping, bidding, and FUTBIN/FUTGG badges, without an SBC solver.",
+  verdict:
+    "Pick NokaFut if you want a generous €0 Free tier with the NOK-AI SBC Solver, NokaCopy, CSV club exports, and iOS companion support—or do not mind paying €34.99/yr (Premium) or €16.99/mo (Super Premium) to bundle SBC solving with NokaLimbo and sniping helpers. Pick Elite FUT SNIPER if you do not need an SBC solver, want automated transfer-market sniping and bidding at €19.90/year (saving €15/yr vs NokaFut Premium), and prefer a clean Chrome Side Panel HUD.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
-  fc27SupportNote: "NokaFut's site is built around EA FC 27. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://nokafut.com/",
+  fc27SupportNote:
+    "NokaFut actively supports EA FC Web App and iOS companion workflows through tiered extensions. Elite FUT SNIPER updates automatically through the Chrome Web Store for EA FC 27 and FC 26.",
 
-  competitorOverview: "NokaFut is a browser extension, plus a separate iPhone and iPad app, that adds tools on top of the EA FC 27 Web App. The free tier lists card prices on each card, market tables and summaries, keyboard shortcuts, sniping tools with saved search filters and rules, an SBC solver called NOK-AI, duplicate management that sends duplicates to SBCs in bulk, and a template creator for SBC rules. Nokalimbo, which tracks the cards you have bought, is Premium. It also hosts a player database, SBC solution pages, evolutions and guides. It works on Chrome, Edge, Brave, Opera and Vivaldi on desktop, on Android browsers that support extensions, and on iPhone/iPad through its app. Plans are free, PREMIUM from €5.99 per month and SUPERPREMIUM from €16.99 per month, with cheaper annual plans. Its site warns that automations in the paid tiers go against EA's terms of use and are the user's responsibility.",
+  competitorOverview:
+    "NokaFut (`nokafut.com`) blends quality-of-life menu tools, SBC solving, and trading helpers across three clear tiers: Free (€0 forever with unlimited NOK-AI SBC Solver, tax calculators, shortcuts, and hourly price updates), Premium (€5.99/mo or €34.99/yr adding skip-confirmation fast buys, 20-minute bargain price updates, auto-relist, saved filters, and NokaLimbo unassigned storage), and Super Premium (from €16.99/mo for multi-slot automation). It also offers an iOS App Store companion alongside browser billing.",
 
   competitorPros: [
-    "Most features are free, with no sign-up needed",
-    "Free SBC solver (NOK-AI)",
-    "Prices on cards, shortcuts, duplicate management and a player database",
-    "Chrome Web Store install plus an iPhone/iPad app",
-    "Premium from €5.99 per month, cancel any time"
+    "Generous €0 Free forever tier includes the unlimited NOK-AI SBC Solver, CSV club export, and basic UI shortcuts",
+    "Premium (€34.99/yr) adds NokaLimbo unassigned storage, NokaCopy solution imports, duplicates-to-SBC, and pack-animation skipping",
+    "Offers an official iOS companion app option in addition to desktop browser extensions",
+    "Transparent three-tier public pricing page so buyers know exactly what each upgrade unlocks",
   ],
   competitorCons: [
-    "Advanced automation is in the paid tiers",
-    "SUPERPREMIUM starts at €16.99 per month",
-    "Its site and guides are mostly in Spanish",
-    "Its site does not describe a free trial of the paid tiers"
+    "Premium annual (€34.99/yr) costs €15.09 more per year than Elite FUT SNIPER (€19.90/yr)",
+    "Full higher-tier automation shifts into Super Premium at €16.99/month (~€169.90 across a 10-month FC season)",
+    "Feature set spreads across many QoL extras and tiers; desktop market controls inject into the Web App page",
+    "NokaFut itself notes EA Terms of Service risks for automated sniping and rapid Web App actions",
   ],
-
   elitePros: [
-    "Isolated Chrome Side Panel HUD docking cleanly beside the Web App with 0% DOM interference",
-    "Sub-20ms direct in-memory WebSocket response time that wins meta 59th-minute deals",
-    "Integrated neural AI SBC solver that evaluates club untradeables and auto-buys in sub-500ms",
-    "Humanization++ mode with authentic Bézier curve mouse dynamics and Gaussian jitter (0 bans to date)",
-    "Parallel multi-filter engine monitoring 15+ player targets simultaneously in one continuous loop",
-    "Dynamic batch repricing checking live market floors and automatically deducting 5% EA tax",
-    "Single transparent €19.90/year license covering both EA FC 26 and FC 27 with 24/7 VIP Discord support",
-    "Runs client-side in your own Chrome session",
+    "Underprices NokaFut Premium by €15.09/year (€19.90/yr vs €34.99/yr) and costs ~88% less than 10 months of Super Premium",
+    "Includes a 2-day no-card free trial of full sniping and bidding functionality before paying",
+    "Displays live FUTBIN and FUTGG price badges directly inside a focused Chrome Side Panel HUD",
+    "Unlocks multi-filter and consumables search, auto-bidding, batch 5% tax relisting, and profit logging in one tier",
+    "Ships as one unified Chrome Web Store extension (v1.0.23) with automatic updates instead of split Free/Premium/Super tiers",
+    "Humanization++ varies click timing and mouse trajectories to help lower detection risk",
   ],
   idealFor: {
-    "competitor": "Players who want free prices, shortcuts and SBC help, with optional paid tools.",
-    "elite": "Traders who want automated sniping, bidding and relisting at one yearly price."
+    competitor:
+      "Players who value the free NOK-AI SBC Solver, CSV club exports, NokaLimbo unassigned pile storage, pack skipping, or iOS App Store companion access.",
+    elite:
+      "Desktop Chrome traders who skip SBC solvers and want full auto-sniping, auto-bidding, and dual FUTBIN/FUTGG price badges for a single €19.90/year fee.",
   },
 
-  communityIssuesAudit: {
-    "headline": "Where NokaFut and Elite FUT SNIPER Differ",
-    "subheadline": "NokaFut is a broad toolkit. Elite FUT SNIPER is a focused trading extension.",
-    "issues": [
-      {
-        "title": "Free tier",
-        "badge": "Pricing",
-        "severity": "warning",
-        "competitorFlaw": "NokaFut offers most of its features free, with PREMIUM from €5.99 and SUPERPREMIUM from €16.99 per month.",
-        "eliteSolution": "Elite FUT SNIPER has one paid plan, €19.90 a year, plus a free 2-day trial of everything."
-      },
-      {
-        "title": "Focus",
-        "badge": "Focus",
-        "severity": "warning",
-        "competitorFlaw": "NokaFut bundles prices, shortcuts, SBC help, duplicates and a database, with automations in paid tiers.",
-        "eliteSolution": "Elite FUT SNIPER is focused on sniping, bidding and relisting, with a live profit display in the Side Panel."
-      },
-      {
-        "title": "Language",
-        "badge": "Language",
-        "severity": "warning",
-        "competitorFlaw": "NokaFut's site and guides are mostly in Spanish.",
-        "eliteSolution": "Elite FUT SNIPER's site is available in several languages."
-      }
-    ]
-  },
-
-  advertisedFeaturesAudit: {
-    "headline": "Feature Comparison: NokaFut vs Elite FUT SNIPER",
-    "subheadline": "What each tool says it does, side by side.",
-    "features": [
-      {
-        "advertisedName": "Sniping",
-        "competitorReality": "Sniping tools with saved filters and rules.",
-        "eliteAdvantage": "Searches continuously and buys matching cards automatically (sub-20ms)."
-      },
-      {
-        "advertisedName": "Auto bidding and relisting",
-        "competitorReality": "Not described on its page.",
-        "eliteAdvantage": "Built-in auto bidder and batch relisting with EA's 5% tax built in."
-      },
-      {
-        "advertisedName": "SBC solver",
-        "competitorReality": "Free NOK-AI solver.",
-        "eliteAdvantage": "See Elite's feature page for current SBC status."
-      },
-      {
-        "advertisedName": "Prices and shortcuts",
-        "competitorReality": "Card prices, market tables and keyboard shortcuts.",
-        "eliteAdvantage": "Live Futbin pricing and a profit display in the Side Panel."
-      },
-      {
-        "advertisedName": "Platforms",
-        "competitorReality": "Desktop browsers, Android browsers and an iPhone/iPad app.",
-        "eliteAdvantage": "Chrome on desktop."
-      },
-      {
-        "advertisedName": "Price",
-        "competitorReality": "Free tier; PREMIUM from €5.99/month; SUPERPREMIUM from €16.99/month.",
-        "eliteAdvantage": "€19.90/year, free 2-day trial."
-      }
-    ]
-  },
+  deepDiveSections: [
+    {
+      heading: "Comparing NokaFut's Three Tiers Against €19.90/Year Flat",
+      body: "NokaFut's €0 Free tier is legitimately strong—unlimited NOK-AI SBC solving alone makes it worth bookmarking alongside Paletools. The pricing gap opens once you want faster market automation: Premium costs €5.99/month or €34.99/year (€15.09 above Elite FUT SNIPER), and Super Premium climbs to €16.99/month (€169.90 across a 10-month FC season, ~8.5× Elite's annual rate). Elite puts every market feature under one €19.90/year license.",
+    },
+    {
+      heading: "Where NokaFut Clearly Wins: NOK-AI, NokaLimbo & iOS",
+      body: "Be honest about what Elite FUT SNIPER lacks: there is no SBC solver, no CSV club export, no NokaLimbo overflow helper, no pack-animation skipper, and no iOS companion app. NokaFut ships all of those across its Free and Premium tiers, making it a broader club-management toolkit for players who spend as much time in SBC menus as on the transfer market.",
+    },
+    {
+      heading: "Single-Tier Side Panel Focus for Market Traders",
+      body: "Traders whose routine is pure transfer-market buying—sniping, auto-bidding, consumables scanning, checking live FUTBIN/FUTGG badges, and batch relisting with 5% EA tax calculation—don't necessarily want tiered upsells between '20-minute prices' and Super Premium slots. Keeping everything inside Chrome's native Side Panel HUD keeps the EA Web App layout readable during long sessions.",
+    },
+  ],
 
   pricingTeardown: {
-    "headline": "Pricing: Free Tier plus Monthly Plans vs One Yearly License",
-    "subheadline": "NokaFut's annual plans cost less per year than monthly.",
-    "competitorModel": {
-      "title": "NokaFut",
-      "price": "Free · PREMIUM from €5.99/month · SUPERPREMIUM from €16.99/month",
-      "hiddenCosts": [
-        "Advanced automation sits in the paid tiers",
-        "SUPERPREMIUM costs more per month than Elite's yearly price divided by twelve",
-        "No free trial of the paid tiers is described"
-      ]
+    headline: "Pricing Audit: NokaFut Freemium Ladder vs €19.90/Year All-In",
+    subheadline: "Compare Free, Premium (€34.99/yr), and Super Premium (€16.99/mo) against Elite Pro.",
+    competitorModel: {
+      title: "NokaFut (nokafut.com)",
+      price: "€0 Free · €5.99/mo (€34.99/yr) Premium · €16.99+/mo Super Premium",
+      hiddenCosts: [
+        "10 months of Super Premium totals €169.90+ if you need multi-slot higher automation",
+        "Free tier refreshes market prices hourly rather than live on-target badges",
+        "Apple App Store subscriptions follow App Store billing policies when used on iOS",
+      ],
     },
-    "eliteModel": {
-      "title": "Elite FUT SNIPER",
-      "price": "€19.90 / year",
-      "inclusions": [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27"
-      ]
+    eliteModel: {
+      title: "Elite FUT SNIPER Pro (v1.0.23)",
+      price: "€19.90 / year (2-day free trial, no card)",
+      inclusions: [
+        "Single all-inclusive tier with auto-sniping, auto-bidding & consumables search",
+        "Official Chrome Web Store package with silent automatic updates",
+        "Docked Side Panel HUD with live FUTBIN/FUTGG price badges",
+        "5% EA tax batch relisting, live session profit ledger & Humanization++ pacing",
+      ],
     },
-    "summary": "NokaFut is free for most features. Elite FUT SNIPER is a single paid plan built for automated trading."
+    summary:
+      "Use NokaFut Free (€0) if all you want is NOK-AI SBC solving and menu shortcuts. If you are upgrading to paid tiers for market sniping, Elite FUT SNIPER saves €15.09/yr versus Premium and €150/season versus Super Premium.",
   },
 
   keyStatistics: [
-    {
-      "label": "NokaFut free tier",
-      "value": "Most features",
-      "source": "nokafut.com"
-    },
-    {
-      "label": "NokaFut PREMIUM",
-      "value": "From €5.99/month",
-      "source": "nokafut.com"
-    },
-    {
-      "label": "NokaFut SUPERPREMIUM",
-      "value": "From €16.99/month",
-      "source": "nokafut.com"
-    },
-    {
-      "label": "Elite price",
-      "value": "€19.90/year",
-      "source": "elitefutbot.com"
-    }
+    { label: "NokaFut Free / Premium", value: "€0 / €34.99 yr (€5.99 mo)", source: "nokafut.com" },
+    { label: "NokaFut Super Premium", value: "From €16.99 / mo", source: "nokafut.com" },
+    { label: "NOK-AI SBC Solver", value: "Included Free (NokaFut)", source: "nokafut.com" },
+    { label: "Elite FUT SNIPER", value: "€19.90 / year flat", source: "elitefutbot.com" },
   ],
 
   citations: [
-    {
-      "label": "NokaFut official site",
-      "url": "https://nokafut.com"
-    },
-    {
-      "label": "Elite FUT SNIPER comparison guide",
-      "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
-    }
+    { label: "NokaFut Official Site & Pricing", url: "https://nokafut.com/" },
+    { label: "Elite FUT SNIPER on Chrome Web Store", url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk" },
+    { label: "EA Sports FC Transfer Market Rules", url: "https://help.ea.com/en/help/ea-sports-fc/transfer-market-rules-and-bans/" },
   ],
 
   comparisonRows: [
-    {
-      "feature": "Main purpose",
-      "elite": "Automated sniping, bidding and relisting",
-      "competitor": "Toolkit: prices, shortcuts, SBC help, sniping tools",
-      "winner": "tie"
-    },
-    {
-      "feature": "Automated sniping",
-      "elite": "Yes, sub-20ms",
-      "competitor": "Sniping tools; automations in paid tiers",
-      "winner": "tie"
-    },
-    {
-      "feature": "Auto bidding and relisting",
-      "elite": "Built-in",
-      "competitor": "Not described on its page",
-      "winner": "elite"
-    },
-    {
-      "feature": "SBC solver",
-      "elite": "See Elite's feature page",
-      "competitor": "Free NOK-AI solver",
-      "winner": "tie"
-    },
-    {
-      "feature": "Free tier",
-      "elite": "2-day free trial",
-      "competitor": "Most features free, no sign-up",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Platforms",
-      "elite": "Chrome on desktop",
-      "competitor": "Desktop, Android browsers, iPhone/iPad app",
-      "winner": "competitor"
-    }
+    { feature: "Free Forever Tier", elite: "2-day free trial only", competitor: "€0 Free tier (shortcuts + hourly prices)", winner: "competitor" },
+    { feature: "AI SBC Solver (NOK-AI)", elite: false, competitor: "Unlimited even on Free tier", winner: "competitor" },
+    { feature: "iOS Companion & CSV Export", elite: false, competitor: "App Store app + CSV club export", winner: "competitor" },
+    { feature: "Unassigned Limbo / Pack Skip", elite: false, competitor: "NokaLimbo + animation skip (Premium)", winner: "competitor" },
+    { feature: "Paid Annual Sniping Price", elite: "€19.90/yr flat", competitor: "€34.99/yr Premium / €16.99+/mo Super", winner: "elite" },
+    { feature: "Chrome Web Store Side Panel HUD", elite: "Native docked Side Panel HUD", competitor: "In-page Web App enhancements", winner: "elite" },
+    { feature: "Dual FUTBIN & FUTGG Badges", elite: "Inline FUTBIN + FUTGG badges", competitor: "20-min / hourly NokaFut price cache", winner: "elite" },
+    { feature: "Auto-Bidding & Consumables Search", elite: "All included in €19.90/yr tier", competitor: "Gated across Premium / Super tiers", winner: "elite" },
+    { feature: "Batch Relisting & 5% Tax Calc", elite: "Built-in with live session profit log", competitor: "Auto-relist + tax calculator", winner: "tie" },
+    { feature: "EA Terms of Service Risk", elite: "Humanization++ pacing (risk remains)", competitor: "Acknowledge ToS risk on sniping", winner: "tie" },
   ],
 
   faqs: [
     {
-      "question": "Is NokaFut free?",
-      "answer": "Mostly. Its site says most features are free to install and use with no sign-up. PREMIUM starts at €5.99 per month and SUPERPREMIUM at €16.99 per month."
+      question: "Does NokaFut really offer a free AI SBC Solver?",
+      answer:
+        "Yes. NokaFut's €0 Free tier includes its unlimited NOK-AI SBC Solver along with shortcuts, tax calculators, and hourly market prices. Elite FUT SNIPER does not ship an SBC solver.",
     },
     {
-      "question": "Does NokaFut have an SBC solver?",
-      "answer": "Yes. NOK-AI, its SBC solver, is included free in the extension."
+      question: "How much more does NokaFut cost than Elite FUT SNIPER?",
+      answer:
+        "NokaFut Premium costs €5.99/month or €34.99/year—€15.09 more annually than Elite FUT SNIPER (€19.90/year). Super Premium starts at €16.99/month (~€169.90 over 10 months).",
     },
     {
-      "question": "Is NokaFut on the Chrome Web Store?",
-      "answer": "Yes. Its site says to install the extension from the Chrome Web Store, and it also offers an iPhone/iPad app."
+      question: "What is NokaLimbo on NokaFut?",
+      answer:
+        "NokaLimbo is a Premium feature that lets traders keep buying and storing items even after hitting the standard Web App unassigned-pile limit. Elite FUT SNIPER focuses on active sniping, bidding, and batch relisting without a limbo wrapper.",
     },
     {
-      "question": "Can I use NokaFut and Elite FUT SNIPER together?",
-      "answer": "They do different jobs, so many traders use a toolkit like NokaFut alongside a trading extension."
+      question: "Can I pair NokaFut Free with Elite FUT SNIPER?",
+      answer:
+        "Some players use free SBC helpers like NokaFut Free (or Paletools) for club challenges and run Elite FUT SNIPER in a clean session purely for market sniping and bidding. Avoid activating overlapping transfer-market shortcuts simultaneously.",
     },
     {
-      "question": "Does Elite FUT SNIPER show profit statistics?",
-      "answer": "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour."
+      question: "Does NokaFut work on iPhone?",
+      answer:
+        "Yes—NokaFut offers an iOS companion app distributed via the Apple App Store. Elite FUT SNIPER is strictly a desktop Google Chrome extension.",
     },
     {
-      "question": "Can I try Elite FUT SNIPER for free?",
-      "answer": "Yes. Every new account gets a free 2-day trial with all features and no card needed. After that, Pro costs €19.90 per year. Purchases are not refundable, so the trial is the time to test it."
-    }
+      question: "Is either tool completely ban-proof?",
+      answer:
+        "No. NokaFut notes EA Terms of Service risks on its site, and the same applies to Elite FUT SNIPER. Elite uses Humanization++ timing and mouse-movement variance to reduce detection risk (no ban reports to date), though no automation eliminates risk.",
+    },
+  ],
+
+  relatedSlugs: [
+    { slug: "paletools-vs-elitefutbot", label: "Paletools vs Elite FUT SNIPER" },
+    { slug: "easysbc-vs-elitefutbot", label: "EasySBC vs Elite FUT SNIPER" },
+    { slug: "shortfuts-vs-elitefutbot", label: "Shortfuts vs Elite FUT SNIPER" },
   ],
 
   reviewQuotes: [],

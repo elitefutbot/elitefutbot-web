@@ -4,29 +4,24 @@ import { futHunterData } from "@/data/competitors/futhunter";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT Hunter vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUT Hunter vs Elite FUT SNIPER: Farm Bot vs Personal Tool",
   },
   description:
-    "FUTHunter vs Elite FUT SNIPER review: compare slow DOM macro delays, soft ban triggers, and Elite's sub-20ms Chrome Side Panel with neural AI solver.",
+    "FUT Hunter (€15–€200/mo Windows farm bot w/ API Sell & AI SBC) vs Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension, 2-day trial, Mac/Win/Linux).",
   keywords: [
-    "fut hunter",
-    "fut hunter review",
-    "futhunter.com",
-    "fut hunter bot",
-    "fut hunter ban",
-    "is fut hunter safe",
-    "fut hunter vs elite fut sniper",
-    "ea fc 26 sniping bot",
-    "ea fc 27 autobuyer",
-    "fut hunter api sell",
+    "futhunter",
     "fut hunter pricing",
-    "fut hunter download",
+    "fut hunter api sell",
+    "futhunter vs elite fut sniper",
+    "fut hunter alternative",
+    "ea fc multi account bot",
+    "futhunter.com review",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futhunter-vs-elitefutbot" },
   openGraph: {
-    title: "FUT Hunter vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT Hunter vs Elite FUT SNIPER: Farm Bot vs Personal Tool",
     description:
-      "FUTHunter vs Elite FUT SNIPER review: compare slow DOM macro delays, soft ban triggers, and Elite's sub-20ms Chrome Side Panel with neural AI solver.",
+      "FUT Hunter (€15–€200/mo Windows farm bot w/ API Sell & AI SBC) vs Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension, 2-day trial, Mac/Win/Linux).",
     url: "https://www.elitefutbot.com/futhunter-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -34,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT Hunter vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT Hunter vs Elite FUT SNIPER: Farm Bot vs Personal Tool",
     description:
-      "FUTHunter vs Elite FUT SNIPER review: compare slow DOM macro delays, soft ban triggers, and Elite's sub-20ms Chrome Side Panel with neural AI solver.",
+      "FUT Hunter (€15–€200/mo Windows farm bot w/ API Sell & AI SBC) vs Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension, 2-day trial, Mac/Win/Linux).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

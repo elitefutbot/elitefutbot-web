@@ -4,24 +4,24 @@ import { remxData } from "@/data/competitors/remx";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "RemX Sniping Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "RemX vs Elite FUT SNIPER: £12.99–£20.99 Bundles Compared",
   },
   description:
-    "RemX vs Elite FUT SNIPER: compare RemX's £14.99 one-time FC 27 license with Elite's €19.90/year extension, auto bidder and free trial.",
+    "Compare RemX (snipingboteafc.com: £12.99 mobile, £14.99 PC+SBC, £20.99 bundle) with Elite FUT SNIPER (€19.90/yr, 2-day trial, Chrome Web Store).",
   keywords: [
-    "remx",
     "remx sniping bot",
-    "remx review",
+    "rx autobuyer",
     "snipingboteafc.com",
+    "remx pricing",
     "remx vs elite fut sniper",
-    "remx price",
-    "ea fc 27 autobuyer",
+    "remx mobile bundle",
+    "remx alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/remx-vs-elitefutbot" },
   openGraph: {
-    title: "RemX Sniping Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "RemX vs Elite FUT SNIPER: £12.99–£20.99 Bundles Compared",
     description:
-      "RemX vs Elite FUT SNIPER: compare RemX's £14.99 one-time FC 27 license with Elite's €19.90/year extension, auto bidder and free trial.",
+      "Compare RemX (snipingboteafc.com: £12.99 mobile, £14.99 PC+SBC, £20.99 bundle) with Elite FUT SNIPER (€19.90/yr, 2-day trial, Chrome Web Store).",
     url: "https://www.elitefutbot.com/remx-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "RemX Sniping Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "RemX vs Elite FUT SNIPER: £12.99–£20.99 Bundles Compared",
     description:
-      "RemX vs Elite FUT SNIPER: compare RemX's £14.99 one-time FC 27 license with Elite's €19.90/year extension, auto bidder and free trial.",
+      "Compare RemX (snipingboteafc.com: £12.99 mobile, £14.99 PC+SBC, £20.99 bundle) with Elite FUT SNIPER (€19.90/yr, 2-day trial, Chrome Web Store).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

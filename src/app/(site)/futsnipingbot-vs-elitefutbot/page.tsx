@@ -4,24 +4,24 @@ import { futSnipingBotData } from "@/data/competitors/futsnipingbot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT Sniping Bot vs Elite FUT SNIPER: 2026 Review",
+    absolute: "FUT Sniping Bot vs Elite FUT SNIPER: £24.99 vs €19.90",
   },
   description:
-    "FUT Sniping Bot vs Elite FUT SNIPER: compare a US$34.99 one-time FC 27 bot with Elite's €19.90/year extension and free trial.",
+    "Compare FUT Sniping Bot (£24.99 one-time, £29.98 w/ mobile) against Elite FUT SNIPER (€19.90/yr, 2-day free trial, FUTBIN/FUTGG badges, Side Panel HUD).",
   keywords: [
-    "fut sniping bot",
     "futsnipingbot",
     "futsnipingbot.com",
-    "fut sniping bot review",
     "fut sniping bot price",
     "fut sniping bot vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "fut sniping bot review",
+    "futsnipingbot mobile bundle",
+    "futsnipingbot alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futsnipingbot-vs-elitefutbot" },
   openGraph: {
-    title: "FUT Sniping Bot vs Elite FUT SNIPER: 2026 Review",
+    title: "FUT Sniping Bot vs Elite FUT SNIPER: £24.99 vs €19.90",
     description:
-      "FUT Sniping Bot vs Elite FUT SNIPER: compare a US$34.99 one-time FC 27 bot with Elite's €19.90/year extension and free trial.",
+      "Compare FUT Sniping Bot (£24.99 one-time, £29.98 w/ mobile) against Elite FUT SNIPER (€19.90/yr, 2-day free trial, FUTBIN/FUTGG badges, Side Panel HUD).",
     url: "https://www.elitefutbot.com/futsnipingbot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT Sniping Bot vs Elite FUT SNIPER: 2026 Review",
+    title: "FUT Sniping Bot vs Elite FUT SNIPER: £24.99 vs €19.90",
     description:
-      "FUT Sniping Bot vs Elite FUT SNIPER: compare a US$34.99 one-time FC 27 bot with Elite's €19.90/year extension and free trial.",
+      "Compare FUT Sniping Bot (£24.99 one-time, £29.98 w/ mobile) against Elite FUT SNIPER (€19.90/yr, 2-day free trial, FUTBIN/FUTGG badges, Side Panel HUD).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

@@ -4,27 +4,24 @@ import { ravenData } from "@/data/competitors/raven";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Raven vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "Raven for FIFA vs Elite FUT SNIPER: GitHub Script Audit",
   },
   description:
-    "Raven vs Elite FUT SNIPER review: compare abandoned GitHub scripts, linear delay soft bans, and Elite's sub-20ms Chrome Side Panel with neural AI.",
+    "Compare Raven (XTUFE/raven-for-fifa) Tampermonkey script with Elite FUT SNIPER (€19.90/yr): SBC solving, setup friction, maintenance, and safety notes.",
   keywords: [
     "raven for fifa",
-    "raven fifa autobuyer",
-    "raven bot",
+    "xtufe raven-for-fifa",
+    "raven.js tampermonkey",
     "raven vs elite fut sniper",
-    "raven alternative",
-    "ea fc 26 autobuyer",
-    "ea fc 27 sniping bot",
-    "tampermonkey fifa script",
-    "best ea fc trading bot 2026",
-    "ai sbc solver chrome extension",
+    "raven fifa alternative",
+    "open source fut sniper",
+    "fc 27 tampermonkey script",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/raven-vs-elitefutbot" },
   openGraph: {
-    title: "Raven vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Raven for FIFA vs Elite FUT SNIPER: GitHub Script Audit",
     description:
-      "Raven vs Elite FUT SNIPER review: compare abandoned GitHub scripts, linear delay soft bans, and Elite's sub-20ms Chrome Side Panel with neural AI.",
+      "Compare Raven (XTUFE/raven-for-fifa) Tampermonkey script with Elite FUT SNIPER (€19.90/yr): SBC solving, setup friction, maintenance, and safety notes.",
     url: "https://www.elitefutbot.com/raven-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Raven vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "Raven for FIFA vs Elite FUT SNIPER: GitHub Script Audit",
     description:
-      "Raven vs Elite FUT SNIPER review: compare abandoned GitHub scripts, linear delay soft bans, and Elite's sub-20ms Chrome Side Panel with neural AI.",
+      "Compare Raven (XTUFE/raven-for-fifa) Tampermonkey script with Elite FUT SNIPER (€19.90/yr): SBC solving, setup friction, maintenance, and safety notes.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

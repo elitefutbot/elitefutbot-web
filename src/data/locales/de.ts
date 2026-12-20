@@ -20,7 +20,7 @@ export const deLocale: LocaleDictionary = {
     meta: {
       title: "EA FC 27 FUT Sniping Bot und Autobuyer | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper ist der #1 EA FC 27 FUT Sniping Bot, FUT FIFA Snipe Bot & Ultimate Team Autobuyer (FC 27 kompatibel). 0 Transfermarkt-Banns & kostenlos testen.",
+        "Elite FUT Sniper ist ein EA FC 27 FUT Sniping Bot & Autobuyer für die Web App. Direkt im Chrome Web Store verfügbar mit 2 Tagen Gratis-Test.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, fc 27 autobuyer deutsch, fut sniping bot fc 27, ea fc 27 trading bot, fifa 27 autobuyer, chrome erweiterung trading fc27, sbc löser ki deutsch",
       ogTitle: "EA FC 27 FUT Sniping Bot und Autobuyer | Elite FUT Sniper",
@@ -44,7 +44,7 @@ export const deLocale: LocaleDictionary = {
       ctaPricing: "Preise & Pläne Ansehen",
       ctaDemo: "Live-Demo Ansehen",
       stats: {
-        antiBan: "Human++ Anti-Ban Technologie · 0 Banns bis Heute",
+        antiBan: "Humanization++ · Risikoreduzierendes Timing",
         localExtension: "Chrome Erweiterung (100% Lokal)",
         provenLegacy: "FIFASniping Bot Dev Team",
       },
@@ -99,19 +99,19 @@ export const deLocale: LocaleDictionary = {
           title: "Auto-Bidding Engine",
           description: "Automatisch wettbewerbsfähige Gebote auf auslaufende Transfermarkt-Auktionen platzieren. Karten mit strengen Maximalgrenzen unter Marktwert gewinnen.",
           iconName: "TrendingUp",
-          badge: "Neu v1.0.20",
+          badge: "Neu v1.0.23",
         },
         {
           title: "Multi-Filter Suche",
           description: "Mehrere Suchabfragen gleichzeitig ausführen: Land/Nation, Verein, Liga, Position, Qualität (Gold/Silber/Bronze), Seltenheit (TOTW, Promos, Icons), Ratings und Verbrauchsobjekte.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Verbrauchsobjekte & Chem-Styles",
           description: "Verbrauchsobjekte direkt filtern (Hunter, Shadow, Positionsmodifikatoren, Verträge) oder Spieler mit wertvollen Chemiestilen für sofortige Gewinne snipen.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Rating & Seltenheits-Präzision",
@@ -207,7 +207,7 @@ export const deLocale: LocaleDictionary = {
           { text: "Multi-Tab Lokales Sniping" },
           {
             text: "Human++ Anti-Ban Technologie",
-            subtext: "0 Banns bis heute dokumentiert — exklusive Tarnmethode",
+            subtext: "Bézier-Kurven & Gauß-Pausen zur Risikoreduzierung (Automatisierung birgt Risiko)",
           },
           {
             text: "VIP Discord Zugang (Pro-Mitglieder Lounge)",
@@ -351,7 +351,7 @@ export const deLocale: LocaleDictionary = {
         },
         {
           q: "Ist der Bot wirklich sicher vor EA Bannwellen?",
-          a: "Sicherheit steht an erster Stelle. Dank lokaler Ausführung und Humanization++ mit echten Bézier-Kurven verzeichnen wir 0 Banns bis heute.",
+          a: "Jedes Automatisierungstool birgt Risiken nach den EA-Nutzungsbedingungen. Durch 100% lokale Ausführung ohne Passwortweitergabe und Humanization++ mit Bézier-Kurven reduzieren wir das Erkennungsrisiko; bislang gibt es keine Bann-Meldungen, garantieren kann dies aber niemand.",
         },
         {
           q: "Wie erhalte ich kostenlosen Beta-Zugang für den FC 27 & FC 26 Sniping Bot?",
@@ -367,7 +367,7 @@ export const deLocale: LocaleDictionary = {
         },
         {
           q: "Wie installiere ich es? Gibt es das im Chrome Web Store?",
-          a: "Es ist nicht im Chrome Web Store gelistet. Du lädst eine ZIP-Datei in deinem Konto-Dashboard herunter, aktivierst den Entwicklermodus in Chrome und lädst sie als entpackte Erweiterung. Die Schritt-für-Schritt-Anleitung unter elitefutbot.com/install dauert etwa 2 Minuten.",
+          a: "Ja, Elite FUT SNIPER ist direkt im Chrome Web Store verfügbar (1-Klick-Installation mit automatischen Updates). Die Schritt-für-Schritt-Anleitung auf elitefutbot.com/install dauert etwa 2 Minuten.",
         },
         {
           q: "Kann ich trotzdem gebannt werden?",
@@ -396,9 +396,9 @@ export const deLocale: LocaleDictionary = {
   },
   snipeBot: {
     meta: {
-      title: "FC 27 FUT Sniping Bot & Autobuyer | Kostenlose UT Trading-Tipps & Guide",
+      title: "FC 27 Web App Autobuyer Setup & Guide | Elite FUT",
       description:
-        "Nutze Elite FUT SNIPER in der EA FC 27 Web App: Spieler snipen, automatisch kaufen und listen – mit smarten Filtern, lokaler Chrome-Ausführung und Gratis-Test.",
+        "Nutze Elite FUT SNIPER in der EA FC 27 Web App: snipen, automatisch kaufen und listen mit smarten Filtern, lokaler Chrome-Ausführung und Gratis-Test.",
       keywords:
         "fc27 fut snipe bot deutsch, ea fc 27 autobuyer, fc 27 trading bot, fut 27 snipen bot, chrome erweiterung autobuyer fc27, sbc löser ki deutsch",
       ogTitle: "FC 27 FUT Sniping Bot & Autobuyer | Kostenlose UT Trading-Tipps & Guide",
@@ -415,7 +415,7 @@ export const deLocale: LocaleDictionary = {
       ctaSecondary: "Demo Ansehen",
       stats: {
         speed: "< 20ms Sniping-Geschwindigkeit",
-        bans: "0 Banns Dokumentiert",
+        bans: "Humanization++ Risikoreduzierung",
         solver: "1-Klick KI SBC Löser",
         sandbox: "100% Lokal im Browser",
       },
@@ -451,13 +451,13 @@ export const deLocale: LocaleDictionary = {
         badge: "Volle Sicherheit",
         badgeColor: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
         iconName: "ShieldCheck",
-        tagline: "0 Banns auf dem Transfermarkt Dokumentiert",
+        tagline: "Human-Like Timing zur Risikoreduzierung",
         description:
           "Simuliert menschliche Mausbewegungen mit Bézier-Kurven, zufälligen Micro-Jittern und Gaußschen Pausen (1.200ms–2.800ms) für maximale Account-Sicherheit.",
         highlights: [
           "Dynamische Bézier-Maus-Simulation",
           "Zufällige Gauß-Pausen-Intervalle",
-          "0 Banns über alle getesteten Saisons",
+          "Bislang keine Bann-Meldungen (Risiko bleibt bestehen)",
         ],
       },
       {
@@ -612,7 +612,7 @@ export const deLocale: LocaleDictionary = {
         },
         {
           feature: "Registrierte Banns",
-          elite: "0 Banns über alle getesteten Saisons",
+          elite: "Risikoreduzierendes Timing (keine Bann-Meldungen bisher)",
           cloud: "Regelmäßige automatische Bannwellen",
           manual: "Kein Bannrisiko",
         },
@@ -702,7 +702,7 @@ export const deLocale: LocaleDictionary = {
         },
         {
           q: "Ist dieser FC 27 Autobuyer sicher vor EA Bannwellen?",
-          a: "Ja. Elite FUT SNIPER nutzt unsere Humanization++ Technologie. Sie ahmt menschliches Verhalten mit Bézier-Kurven, Pixel-Jitter und Gaußschen Pausen (1.200ms–2.800ms) exakt nach. Durch die 100% lokale Ausführung ohne Cloud-Proxys wurden bis heute 0 Banns verzeichnet.",
+          a: "Ja. Elite FUT SNIPER nutzt Humanization++ mit Bézier-Kurven, Pixel-Jitter und Gaußschen Pausen (1.200ms–2.800ms), um das Erkennungsrisiko durch die lokale Ausführung ohne Cloud-Proxys zu reduzieren. Bislang gibt es keine Bann-Meldungen, allerdings birgt jede Automatisierung Risiken laut EA-Bedingungen.",
         },
         {
           q: "Muss ich meine EA Zugangsdaten oder Cookies weitergeben?",
@@ -731,7 +731,7 @@ export const deLocale: LocaleDictionary = {
       ],
     },
     cta: {
-      badge: "SOFORTIGER ZUGANG • 100% BAN-SICHER",
+      badge: "SOFORTIGER ZUGANG • 100% LOKAL IN CHROME",
       title: "Bereit, den Transfermarkt von",
       titleHighlight: "EA FC 27 zu Dominieren?",
       subtitle:
@@ -747,7 +747,7 @@ export const deLocale: LocaleDictionary = {
   },
   featuresPage: {
     meta: {
-      title: "KOSTENLOSE FC 27 Sniping Bot & Autobuyer Funktionen | Elite FUT Bot",
+      title: "FC 27 Sniping Bot & Autobuyer Funktionen | Elite FUT Bot",
       description:
         "Elite FUT Bot Funktionen für EA FC 27: Auto-Snipe, Autobuyer, Auto-List, smarte Filter, Futbin-Preise, Gratis-Trading-Filter und 2 Tage kostenlos testen.",
       keywords:
@@ -762,14 +762,14 @@ export const deLocale: LocaleDictionary = {
       titleHighlight: "Snipen",
       titleLine2: ", Traden und Gewinnen",
       directAnswerSnippet:
-        "Elite FUT SNIPER ist eine 100% lokale Chrome Erweiterung für EA FC 26 und FC 27. Sie automatisiert Transfermarktabfragen in sub-20ms Zyklen mit Humanization++ Bézier Anti-Detektion, erfordert keine Passwortweitergabe und verzeichnet bis heute 0 Banns auf dem Transfermarkt.",
+        "Elite FUT SNIPER ist eine 100% lokale Chrome Erweiterung für EA FC 26 und FC 27. Sie automatisiert Transfermarktabfragen in sub-20ms Zyklen mit Humanization++ Timing zur Risikoreduzierung, erfordert keine Passwortweitergabe und hat bislang keine Bann-Meldungen (Automatisierung birgt dennoch Risiko).",
       ctaPrimary: "Kostenlose 2-Tage-Testphase Starten",
       ctaSecondary: "Alle 11 Module Entdecken",
       trustHighlights: [
         {
           label: "Anti-Ban",
           title: "Humanization++",
-          desc: "0 Banns bis heute dokumentiert",
+          desc: "Risikoreduzierendes Timing (bislang keine Meldungen)",
         },
         {
           label: "Geschwindigkeit",
@@ -868,7 +868,7 @@ export const deLocale: LocaleDictionary = {
       {
         num: "06",
         title: "Humanization++ Modus",
-        tagline: "0 Banns auf dem Transfermarkt bis Heute",
+        tagline: "Humanization++ Timing zur Risikoreduzierung",
         description:
           "Entwickelt als direkte Antwort auf automatische Erkennungssysteme von EA. Erzeugt echte Bézier-Mauskurven, Mikro-Jitter, natürliche Scroll-Pausen und physische Klicks im DOM.",
         badge: "Flaggschiff-Schutz",
@@ -878,7 +878,7 @@ export const deLocale: LocaleDictionary = {
           "Flüssige mathematische Bézier-Kurven",
           "Dynamischer Pixel-Mikrojitter",
           "Menschliche Klick- und Verweildauer",
-          "0 Banns über alle Saisons hinweg",
+          "Bislang keine Bann-Meldungen (Risiko besteht fort)",
         ],
       },
       {
@@ -956,7 +956,7 @@ export const deLocale: LocaleDictionary = {
     humanizationDeepDive: {
       badge: "Flaggschiff-Tarnprotokoll",
       title: "Humanization++ Modus:",
-      titleHighlight: "0 Banns über Alle Saisons",
+      titleHighlight: "Risikoreduzierte Ausführung",
       description:
         "Klassische Skripte senden starre und vorhersagbare HTTP-Anfragen. Wenn EAs Sicherheitssysteme das DOM prüfen, fallen unnatürliche Muster sofort auf. Humanization++ behebt diese Schwachstelle, indem es echte menschliche Trading-Mechanik im Browser nachbildet.",
       bezierTitle: "Bézier-Mausphysik",
@@ -966,7 +966,7 @@ export const deLocale: LocaleDictionary = {
       jitterDesc:
         "Subpixel-Mikrozittern und variable Klickdauern auf allen interaktiven Schaltflächen.",
       safetyRecordLabel: "Sicherheitsnachweis",
-      bansCount: "0 BANNS",
+      bansCount: "LOKAL",
       verifiedBadge: "Verifiziert Saubere Bilanz",
       testSessionDesc:
         "Getestet in über 14.000 Nutzersitzungen in FC 26 und FC 27.",
@@ -997,7 +997,7 @@ export const deLocale: LocaleDictionary = {
         },
         {
           feature: "Dokumentierte Banns",
-          elite: "0 Banns auf dem Markt bis heute",
+          elite: "Risikoreduzierung (keine Bann-Meldungen bisher)",
           cloud: "Häufige automatische Bannwellen",
         },
         {
@@ -1111,7 +1111,7 @@ export const deLocale: LocaleDictionary = {
         },
         {
           q: "Wie verhindert der Humanization++ Modus Banns in FC 27?",
-          a: "Anders als Skripte mit starren HTTP-Befehlen erzeugt Humanization++ echte menschliche DOM-Aktionen: Bézier-Mauskurven, Mikrozittern und Gaußsche Pausen (1.200ms–2.800ms) für 0 Banns bis heute.",
+          a: "Anders als Skripte mit starren HTTP-Befehlen erzeugt Humanization++ natürliche DOM-Aktionen: Bézier-Mauskurven, Mikrozittern und Gaußsche Pausen (1.200ms–2.800ms), um das Erkennungsrisiko zu verringern. Bislang liegen keine Bann-Meldungen vor, aber ein Restrisiko bleibt unter den EA-Regeln bestehen.",
         },
         {
           q: "Warum ist die lokale Ausführung schneller und sicherer als Cloud-Bots?",

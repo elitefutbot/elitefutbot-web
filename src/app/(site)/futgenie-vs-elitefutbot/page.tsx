@@ -4,24 +4,24 @@ import { futGenieData } from "@/data/competitors/futgenie";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT Genie vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTGenie vs Elite FUT SNIPER: SBC Solver vs Sniping Bot",
   },
   description:
-    "FUTGenie vs Elite FUT SNIPER: FUTGenie solves SBCs and opens packs, Elite snipes, bids and relists. Compare features, pricing and trials.",
+    "Compare FUTGenie (5 free AI SBC solves/day, £6.49/mo+tax, iOS/Android) vs Elite FUT SNIPER (€19.90/yr local Chrome sniping, auto-bidding, 2-day free trial).",
   keywords: [
-    "fut genie",
     "futgenie",
-    "fut genie review",
-    "fut genie vs elite fut sniper",
-    "futgenie sbc solver",
     "futgenie pricing",
-    "ea fc 27 autobuyer",
+    "futgenie vs elite fut sniper",
+    "futgenie autobuyer",
+    "futgenie sniping bot",
+    "futgenie alternative",
+    "futgenie.gg review",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futgenie-vs-elitefutbot" },
   openGraph: {
-    title: "FUT Genie vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTGenie vs Elite FUT SNIPER: SBC Solver vs Sniping Bot",
     description:
-      "FUTGenie vs Elite FUT SNIPER: FUTGenie solves SBCs and opens packs, Elite snipes, bids and relists. Compare features, pricing and trials.",
+      "Compare FUTGenie (5 free AI SBC solves/day, £6.49/mo+tax, iOS/Android) vs Elite FUT SNIPER (€19.90/yr local Chrome sniping, auto-bidding, 2-day free trial).",
     url: "https://www.elitefutbot.com/futgenie-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT Genie vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTGenie vs Elite FUT SNIPER: SBC Solver vs Sniping Bot",
     description:
-      "FUTGenie vs Elite FUT SNIPER: FUTGenie solves SBCs and opens packs, Elite snipes, bids and relists. Compare features, pricing and trials.",
+      "Compare FUTGenie (5 free AI SBC solves/day, £6.49/mo+tax, iOS/Android) vs Elite FUT SNIPER (€19.90/yr local Chrome sniping, auto-bidding, 2-day free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

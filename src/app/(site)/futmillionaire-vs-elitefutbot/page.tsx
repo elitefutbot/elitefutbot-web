@@ -4,27 +4,24 @@ import { futMillionaireData } from "@/data/competitors/futmillionaire";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUTMillionaire vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUTMillionaire vs Elite FUT SNIPER: Legacy Bot vs Extension",
   },
   description:
-    "FUTMillionaire vs Elite FUT SNIPER review: audit 850MB desktop software, recurring monthly fees, and Elite's lightweight 20ms Chrome Side Panel with AI.",
+    "Compare FUTMillionaire (~$22.90–$27.90/mo legacy desktop suite) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store v1.0.23, FC 27/26, 2-day no-card trial).",
   keywords: [
     "futmillionaire",
-    "fut millionaire",
-    "futmillionaire review",
-    "futmillionaire vs elite fut sniper",
-    "futmillionaire trading center",
+    "futmillionaire pricing",
+    "futmillionaire fc 27",
     "futmillionaire alternative",
-    "ea fc 26 desktop bot",
-    "ea fc 27 autobuyer",
-    "best ea fc trading bot 2026",
-    "in browser fut sniper",
+    "futmillionaire vs elite fut sniper",
+    "futmillionaire status",
+    "futmillionaire review",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futmillionaire-vs-elitefutbot" },
   openGraph: {
-    title: "FUTMillionaire vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTMillionaire vs Elite FUT SNIPER: Legacy Bot vs Extension",
     description:
-      "FUTMillionaire vs Elite FUT SNIPER review: audit 850MB desktop software, recurring monthly fees, and Elite's lightweight 20ms Chrome Side Panel with AI.",
+      "Compare FUTMillionaire (~$22.90–$27.90/mo legacy desktop suite) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store v1.0.23, FC 27/26, 2-day no-card trial).",
     url: "https://www.elitefutbot.com/futmillionaire-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUTMillionaire vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUTMillionaire vs Elite FUT SNIPER: Legacy Bot vs Extension",
     description:
-      "FUTMillionaire vs Elite FUT SNIPER review: audit 850MB desktop software, recurring monthly fees, and Elite's lightweight 20ms Chrome Side Panel with AI.",
+      "Compare FUTMillionaire (~$22.90–$27.90/mo legacy desktop suite) vs Elite FUT SNIPER (€19.90/yr Chrome Web Store v1.0.23, FC 27/26, 2-day no-card trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

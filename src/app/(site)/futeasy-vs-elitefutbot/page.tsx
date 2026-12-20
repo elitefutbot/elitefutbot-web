@@ -4,26 +4,24 @@ import { futEasyData } from "@/data/competitors/futeasy";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FutEasy vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUT Easy vs Elite FUT SNIPER: $4/mo SBC Tool vs €19.90/yr",
   },
   description:
-    "FutEasy vs Elite FUT SNIPER review: compare Russian userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, and neural AI SBC solving.",
+    "Compare FUT Easy ($0 free tier, $4/mo SBC & grind extension) vs Elite FUT SNIPER (€19.90/yr Side Panel sniping, auto-bidding, 5% tax relist, 2-day trial).",
   keywords: [
     "futeasy",
-    "futeasy review",
+    "fut easy review",
+    "futeasy pricing",
+    "futeasy.ru extension",
     "futeasy vs elite fut sniper",
-    "futeasy.ru",
-    "ea fc 27 autobuyer",
-    "ea fc 27 web app shortcuts",
-    "fut 27 grinding bot",
-    "best ea fc autobuyer 2026",
-    "ai sbc solver extension",
+    "futeasy alternative",
+    "ea fc sbc grind extension",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futeasy-vs-elitefutbot" },
   openGraph: {
-    title: "FutEasy vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT Easy vs Elite FUT SNIPER: $4/mo SBC Tool vs €19.90/yr",
     description:
-      "FutEasy vs Elite FUT SNIPER review: compare Russian userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, and neural AI SBC solving.",
+      "Compare FUT Easy ($0 free tier, $4/mo SBC & grind extension) vs Elite FUT SNIPER (€19.90/yr Side Panel sniping, auto-bidding, 5% tax relist, 2-day trial).",
     url: "https://www.elitefutbot.com/futeasy-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -31,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FutEasy vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT Easy vs Elite FUT SNIPER: $4/mo SBC Tool vs €19.90/yr",
     description:
-      "FutEasy vs Elite FUT SNIPER review: compare Russian userscript UI clutter, legacy FC 24 metadata, sub-20ms speed, and neural AI SBC solving.",
+      "Compare FUT Easy ($0 free tier, $4/mo SBC & grind extension) vs Elite FUT SNIPER (€19.90/yr Side Panel sniping, auto-bidding, 5% tax relist, 2-day trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

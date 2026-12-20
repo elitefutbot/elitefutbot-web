@@ -4,24 +4,24 @@ import { futIslandData } from "@/data/competitors/futisland";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT ISLAND vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUT ISLAND vs Elite FUT SNIPER: Tiers, Alerts & Trial",
   },
   description:
-    "FUT ISLAND vs Elite FUT SNIPER: compare Standard and Premium plans (£9.99 to £49.99) with Elite's €19.90/year extension and free trial.",
+    "FUT ISLAND (2-tier Chrome bot w/ SBC solver, 24h/48h Discord trial) vs Elite FUT SNIPER (€19.90/yr single tier, FC 26/27, 2-day no-Discord free trial).",
   keywords: [
-    "fut island",
     "futisland",
-    "futisland review",
-    "futisland.com",
-    "futisland pricing",
-    "fut island vs elite fut sniper",
-    "ea fc 27 autobuyer",
+    "fut island pricing",
+    "fut island review",
+    "futisland vs elite fut sniper",
+    "fut island free trial",
+    "futisland.com alternative",
+    "fc 27 chrome sniping extension",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/futisland-vs-elitefutbot" },
   openGraph: {
-    title: "FUT ISLAND vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT ISLAND vs Elite FUT SNIPER: Tiers, Alerts & Trial",
     description:
-      "FUT ISLAND vs Elite FUT SNIPER: compare Standard and Premium plans (£9.99 to £49.99) with Elite's €19.90/year extension and free trial.",
+      "FUT ISLAND (2-tier Chrome bot w/ SBC solver, 24h/48h Discord trial) vs Elite FUT SNIPER (€19.90/yr single tier, FC 26/27, 2-day no-Discord free trial).",
     url: "https://www.elitefutbot.com/futisland-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT ISLAND vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT ISLAND vs Elite FUT SNIPER: Tiers, Alerts & Trial",
     description:
-      "FUT ISLAND vs Elite FUT SNIPER: compare Standard and Premium plans (£9.99 to £49.99) with Elite's €19.90/year extension and free trial.",
+      "FUT ISLAND (2-tier Chrome bot w/ SBC solver, 24h/48h Discord trial) vs Elite FUT SNIPER (€19.90/yr single tier, FC 26/27, 2-day no-Discord free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

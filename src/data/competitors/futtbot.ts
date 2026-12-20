@@ -2,255 +2,155 @@ import { CompetitorData } from "./types";
 
 export const futtbotData: CompetitorData = {
   slug: "futtbot-vs-elitefutbot",
-  competitorName: "Futtbot",
-  competitorType: "userscript",
-  tagline: "Futtbot and Elite FUT SNIPER Both Automate the Transfer Market. Here Is How They Differ.",
-  summaryPassage: "Futtbot (futtbot.com) is a paid autobuyer, sniper, bidder and seller script that runs inside the official EA Web App, with an SBC solver that uses Futbin. Its plans are 1 month (€7.49), 3 months (€14.99) and 1 year (€59.99) at the time of writing, and its purchases are non-refundable. The page we read targets EA FC 26 (v6, October 2025). Elite FUT SNIPER is a Chrome extension for €19.90/year with a free 2-day trial.",
-  verdict: "Both tools automate buying, bidding and selling in the EA Web App. Futtbot is cheaper if you only want one month (€7.49), and it lists an SBC solver and Telegram control. Elite FUT SNIPER is cheaper over a full year (€19.90 against €59.99 at the time of writing), covers FC 27, and lets you test it free for 2 days.",
+  competitorName: "FUTTBOT",
+  competitorType: "extension",
+  tagline: "Promo-priced €7.49–€59.99/yr browser bot vs flat €19.90/yr Chrome Web Store extension.",
+  summaryPassage:
+    "FUTTBOT (futtbot.com) is an EA Web App autobuyer offering auto-sniping, bidding, FUTBIN lookup, and experimental mobile access at €14.99/mo (€7.49 promo), €29.99/3mo (€14.99 promo), or €119.99/yr (€59.99 promo). Elite FUT SNIPER (v1.0.23) is a flat €19.90/year Chrome Web Store extension with a 2-day card-free trial, docked Side Panel HUD, and FUTBIN/FUTGG price badges.",
+  verdict:
+    "Pick FUTTBOT if you only want to test a single discounted month (~€7.49 on sale) without committing to an annual plan, or want to experiment with its Android/iOS browser setup alongside desktop. Pick Elite FUT SNIPER if you plan to trade for more than 2–3 months, prefer starting with a 2-day free trial, and want €19.90/year flat pricing with automatic Chrome Web Store updates and a native Side Panel HUD.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-11-05",
-  fc27SupportNote: "The Futtbot page we read targets EA FC 26 (version v6, October 2025). Check its site for FC 27 support. Elite FUT SNIPER supports both EA FC 27 and FC 26 with one €19.90/year license.",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://futtbot.com/",
+  fc27SupportNote:
+    "FUTTBOT's license policy ties ongoing updates and patches to an active subscription—once expired, older downloaded copies stop receiving Web App fixes. Elite FUT SNIPER ships automatic updates via the Chrome Web Store for FC 27 and FC 26.",
 
-  competitorOverview: "Futtbot (futtbot.com) describes itself as a simple autobuyer, sniper, bidding and selling bot for Ultimate Team. It is a paid script that runs inside the official web app. Its page lists auto buyer, auto sniper, auto bidder and auto seller, an SBC solver using a Futbin integration, coverage of players, staff, club items and consumables, and many settings: sell and buy prices, bid expiry window, relisting, wait time, max purchases per search, stop-after timers, pause cycles, rating filters, randomized min bid and buy, captcha handling, and sound or Telegram notifications. It works with the web app on PC, Mac, Linux and Chromebook, with Android and iOS in beta, and says it does not need your EA login details. It calls itself undetectable but always a risk. Plans are 1 month (€7.49, reduced from €14.99), 3 months (€14.99, with 1 month free) and 1 year (€59.99, with 4 months free), all non-refundable.",
+  competitorOverview:
+    "FUTTBOT (FUT Trade Bot) operates directly inside an already-logged-in EA Web App browser session—meaning you do not hand over your EA password to external servers. It supports player, staff, and consumables sniping, automated bidding, card flipping, FUTBIN price references, and experimental mobile browser usage on Android/iOS. Pricing leans heavily on recurring 50%-off promotional tags across 1-month, 3-month, and 1-year plans.",
 
   competitorPros: [
-    "Covers buying, sniping, bidding and selling",
-    "SBC solver using Futbin",
-    "Telegram notifications and control",
-    "Works on PC, Mac, Linux and Chromebook, with Android and iOS in beta",
-    "A 1-month plan (€7.49) is a cheap way to try it"
+    "No EA password required; executes locally inside your active Web App browser session",
+    "Offers short 1-month (€7.49 promo / €14.99 list) and 3-month (€14.99 promo / €29.99 list) plans for casual short-term trading",
+    "Includes player, staff, and consumables sniping alongside bidding and FUTBIN price references",
+    "Documents experimental Android/iOS browser options in addition to desktop Web App usage",
   ],
   competitorCons: [
-    "Purchases are non-refundable, per its site",
-    "The 1-year plan is €59.99 at the time of writing",
-    "The page we read targets EA FC 26",
-    "We could not find a free trial on its page"
+    "Annual plan costs €59.99 even at 50% promo (€119.99 list) — 3× Elite FUT SNIPER's €19.90/year price",
+    "No free trial advertised to test the extension before buying a package",
+    "Updates and EA patch fixes stop once your subscription expires, leaving stale versions vulnerable to breakage",
+    "Relies on recurring promo-discount framing rather than a single flat everyday price",
   ],
-
   elitePros: [
-    "Install from the Chrome Web Store with no coding or environment setup",
-    "Sleek visual Chrome Side Panel HUD with real-time profit tracking and Futbin valuation",
-    "Sub-20ms direct in-memory WebSocket response time that consistently beats external HTTP scripts",
-    "Integrated neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with authentic Bézier curves and Gaussian jitter with an unbroken 0-ban track record",
-    "Continuous automated background updates with 24/7 zero-downtime maintenance by dedicated architects",
-    "Free VIP Discord trading community with daily investment presets, market leak alerts, and 24/7 architect assistance",
+    "Everyday flat price of €19.90/year — €40 cheaper annually than FUTTBOT's discounted €59.99/yr tier (and €100 below list)",
+    "2-day no-card free trial removes upfront guesswork before buying an annual license",
+    "Official Chrome Web Store package (v1.0.23) pushes signed automatic updates with zero manual re-downloads",
+    "Renders inside Chrome's docked Side Panel HUD with live FUTBIN and FUTGG price badges",
+    "Tracks live session profit and deducts EA's 5% transfer tax during batch relisting",
+    "Humanization++ varies click timing and cursor motion to help reduce detection risk",
   ],
   idealFor: {
-    "competitor": "Traders who want a short, low-cost monthly plan with Telegram control and many settings.",
-    "elite": "Traders who want a yearly price, a Chrome Web Store install and a free trial first."
+    competitor:
+      "Short-term traders who want a single €7.49 promo month around TOTY/TOTS promos or want to test its experimental mobile browser workflow.",
+    elite:
+      "Full-season traders spending 3+ months on FC 27/FC 26 who want a 2-day free trial, lower annual spend (€19.90/yr), and official Chrome Web Store auto-updates.",
   },
 
-  communityIssuesAudit: {
-    "headline": "Where Futtbot and Elite FUT SNIPER Differ",
-    "subheadline": "Both automate trading. The main differences are price, plan length and the free trial.",
-    "issues": [
-      {
-        "title": "Plan length and price",
-        "badge": "Pricing",
-        "severity": "warning",
-        "competitorFlaw": "Futtbot's plans run from €7.49 for one month to €59.99 for one year at the time of writing, and purchases are non-refundable.",
-        "eliteSolution": "Elite FUT SNIPER costs €19.90 for a full year. Purchases are also not refundable, so use the free 2-day trial first."
-      },
-      {
-        "title": "Free trial",
-        "badge": "Trial",
-        "severity": "warning",
-        "competitorFlaw": "We could not find a free trial on Futtbot's page. The free months are bonus time on paid plans.",
-        "eliteSolution": "Every new Elite FUT SNIPER account gets a free 2-day trial with all features and no card."
-      },
-      {
-        "title": "Game version",
-        "badge": "FC 27 support",
-        "severity": "warning",
-        "competitorFlaw": "The Futtbot page we read targets EA FC 26 (version v6, October 2025).",
-        "eliteSolution": "Elite FUT SNIPER supports both EA FC 27 and FC 26 with one license."
-      }
-    ]
-  },
-
-  advertisedFeaturesAudit: {
-    "headline": "Feature Comparison: Futtbot vs Elite FUT SNIPER",
-    "subheadline": "What each tool says it does, side by side.",
-    "features": [
-      {
-        "advertisedName": "Sniping and auto-buying",
-        "competitorReality": "Yes. Auto buyer and auto sniper.",
-        "eliteAdvantage": "Searches continuously and buys matching cards automatically (sub-20ms)."
-      },
-      {
-        "advertisedName": "Bidding",
-        "competitorReality": "Yes. Auto bidder.",
-        "eliteAdvantage": "Built-in auto bidder."
-      },
-      {
-        "advertisedName": "Selling and relisting",
-        "competitorReality": "Yes. Auto seller with relisting.",
-        "eliteAdvantage": "Batch relisting with EA's 5% tax built in."
-      },
-      {
-        "advertisedName": "SBC solver",
-        "competitorReality": "SBC solver using a Futbin integration.",
-        "eliteAdvantage": "See Elite's feature page for current SBC status."
-      },
-      {
-        "advertisedName": "Platforms",
-        "competitorReality": "PC, Mac, Linux, Chromebook; Android and iOS in beta.",
-        "eliteAdvantage": "Chrome on desktop."
-      },
-      {
-        "advertisedName": "Price",
-        "competitorReality": "€7.49 (1 month), €14.99 (3 months), €59.99 (1 year), non-refundable.",
-        "eliteAdvantage": "€19.90/year, free 2-day trial."
-      }
-    ]
-  },
+  deepDiveSections: [
+    {
+      heading: "Promo-Discount Pricing vs Flat Annual Math",
+      body: "FUTTBOT displays 50%-off promotional prices across its tiers: €7.49 for 1 month (vs €14.99), €14.99 for 3 months (vs €29.99), and €59.99 for 1 year (vs €119.99). If you trade for just one promo month, €7.49 beats committing €19.90 for a year. However, once you pass the 3-month mark—two quarters at €14.99 already hits €29.98—or buy the €59.99 yearly pass, Elite FUT SNIPER saves €40.09/year against the promo rate and €100.09/year against list price.",
+    },
+    {
+      heading: "What Happens When Subscriptions Lapse",
+      body: "FUTTBOT notes that users may keep an already-downloaded copy after a plan expires, though updates and support stop. With EA FC Web App tools, keeping a frozen build rarely lasts long because even minor EA front-end tweaks break scripts. Elite FUT SNIPER delivers live compatibility updates automatically through the Chrome Web Store while your €19.90/year subscription is active (cancel anytime, non-refundable).",
+    },
+    {
+      heading: "Shared Local Privacy, Different UI & Data Feeds",
+      body: "To FUTTBOT's credit, it avoids requesting EA account passwords by attaching to your existing browser session—the same local security posture Elite FUT SNIPER uses. The biggest day-to-day differences are ergonomics and price badges: Elite separates bot controls into Chrome's native Side Panel HUD and surfaces both FUTBIN and FUTGG badges alongside a live session profit tracker.",
+    },
+  ],
 
   pricingTeardown: {
-    "headline": "Pricing: Monthly Plans vs One Yearly License",
-    "subheadline": "Futtbot sells short plans. Elite FUT SNIPER sells one yearly license.",
-    "competitorModel": {
-      "title": "Futtbot",
-      "price": "€7.49 (1 month) · €14.99 (3 months) · €59.99 (1 year), at the time of writing",
-      "hiddenCosts": [
-        "Purchases are non-refundable",
-        "We could not find a free trial",
-        "The 1-year plan costs more than Elite's €19.90/year"
-      ]
+    headline: "Pricing Audit: FUTTBOT Tiered Promos vs €19.90/Year Flat",
+    subheadline: "Comparing short-term promo flexibility against annual total cost.",
+    competitorModel: {
+      title: "FUTTBOT (futtbot.com)",
+      price: "€7.49/mo · €14.99/3mo · €59.99/yr (50% promo prices)",
+      hiddenCosts: [
+        "Standard non-promo rates double to €14.99/mo, €29.99/3mo, and €119.99/yr",
+        "No free trial before paying for the first package",
+        "No Web App patch updates or support once a subscription ends",
+      ],
     },
-    "eliteModel": {
-      "title": "Elite FUT SNIPER",
-      "price": "€19.90 / year",
-      "inclusions": [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27"
-      ]
+    eliteModel: {
+      title: "Elite FUT SNIPER Pro (v1.0.23)",
+      price: "€19.90 / year (2-day free trial, no card)",
+      inclusions: [
+        "Official Chrome Web Store installation and automatic updates",
+        "Docked Chrome Side Panel HUD with clean native Web App layout",
+        "Auto-sniping, auto-bidding, multi-filter & consumables search",
+        "Live FUTBIN/FUTGG price badges and 5% EA tax batch relisting",
+        "Live session profit tracking and Humanization++ pacing controls",
+      ],
     },
-    "summary": "Futtbot is cheaper for one month. Elite FUT SNIPER is cheaper over a year and starts with a free 2-day trial."
+    summary:
+      "FUTTBOT makes sense for a one-month promo sprint at €7.49. Across any full EA FC season, Elite FUT SNIPER costs €40.09 less than FUTTBOT's discounted yearly rate and includes a 2-day free trial.",
   },
 
   keyStatistics: [
-    {
-      "label": "Futtbot 1-year price",
-      "value": "€59.99 (at the time of writing)",
-      "source": "futtbot.com"
-    },
-    {
-      "label": "Elite 1-year price",
-      "value": "€19.90",
-      "source": "elitefutbot.com"
-    },
-    {
-      "label": "Futtbot game version",
-      "value": "EA FC 26 (v6, October 2025)",
-      "source": "futtbot.com"
-    },
-    {
-      "label": "Elite free trial",
-      "value": "2 days",
-      "source": "elitefutbot.com"
-    }
+    { label: "FUTTBOT 1-Year (Promo)", value: "€59.99 (€119.99 list)", source: "futtbot.com" },
+    { label: "FUTTBOT 1-Month (Promo)", value: "€7.49 (€14.99 list)", source: "futtbot.com" },
+    { label: "Elite FUT SNIPER", value: "€19.90 / year flat", source: "elitefutbot.com" },
+    { label: "Free Trial", value: "2 days (Elite only)", source: "Verified Dec 2026" },
   ],
 
   citations: [
-    {
-      "label": "Futtbot official site",
-      "url": "https://futtbot.com"
-    },
-    {
-      "label": "Elite FUT SNIPER comparison guide",
-      "url": "https://www.elitefutbot.com/tools/comparison-guide"
-    },
-    {
-      "label": "Automated Profit Generation in Ultimate Team",
-      "url": "https://www.elitefutbot.com/tools/sniping-guide"
-    },
-    {
-      "label": "EA Sports FC 27 Architecture Specification",
-      "url": "https://www.elitefutbot.com/fc27-fut-snipe-bot"
-    }
+    { label: "FUTTBOT Official Site", url: "https://futtbot.com/" },
+    { label: "Elite FUT SNIPER on Chrome Web Store", url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk" },
+    { label: "EA Sports FC Transfer Market Rules", url: "https://help.ea.com/en/help/ea-sports-fc/transfer-market-rules-and-bans/" },
   ],
 
   comparisonRows: [
-    {
-      "feature": "Sniping and auto-buy",
-      "elite": "Yes, sub-20ms",
-      "competitor": "Yes",
-      "winner": "tie"
-    },
-    {
-      "feature": "Bidding",
-      "elite": "Built-in auto bidder",
-      "competitor": "Yes",
-      "winner": "tie"
-    },
-    {
-      "feature": "Selling and relisting",
-      "elite": "Yes, 5% tax built in",
-      "competitor": "Yes",
-      "winner": "tie"
-    },
-    {
-      "feature": "SBC solver",
-      "elite": "See Elite's feature page",
-      "competitor": "SBC solver using Futbin",
-      "winner": "tie"
-    },
-    {
-      "feature": "Telegram control",
-      "elite": "Side Panel display",
-      "competitor": "Telegram notifications",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Shortest plan",
-      "elite": "No monthly plan",
-      "competitor": "1 month at €7.49",
-      "winner": "competitor"
-    },
-    {
-      "feature": "Price for one year",
-      "elite": "€19.90",
-      "competitor": "€59.99",
-      "winner": "elite"
-    },
-    {
-      "feature": "Free trial",
-      "elite": "2-day free trial",
-      "competitor": "None found",
-      "winner": "elite"
-    }
+    { feature: "Short 1-Month Plan", elite: "Annual only (€19.90/yr)", competitor: "€7.49 promo (€14.99 list)", winner: "competitor" },
+    { feature: "Experimental Mobile Support", elite: false, competitor: "Android/iOS beta browser option", winner: "competitor" },
+    { feature: "Annual License Cost", elite: "€19.90/yr flat", competitor: "€59.99/yr promo (€119.99 list)", winner: "elite" },
+    { feature: "Free Trial", elite: "2 days free (no card)", competitor: "None advertised", winner: "elite" },
+    { feature: "Chrome Web Store Delivery", elite: "Official store listing + auto-updates", competitor: "Website package download", winner: "elite" },
+    { feature: "Live Price Badges", elite: "FUTBIN & FUTGG inline badges", competitor: "FUTBIN integration", winner: "elite" },
+    { feature: "UI Layout", elite: "Docked Chrome Side Panel HUD", competitor: "In-page Web App overlay", winner: "elite" },
+    { feature: "Session Privacy", elite: "Local browser (no EA password)", competitor: "Local browser (no EA password)", winner: "tie" },
+    { feature: "Sniping, Bidding & Consumables", elite: "Included + 5% tax batch relisting", competitor: "Included with auto-flipping", winner: "tie" },
+    { feature: "Safety Guidance", elite: "Humanization++ variance (risk remains)", competitor: "Recommends pauses / burner caution", winner: "elite" },
   ],
 
   faqs: [
     {
-      "question": "Is Futtbot free or open source?",
-      "answer": "No. Its site presents Futtbot as a paid script with 1-month, 3-month and 1-year plans."
+      question: "How much does FUTTBOT cost for a full year?",
+      answer:
+        "FUTTBOT lists its annual plan at €119.99, frequently discounted 50% to €59.99/year. Elite FUT SNIPER charges a flat €19.90/year with no promo-code gimmicks.",
     },
     {
-      "question": "Does Futtbot need my EA password?",
-      "answer": "Its site says it does not need your EA login details."
+      question: "When is FUTTBOT cheaper than Elite FUT SNIPER?",
+      answer:
+        "If you only want a single promo month (e.g., Team of the Year) and catch the 50%-off €7.49 monthly deal or one 3-month €14.99 bundle, your upfront cash outlay is lower. Beyond 3–4 months, €19.90/year is cheaper.",
     },
     {
-      "question": "Does Futtbot have an SBC solver?",
-      "answer": "Yes. Its site lists an SBC solver that uses a Futbin integration."
+      question: "Does FUTTBOT ask for your EA login password?",
+      answer:
+        "No. Like Elite FUT SNIPER, FUTTBOT operates inside your already-authenticated EA Web App browser session without collecting your EA password.",
     },
     {
-      "question": "How does the price compare?",
-      "answer": "At the time of writing Futtbot costs €7.49 for one month and €59.99 for one year. Elite FUT SNIPER costs €19.90 for one year, with a free 2-day trial."
+      question: "Can I try FUTTBOT free before buying?",
+      answer:
+        "No free trial is advertised on futtbot.com. Elite FUT SNIPER includes a 2-day free trial with no credit card required.",
     },
     {
-      "question": "Does Elite FUT SNIPER show profit statistics?",
-      "answer": "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour."
+      question: "What happens after a FUTTBOT subscription expires?",
+      answer:
+        "You may retain the downloaded script, but live updates, patches, and support end. Because EA updates the Web App frequently, outdated copies break quickly.",
     },
     {
-      "question": "Can I try Elite FUT SNIPER for free?",
-      "answer": "Yes. Every new account gets a free 2-day trial with all features and no card needed. After that, Pro costs €19.90 per year. Purchases are not refundable, so the trial is the time to test it."
-    }
+      question: "Does either tool guarantee you won't be banned?",
+      answer:
+        "No. FUTTBOT explicitly recommends breaks and caution with main accounts. Elite FUT SNIPER applies Humanization++ randomized timing and cursor movement (no ban reports to date), yet any Web App automation carries risk under EA's Terms of Service.",
+    },
+  ],
+
+  relatedSlugs: [
+    { slug: "futsnipingbot-vs-elitefutbot", label: "FUT Sniping Bot vs Elite FUT SNIPER" },
+    { slug: "remx-vs-elitefutbot", label: "RemX vs Elite FUT SNIPER" },
+    { slug: "sniperbotitalia-vs-elitefutbot", label: "SniperBot Italia vs Elite FUT SNIPER" },
   ],
 
   reviewQuotes: [],

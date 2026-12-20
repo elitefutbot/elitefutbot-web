@@ -18,14 +18,14 @@ export const enLocale: LocaleDictionary = {
   },
   home: {
     meta: {
-      title: "EA FC 27 FUT Sniping Bot & Autobuyer | Elite FUT Sniper",
+      title: "EA FC 27 Sniping Bot & FUT Autobuyer | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper is the #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot & Ultimate Team autobuyer (FC 27 compatible). 0 Transfer market bans & free trial.",
+        "Elite FUT Sniper is an EA FC 27 sniping bot, FUT snipe bot & Ultimate Team autobuyer Chrome extension. Install from Chrome Web Store with a 2-day free trial.",
       keywords:
-        "fut sniping bot, fut snipe bot, fifa sniping bot, fifa snipe bot, ea fc 27 fut sniping bot, fc 27 sniping bot, ea fc 27 autobuyer, fc 27 fut snipe bot, fifa 27 autobuyer, chrome extension autobuyer, ai sbc solver, buy players bot fc27",
+        "fut sniping bot, fut snipe bot, fifa sniping bot, fifa snipe bot, ea fc 27 fut sniping bot, fc 27 sniping bot, ea fc 27 autobuyer, fc 27 fut snipe bot, fifa 27 autobuyer, chrome extension autobuyer, buy players bot fc27",
       ogTitle: "EA FC 27 FUT Sniping Bot & Autobuyer | Elite FUT Sniper",
       ogDescription:
-        "Elite FUT Sniper is the #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot & Ultimate Team autobuyer (FC 27 compatible). 0 Transfer market bans & free trial.",
+        "Elite FUT Sniper is the #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot & Ultimate Team autobuyer (FC 27 compatible). Install from Chrome Web Store with a 2-day free trial.",
     },
     creatorBadge: {
       originalCreator: "ORIGINAL CREATOR",
@@ -44,7 +44,7 @@ export const enLocale: LocaleDictionary = {
       ctaPricing: "View Plans & Pricing",
       ctaDemo: "Watch Live Demo",
       stats: {
-        antiBan: "Human++ Anti-Ban Tech · 0 Bans to Date",
+        antiBan: "Human++ Anti-Ban Tech · Humanization++ Pacing",
         localExtension: "Chrome Extension (100% Local)",
         provenLegacy: "FIFASniping Bot Dev Team",
       },
@@ -71,7 +71,7 @@ export const enLocale: LocaleDictionary = {
           "100% Local DOM Injection",
         ],
         stealthStatus: "Stealth Status",
-        safeBadge: "100% SAFE",
+        safeBadge: "HUMAN++",
         protectionLabel: "Protection Active",
       },
       cards: [
@@ -99,19 +99,19 @@ export const enLocale: LocaleDictionary = {
           title: "Auto-Bidding Engine",
           description: "Automatically place competitive bids on expiring transfer market auctions. Win high-value cards under market price with strict bid ceiling bounds.",
           iconName: "TrendingUp",
-          badge: "New v1.0.20",
+          badge: "New v1.0.23",
         },
         {
           title: "Multi-Filter Search",
           description: "Run multiple search queries simultaneously across Country/Nation, Club, League, Position, Gold/Silver/Bronze quality, Card Rarity (TOTW, Promos, Icons), specific ratings, and consumables.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Consumables & Chem Styles",
           description: "Filter consumables directly (Hunter, Shadow, Position, Contracts) or target player listings with valuable consumable options pre-applied for instant profit flips.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Rating & Rarity Precision",
@@ -158,7 +158,7 @@ export const enLocale: LocaleDictionary = {
         { feature: "Bézier Curve Mouse Physics", elite: true, typical: false },
         { feature: "Sub-20ms Trigger Latency", elite: true, typical: false },
         { feature: "Live Futbin Price HUD", elite: true, typical: false },
-        { feature: "AI SBC Solver Engine", elite: true, typical: false },
+        { feature: "Live FUTBIN & FUTGG Price Badges", elite: true, typical: false },
         { feature: "Zero Password Sharing (Full Security)", elite: true, typical: false },
         { feature: "Discord High-Margin Trading Filters", elite: true, typical: false },
         { feature: "Low Yearly Price (€19.90/yr, Cancel Anytime)", elite: true, typical: false },
@@ -196,7 +196,7 @@ export const enLocale: LocaleDictionary = {
         features: [
           {
             text: "Human++ Anti-Ban Technology",
-            subtext: "0 bans to date documented — exclusive stealth method",
+            subtext: "Built to reduce detection risk — all automation carries risk",
           },
           {
             text: "VIP Discord Access (Pro Members Lounge)",
@@ -210,7 +210,7 @@ export const enLocale: LocaleDictionary = {
           },
           { text: "Priority Updates & Early Patch Access" },
           { text: "10M+ Coins Earning Potential" },
-          { text: "AI SBC Solver", isSoon: true },
+          { text: "Chrome Web Store Auto-Updates", isSoon: false },
           { text: "Mobile App Access add-on · +€10/year", isSoon: true },
         ],
         cta: "Get Pro Sniper Access",
@@ -335,12 +335,12 @@ export const enLocale: LocaleDictionary = {
           a: "Yes! Elite FUT SNIPER was engineered for continuous cross-title compatibility across FC 27, FC 26, and FC 25. Our team continually updates search filters and Web App adapters.",
         },
         {
-          q: "How does the EA FC 27 & FC 26 SBC solver work?",
-          a: "Our EA FC 27 & FC 26 SBC solver integration operates inside your browser session to automatically find and purchase the cheapest players for any Squad Building Challenge.",
+          q: "Does Elite FUT SNIPER include live FUTBIN and FUTGG price badges?",
+          a: "Yes. Elite FUT SNIPER overlays live FUTBIN and FUTGG valuations directly on EA FC 27 & FC 26 Web App cards, paired with auto-sniping, auto-bidding, multi-filter search, and 5% tax-aware relisting.",
         },
         {
           q: "Is the bot truly safe from EA ban waves?",
-          a: "Safety is our number one priority. Thanks to local execution and Humanization++ with genuine Bézier curves, we have 0 bans to date.",
+          a: "Safety is our number one priority. Thanks to local execution and Humanization++ with genuine Bézier curves, we have no ban reports to date, though all automation carries risk.",
         },
         {
           q: "How do I get free beta access for the FC 27 & FC 26 sniping bot?",
@@ -356,7 +356,7 @@ export const enLocale: LocaleDictionary = {
         },
         {
           q: "How do I install it? Is it on the Chrome Web Store?",
-          a: "It is not listed on the Chrome Web Store. You download a ZIP file from your account dashboard, turn on Developer Mode in Chrome, and load it unpacked. The step-by-step guide at elitefutbot.com/install takes about 2 minutes.",
+          a: "Yes, Elite FUT SNIPER is available directly on the Chrome Web Store (1-click Add to Chrome with automatic updates). The step-by-step guide at elitefutbot.com/install takes about 2 minutes.",
         },
         {
           q: "Can I still get banned?",
@@ -389,7 +389,7 @@ export const enLocale: LocaleDictionary = {
       description:
         "Use Elite FUT SNIPER on the EA FC 27 Web App to snipe underpriced players, auto-buy and auto-list with smart filters, local Chrome execution and a free trial.",
       keywords:
-        "fc27 autobuyer, ea fc 27 autobuyer, fc 27 fut snipe bot, fc 27 sniping bot, fut 27 autobuyer, ea fc 27 trading bot, 59th minute snipe bot fc 27, fc 27 ai sbc solver",
+        "fc27 autobuyer, ea fc 27 autobuyer, fc 27 fut snipe bot, fc 27 sniping bot, fut 27 autobuyer, ea fc 27 trading bot, 59th minute snipe bot fc 27, chrome web store fut bot",
       ogTitle: "FC 27 FUT Sniping Bot & Autobuyer | Free UT Trading Tips & Guide",
       ogDescription:
         "Use Elite FUT SNIPER on the EA FC 27 Web App to snipe underpriced players, auto-buy and auto-list with smart filters, local Chrome execution and a free trial.",
@@ -399,13 +399,13 @@ export const enLocale: LocaleDictionary = {
       titleLine1: "FC 27 Autobuyer &",
       titleHighlight: "FUT Snipe Bot",
       directAnswerSnippet:
-        "Elite FUT SNIPER is a verified browser-based FC 27 autobuyer and sniping bot operating directly in the EA Sports FC 27 Web App. It executes transfer market searches and purchases in sub-20 milliseconds using local DOM injection, Humanization++ anti-ban heuristics, and an integrated 1-click AI SBC solver — completely eliminating third-party cloud servers and credential sharing.",
+        "Elite FUT SNIPER is a local Chrome extension FC 27 autobuyer and sniping bot operating directly in the EA Sports FC 27 Web App. Installed from the Chrome Web Store, it delivers auto-sniping, auto-bidding, live FUTBIN/FUTGG price badges, 5% tax-aware relisting, and Humanization++ risk-reduction pacing — with zero third-party cloud servers or EA password sharing.",
       ctaPrimary: "Download Free Beta",
       ctaSecondary: "Watch 20ms Live Demo",
       stats: {
         speed: "< 20ms Local Speed",
-        bans: "0 Bans Documented",
-        solver: "1-Click AI SBC Solver",
+        bans: "Humanization++ Pacing",
+        solver: "Chrome Web Store Auto-Updates",
         sandbox: "100% Local Sandboxed",
       },
       demoTitle: "Live Snipe Bot Interface & Transfer Market HUD",
@@ -416,7 +416,7 @@ export const enLocale: LocaleDictionary = {
       title: "Engineered for Millisecond",
       titleHighlight: "Transfer Supremacy",
       subtitle:
-        "Explore the high-velocity features engineered to out-trade cloud bots and generate millions of coins with zero ban risk.",
+        "Explore the local Chrome extension features built for auto-sniping, auto-bidding, live price badges, and Humanization++ risk-reduction pacing.",
     },
     features: [
       {
@@ -438,7 +438,7 @@ export const enLocale: LocaleDictionary = {
       {
         num: "02",
         title: "Humanization++ Anti-Ban Heuristics",
-        badge: "Zero-Ban Record",
+        badge: "Risk-Reduction Pacing",
         badgeColor: "bg-emerald-500/15 text-emerald-400 border-emerald-500/30",
         iconName: "ShieldCheck",
         tagline: "Biometric Mouse Movement & Gaussian Delays",
@@ -453,18 +453,18 @@ export const enLocale: LocaleDictionary = {
       },
       {
         num: "03",
-        title: "1-Click AI SBC Solver",
-        badge: "Integrated Intelligence",
-        badgeColor: "bg-purple-500/15 text-purple-400 border-purple-500/30",
+        title: "Chrome Web Store & Auto-Updates",
+        badge: "Automatic Updates",
+        badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
         iconName: "Sparkles",
-        tagline: "Cheapest Squad Building Solutions in Seconds",
+        tagline: "1-Click Install With Automatic Patch Delivery",
         description:
-          "Automatically calculates mathematically optimal player combinations from your club inventory and transfer market listings to solve any Squad Building Challenge at the absolute lowest coin cost.",
+          "Installs directly from the Chrome Web Store with no manual ZIP unpacking. Chrome automatically pushes compatibility updates whenever EA updates the FC 27 or FC 26 Web App.",
         highlights: [
-          "Club inventory auto-fill priority",
-          "Cheapest market card procurement",
-          "Complete chem & rating constraint solving",
-          "Single-click solution submission",
+          "Official Chrome Web Store listing",
+          "Automatic background version updates",
+          "Docked Chrome Side Panel HUD",
+          "No developer-mode sideloading required",
         ],
       },
       {
@@ -536,7 +536,7 @@ export const enLocale: LocaleDictionary = {
         },
         {
           feature: "Account Safety & Ban Risk",
-          elite: "Zero bans · Humanization++ Bézier curves",
+          elite: "Humanization++ Bézier curves (built to reduce risk)",
           cloud: "High risk · Server IP clustering triggers EA flags",
           manual: "Safe (Slow & physically exhausting)",
           highlight: true,
@@ -548,10 +548,10 @@ export const enLocale: LocaleDictionary = {
           manual: "Safe · Logged in locally",
         },
         {
-          feature: "AI SBC Solver",
-          elite: "1-Click automated solver & market auto-buy",
-          cloud: "None or paid third-party add-on",
-          manual: "Manual external search on Futbin (15+ min)",
+          feature: "Install & Updates",
+          elite: "Chrome Web Store (auto-updates)",
+          cloud: "Hosted web app / manual scripts",
+          manual: "Browser only (no extension)",
         },
         {
           feature: "Live FUTBIN & FUTGG HUD Overlay",
@@ -603,7 +603,7 @@ export const enLocale: LocaleDictionary = {
       paragraphs: [
         "The transfer market in EA Sports FC 27 is faster and more competitive than ever before. With cross-platform market liquidity and millions of active Ultimate Team traders, securing underpriced 59th-minute listings manually has become nearly impossible. High-frequency traders rely on automated browser extensions to capture mispriced meta players before human users can even process the visual confirmation.",
         "However, using the wrong automation software carries severe risks. Traditional cloud-based autobuyers require users to transmit their EA login credentials and session tokens to centralized third-party servers. When EA anti-cheat monitors identify thousands of API queries originating from clustered data center IP ranges, ban waves immediately follow.",
-        "Elite FUT SNIPER was engineered from the ground up to solve this fundamental dilemma. By executing 100% locally within your residential browser session, all transfer queries originate from your personal, trusted IP address. Combined with our proprietary Humanization++ heuristics — including mathematical Bézier mouse curves and Gaussian delay intervals — Elite FUT SNIPER achieves industry-leading sub-20ms execution speeds with a documented 0-ban record.",
+        "Elite FUT SNIPER was engineered from the ground up to solve this fundamental dilemma. By executing 100% locally within your residential browser session, all transfer queries originate from your personal IP address. Combined with our Humanization++ heuristics — including mathematical Bézier mouse curves and Gaussian delay intervals — Elite FUT SNIPER delivers sub-20ms execution built to reduce detection risk (no ban reports to date, though all automation carries risk).",
       ],
       ctaPrimary: "Download Free Beta",
       ctaSecondary: "Explore All Features",
@@ -632,8 +632,8 @@ export const enLocale: LocaleDictionary = {
           a: "Yes. Because Elite FUT SNIPER is a Google Chrome extension, it works seamlessly on Windows, macOS, Linux, and ChromeOS devices running Google Chrome, Brave, Edge, or Opera browsers.",
         },
         {
-          q: "How does the integrated 1-click AI SBC solver function?",
-          a: "The AI SBC solver reads your club's current untradeable and tradeable player inventory, compares missing positions with real-time transfer market prices, and calculates the mathematically cheapest combination to complete the challenge requirements.",
+          q: "How does Elite FUT SNIPER stay updated for Web App changes?",
+          a: "Because it installs directly from the Chrome Web Store, Chrome updates Elite FUT SNIPER automatically whenever EA changes the Web App — currently at v1.0.23. Note that it focuses on sniping, auto-bidding, multi-filter search, live FUTBIN/FUTGG price badges, and 5% tax-aware relisting rather than SBC solving.",
         },
       ],
     },
@@ -642,13 +642,13 @@ export const enLocale: LocaleDictionary = {
       title: "Dominate the FC 27 Transfer Market",
       titleHighlight: "Starting Today",
       subtitle:
-        "Join 5,000+ Ultimate Team traders generating millions of coins with sub-20ms local sniping and zero ban risk.",
+        "Test Elite FUT SNIPER free for 2 days with local Chrome Web Store install, docked Side Panel HUD, and Humanization++ risk-reduction pacing.",
       button: "Get Started Free",
       discord: "Join VIP Discord",
       perks: [
         "100% Local Chrome Extension",
         "Sub-20ms Snipe Speed",
-        "0 Bans Documented",
+        "Humanization++ Pacing",
         "€19.90/Year · Cancel Anytime",
       ],
     },
@@ -670,12 +670,12 @@ export const enLocale: LocaleDictionary = {
       titleHighlight: "Snipe, Flip & Dominate",
       titleLine2: "the Transfer Market.",
       directAnswerSnippet:
-        "Elite FUT SNIPER provides an 11-module transfer market trading suite for EA FC 27 and FC 26. Built as a 100% local Chrome extension, it integrates sub-20ms sniping, Humanization++ anti-ban technology with 0 bans to date, live Futbin price synchronisation, an in-app side panel HUD, and automated multi-filter relisting — all without external server connections or password sharing.",
+        "Elite FUT SNIPER provides an 11-module transfer market trading suite for EA FC 27 and FC 26. Built as a 100% local Chrome extension, it integrates sub-20ms sniping, Humanization++ anti-ban technology with no ban reports to date, live Futbin price synchronisation, an in-app side panel HUD, and automated multi-filter relisting — all without external server connections or password sharing.",
       ctaPrimary: "Claim Free Beta Access",
       ctaSecondary: "Watch Features in Action",
       trustHighlights: [
         { label: "Execution Speed", title: "< 20ms", desc: "Direct browser DOM injection with zero cloud proxy lag" },
-        { label: "Anti-Ban Record", title: "0 Bans", desc: "Humanization++ Bézier curves & Gaussian request pacing" },
+        { label: "Anti-Ban Record", title: "Human++", desc: "Humanization++ Bézier curves & Gaussian request pacing" },
         { label: "Market Telemetry", title: "Live Futbin", desc: "Real-time pricing overlay inside EA Web App" },
         { label: "Account Safety", title: "100% Local", desc: "Credentials never touch external servers or third-party databases" },
       ],
@@ -807,7 +807,7 @@ export const enLocale: LocaleDictionary = {
     humanizationDeepDive: {
       badge: "Anti-Ban Deep Dive",
       title: "The Science of Humanization++",
-      titleHighlight: "Zero Bans to Date",
+      titleHighlight: "Risk-Reduction Pacing",
       description:
         "Every ban wave in EA Sports FC history targeted predictable, robotic patterns. Here is how our proprietary biometrics engine eliminates every detectable signal.",
       bezierTitle: "Cubic Bézier Mouse Dynamics",
@@ -817,7 +817,7 @@ export const enLocale: LocaleDictionary = {
       jitterDesc:
         "No human clicks the exact dead-center of a button twice. Our engine introduces randomized sub-pixel jitter offsets and varies physical DOM event dispatch coordinates on every single action.",
       safetyRecordLabel: "Safety Record",
-      bansCount: "0 Bans",
+      bansCount: "Human++",
       verifiedBadge: "Verified to Date",
       testSessionDesc:
         "Audited across 5,000+ active beta testing accounts spanning FC 25, FC 26, and FC 27 Web Apps.",
@@ -837,7 +837,7 @@ export const enLocale: LocaleDictionary = {
         },
         {
           feature: "Account Safety & Ban Risk",
-          elite: "Zero bans · Local residential IP",
+          elite: "Local residential IP · Humanization++ pacing",
           cloud: "High ban wave exposure from shared server IPs",
           highlight: true,
         },
@@ -942,15 +942,15 @@ export const enLocale: LocaleDictionary = {
       ],
     },
     roadmap: {
-      badge: "In Active Development // Coming Soon",
-      title: "Coming Soon // AI SBC Solver Module",
+      badge: "v1.0.23 Live // Chrome Web Store",
+      title: "Automatic Chrome Web Store Updates",
       description:
-        "Currently in active development — our upcoming artificial intelligence engine will solve Squad Building Challenges using unassigned players and cards from your club, calculating the mathematically cheapest combination satisfying chemistry and rating requirements.",
-      status: "In Active Development",
-      licenseBadge: "Pro Plan",
-      licenseTitle: "Free Upgrade",
+        "No ZIP downloads or manual reloads. Install directly from the Chrome Web Store to receive Web App compatibility patches, filter improvements, and performance updates automatically.",
+      status: "Live on Chrome Web Store",
+      licenseBadge: "€19.90/yr Pro",
+      licenseTitle: "2-Day Free Trial",
       licenseDesc:
-        "All users with an active license will receive automatic access upon launch.",
+        "Try every shipped feature free for 2 days with no card required before subscribing.",
     },
     faqs: {
       badge: "VERIFIED INFORMATION",
@@ -962,7 +962,7 @@ export const enLocale: LocaleDictionary = {
         },
         {
           q: "How does Humanization++ Mode prevent bans in FC 27?",
-          a: "Unlike bots that send repetitive HTTP requests, Humanization++ generates real human interactions in the DOM: Bézier mouse paths, micro-jitter, and Gaussian delays (1,200ms–2,800ms), maintaining 0 bans to date.",
+          a: "Unlike bots that send repetitive HTTP requests, Humanization++ generates real human interactions in the DOM: Bézier mouse paths, micro-jitter, and Gaussian delays (1,200ms–2,800ms), maintaining no ban reports to date.",
         },
         {
           q: "Why is local execution faster and safer than cloud bots?",

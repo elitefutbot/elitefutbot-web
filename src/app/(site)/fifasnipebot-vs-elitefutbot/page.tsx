@@ -4,24 +4,23 @@ import { fifaSnipeBotData } from "@/data/competitors/fifasnipebot";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FIFA Snipe Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "fifasnipebot.com Redirects to Baker's Bot — 2026 Check",
   },
   description:
-    "FIFA snipe bot guide: five checks before you buy, and how Elite FUT SNIPER compares. fifasnipebot.com now redirects to Baker's Bot.",
+    "fifasnipebot.com redirects to Baker's Bot (£25.50/365d + £9.99/mo Pro, no trial). Compare it to Elite FUT SNIPER (€19.90/yr, Chrome Web Store, 2-day trial).",
   keywords: [
-    "fifa snipe bot",
-    "fifasnipebot",
     "fifasnipebot.com",
-    "fifa snipe bot review",
-    "fifa sniping bot",
-    "ea fc snipe bot",
-    "ea fc 27 autobuyer",
+    "fifasnipebot redirect",
+    "fifasnipebot bakers bot",
+    "fifa snipe bot alternative",
+    "fifasnipebot vs elite fut sniper",
+    "ea fc 27 snipe bot",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/fifasnipebot-vs-elitefutbot" },
   openGraph: {
-    title: "FIFA Snipe Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "fifasnipebot.com Redirects to Baker's Bot — 2026 Check",
     description:
-      "FIFA snipe bot guide: five checks before you buy, and how Elite FUT SNIPER compares. fifasnipebot.com now redirects to Baker's Bot.",
+      "fifasnipebot.com redirects to Baker's Bot (£25.50/365d + £9.99/mo Pro, no trial). Compare it to Elite FUT SNIPER (€19.90/yr, Chrome Web Store, 2-day trial).",
     url: "https://www.elitefutbot.com/fifasnipebot-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FIFA Snipe Bot vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "fifasnipebot.com Redirects to Baker's Bot — 2026 Check",
     description:
-      "FIFA snipe bot guide: five checks before you buy, and how Elite FUT SNIPER compares. fifasnipebot.com now redirects to Baker's Bot.",
+      "fifasnipebot.com redirects to Baker's Bot (£25.50/365d + £9.99/mo Pro, no trial). Compare it to Elite FUT SNIPER (€19.90/yr, Chrome Web Store, 2-day trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

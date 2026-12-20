@@ -51,7 +51,7 @@ const LEFT_FEATURES: Array<{
     title: "Multi-Filter Search",
     desc: "Target any transfer market filter: Country/Nation, Club, League, Position, Card Rarity (TOTW, Promos, Icons), exact Ratings (83+, 84+, 88+), and Gold/Silver/Bronze tiers.",
     highlight: true,
-    badge: "v1.0.20 All Filters",
+    badge: "v1.0.23 All Filters",
   },
   {
     icon: Filter,
@@ -65,8 +65,9 @@ const LEFT_FEATURES: Array<{
   },
   {
     icon: Target,
-    title: "AI SBC Solver",
-    desc: "Solve SBCs using dual FUTBIN & FUTGG price telemetry. Matches cheapest squad solutions and auto-buys missing cards.",
+    title: "Live FUTBIN & FUTGG Price Overlay",
+    desc: "View live FUTBIN and FUTGG market valuations directly on Web App cards, with automatic Chrome Web Store updates.",
+    badge: "Chrome Web Store",
   },
 ];
 

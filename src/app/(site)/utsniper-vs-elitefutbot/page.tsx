@@ -4,24 +4,23 @@ import { utSniperData } from "@/data/competitors/utsniper";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "UTSniper vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "UTSniper vs Elite FUT SNIPER: €4.99/mo + UTVPS Audited",
   },
   description:
-    "UTSniper vs Elite FUT SNIPER: compare a 1-week trial, Standard and Gold tiers and SBC solver with Elite's €19.90/year extension.",
+    "Compare UTSniper (from €4.99/mo, 7-day trial, optional €9.99/mo UTVPS & SBC) with Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension).",
   keywords: [
     "utsniper",
-    "ut sniper",
-    "utsniper review",
-    "utsniper pricing",
+    "utsniper.com",
+    "utvps pricing",
     "utsniper vs elite fut sniper",
-    "utsniper free trial",
-    "ea fc 27 autobuyer",
+    "utsniper gold sbc solver",
+    "utsniper alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/utsniper-vs-elitefutbot" },
   openGraph: {
-    title: "UTSniper vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "UTSniper vs Elite FUT SNIPER: €4.99/mo + UTVPS Audited",
     description:
-      "UTSniper vs Elite FUT SNIPER: compare a 1-week trial, Standard and Gold tiers and SBC solver with Elite's €19.90/year extension.",
+      "Compare UTSniper (from €4.99/mo, 7-day trial, optional €9.99/mo UTVPS & SBC) with Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension).",
     url: "https://www.elitefutbot.com/utsniper-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "UTSniper vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "UTSniper vs Elite FUT SNIPER: €4.99/mo + UTVPS Audited",
     description:
-      "UTSniper vs Elite FUT SNIPER: compare a 1-week trial, Standard and Gold tiers and SBC solver with Elite's €19.90/year extension.",
+      "Compare UTSniper (from €4.99/mo, 7-day trial, optional €9.99/mo UTVPS & SBC) with Elite FUT SNIPER (€19.90/yr local Chrome Web Store extension).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

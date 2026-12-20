@@ -20,12 +20,12 @@ export const frLocale: LocaleDictionary = {
     meta: {
       title: "EA FC 27 FUT Sniping Bot et Autobuyer | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper est le #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot et autobuyer Ultimate Team (compatible FC 27). 0 ban sur le marché, essai gratuit.",
+        "Elite FUT Sniper est un bot de sniping et autobuyer EA FC 27 FUT pour la Web App. Disponible sur le Chrome Web Store avec essai gratuit de 2 jours.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, bot achat revente fc 27, autobuyer ea fc 27 francais, bot sniping fifa 27, extension chrome achat revente fc27, solveur dce ia francais",
       ogTitle: "EA FC 27 FUT Sniping Bot et Autobuyer | Elite FUT Sniper",
       ogDescription:
-        "Elite FUT Sniper est le #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot et autobuyer Ultimate Team (compatible FC 27). 0 ban sur le marché, essai gratuit.",
+        "Elite FUT Sniper est un bot de sniping et autobuyer EA FC 27 & FC 26 local sur Chrome Web Store. Essai gratuit 2 jours, sans partager vos identifiants.",
     },
     creatorBadge: {
       originalCreator: "CRÉATEUR ORIGINAL",
@@ -44,7 +44,7 @@ export const frLocale: LocaleDictionary = {
       ctaPricing: "Voir les Tarifs",
       ctaDemo: "Voir la Démo en Direct",
       stats: {
-        antiBan: "Technologie Anti-Ban Human++ · 0 Bannissement à ce Jour",
+        antiBan: "Humanization++ · Réduction du risque",
         localExtension: "Extension Chrome (100% Locale)",
         provenLegacy: "Équipe Dev FIFASniping Bot",
       },
@@ -65,7 +65,7 @@ export const frLocale: LocaleDictionary = {
         description:
           "Conçu en réponse aux vagues de bannissements — va bien au-delà de simples minuteurs et simule de véritables mouvements et clics de souris. Génère des courbes mathématiques de Bézier, des micro-tremblements aléatoires et des délais de défilement naturels.",
         highlights: [
-          "0 Bannissement sur le Marché à ce Jour",
+          "Aucun bannissement signalé à ce jour (risque présent)",
           "Dynamique de Souris Bézier",
           "Micro-Jitter Aléatoire",
           "Injection 100% Locale dans le DOM",
@@ -99,19 +99,19 @@ export const frLocale: LocaleDictionary = {
           title: "Moteur d'Auto-Enchère",
           description: "Placez automatiquement des enchères compétitives sur les cartes en fin de vente. Remportez des cartes sous le prix du marché avec un plafond strict.",
           iconName: "TrendingUp",
-          badge: "Nouveau v1.0.20",
+          badge: "Nouveau v1.0.23",
         },
         {
           title: "Recherche Multi-Filtres",
           description: "Exécutez plusieurs requêtes simultanément sur Pays/Nationalité, Club, Championnat, Poste, Qualité Or/Argent/Bronze, Rareté (TOTW, Promos, Icônes), notes exactes et consommables.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Consommables & Styles",
           description: "Filtrez directement les consommables (Chasseur, Ombre, Changement de poste, Contrats) ou ciblez les joueurs avec consommables appliqués pour des bénéfices instantanés.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Précision Notes & Raretés",
@@ -207,7 +207,7 @@ export const frLocale: LocaleDictionary = {
           { text: "Sniping Multi-Onglets Local" },
           {
             text: "Technologie Anti-Ban Human++",
-            subtext: "0 bannissement à ce jour — méthode furtive exclusive",
+            subtext: "Courbes de Bézier et pauses gaussiennes pour réduire le risque",
           },
           {
             text: "Accès Salon VIP Discord (Membres Pro)",
@@ -351,7 +351,7 @@ export const frLocale: LocaleDictionary = {
         },
         {
           q: "Est-ce vraiment sans risque de bannissement ?",
-          a: "La sécurité est notre priorité absolue. Grâce à l'exécution locale et au mode Humanization++ avec de vraies courbes de Bézier, nous enregistrons 0 bannissement à ce jour.",
+          a: "Tout outil d'automatisation comporte un risque vis-à-vis des conditions d'EA. Grâce à l'exécution locale (sans partager vos identifiants) et au moteur Humanization++, nous réduisons ce risque : aucun bannissement signalé à ce jour, sans garantie absolue.",
         },
         {
           q: "Comment obtenir un accès Bêta Gratuit pour le Bot de Sniping FC 27 & FC 26 ?",
@@ -367,7 +367,7 @@ export const frLocale: LocaleDictionary = {
         },
         {
           q: "Comment l'installer ? Est-il sur le Chrome Web Store ?",
-          a: "Il n'est pas listé sur le Chrome Web Store. Vous téléchargez un fichier ZIP depuis le tableau de bord de votre compte, activez le mode développeur dans Chrome et le chargez en tant qu'extension non empaquetée. Le guide pas à pas sur elitefutbot.com/install prend environ 2 minutes.",
+          a: "Oui, Elite FUT SNIPER est disponible directement sur le Chrome Web Store (installation en 1 clic avec mises à jour automatiques). Le guide pas à pas sur elitefutbot.com/install prend environ 2 minutes.",
         },
         {
           q: "Puis-je quand même être banni ?",
@@ -396,7 +396,7 @@ export const frLocale: LocaleDictionary = {
   },
   snipeBot: {
     meta: {
-      title: "FC 27 FUT Bot de Sniping & Autobuyer | Conseils et Guide d'Achat-Revente UT Gratuits",
+      title: "Autobuyer Web App EA FC 27 : Guide & Config | Elite FUT",
       description:
         "Utilisez Elite FUT SNIPER sur la Web App EA FC 27 : sniper des joueurs sous-cotés, acheter et lister en automatique, filtres intelligents, exécution locale.",
       keywords:
@@ -415,7 +415,7 @@ export const frLocale: LocaleDictionary = {
       ctaSecondary: "Voir la Démo",
       stats: {
         speed: "< 20ms Vitesse de Sniping",
-        bans: "0 Bannissement Enregistré",
+        bans: "Réduction du risque Humanization++",
         solver: "Solveur de DCE par IA en 1 Clic",
         sandbox: "100% Local dans le Navigateur",
       },
@@ -451,13 +451,13 @@ export const frLocale: LocaleDictionary = {
         badge: "Sécurité Maximale",
         badgeColor: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
         iconName: "ShieldCheck",
-        tagline: "0 Bannissement Enregistré sur le Marché",
+        tagline: "Rythme humain conçu pour réduire le risque",
         description:
           "Applique des trajectoires de souris en courbes de Bézier, des micro-tremblements aléatoires et des délais gaussiens (1 200ms–2 800ms) rendant les actions impossibles à distinguer d'un humain.",
         highlights: [
           "Simulation dynamique de souris Bézier",
           "Intervalles gaussiens aléatoires",
-          "0 ban sur toutes les saisons évaluées",
+          "Aucun signalement à ce jour (risque non nul)",
         ],
       },
       {
@@ -612,7 +612,7 @@ export const frLocale: LocaleDictionary = {
         },
         {
           feature: "Bannissements Enregistrés",
-          elite: "0 Bannissement sur toutes les saisons testées",
+          elite: "Réduction du risque (aucun signalement à ce jour)",
           cloud: "Vagues fréquentes de bannissement automatique",
           manual: "Zéro risque de bannissement",
         },
@@ -702,7 +702,7 @@ export const frLocale: LocaleDictionary = {
         },
         {
           q: "Est-ce sécurisé d'utiliser cet Autobuyer contre les bannissements d'EA ?",
-          a: "Oui. Elite FUT SNIPER intègre notre moteur Humanization++. Il reproduit le comportement humain avec des courbes de Bézier pour la souris, des micro-tremblements et des pauses gaussiennes (1 200ms–2 800ms). L'exécution locale élimine toute signature de serveur cloud, garantissant 0 bannissement à ce jour.",
+          a: "Oui. Elite FUT SNIPER intègre le moteur Humanization++ : courbes de Bézier, micro-tremblements et pauses gaussiennes (1 200ms–2 800ms). L'exécution locale sans serveur cloud réduit le risque de détection (aucun bannissement signalé à ce jour), mais tout bot comporte un risque selon les règles d'EA.",
         },
         {
           q: "Dois-je renseigner mon mot de passe EA ou des cookies ?",
@@ -747,7 +747,7 @@ export const frLocale: LocaleDictionary = {
   },
   featuresPage: {
     meta: {
-      title: "Fonctionnalités GRATUITES Bot de Sniping & Autobuyer FC 27 | Elite FUT Bot",
+      title: "Fonctionnalités Bot Sniping & Autobuyer FC 27 | Elite FUT",
       description:
         "Fonctionnalités d'Elite FUT Bot pour EA FC 27 : auto-snipe, autobuyer, auto-list, filtres intelligents, prix Futbin, filtres gratuits et essai de 2 jours.",
       keywords:
@@ -762,14 +762,14 @@ export const frLocale: LocaleDictionary = {
       titleHighlight: "Sniper",
       titleLine2: ", Rehausser et Gagner",
       directAnswerSnippet:
-        "Elite FUT SNIPER est une suite de sniping et d'achat revente 100% locale sous forme d'extension Chrome pour EA FC 26 et FC 27. Elle automatise les recherches du marché en cycles sous les 20ms avec la physique anti-détection Bézier Humanization++, sans partage d'identifiants et affichant 0 bannissement sur le marché à ce jour.",
+        "Elite FUT SNIPER est une extension Chrome 100% locale pour EA FC 26 et FC 27. Elle automatise les recherches du marché avec le moteur Humanization++ pour réduire le risque de détection, sans partage d'identifiants (aucun signalement à ce jour, mais un risque subsiste).",
       ctaPrimary: "Démarrer l'Essai Gratuit de 2 Jours",
       ctaSecondary: "Découvrir les 11 Modules",
       trustHighlights: [
         {
           label: "Anti-Ban",
           title: "Humanization++",
-          desc: "0 bannissement recensé à ce jour",
+          desc: "Conçu pour réduire le risque (aucun signalement)",
         },
         {
           label: "Vitesse d'Exécution",
@@ -868,7 +868,7 @@ export const frLocale: LocaleDictionary = {
       {
         num: "06",
         title: "Mode Humanization++",
-        tagline: "0 Bannissement sur le Marché des Transferts",
+        tagline: "Rythme humain pour réduire le risque",
         description:
           "Conçu en réponse aux mécanismes d'analyse automatique d'EA. Génère des mouvements de souris en courbes de Bézier réelles, des micro-vibrations et des clics physiques dans le DOM.",
         badge: "Sécurité Phare",
@@ -956,7 +956,7 @@ export const frLocale: LocaleDictionary = {
     humanizationDeepDive: {
       badge: "Protocole Furtif Phare",
       title: "Mode Humanization++ :",
-      titleHighlight: "0 Bannissement sur Toutes les Saisons",
+      titleHighlight: "Risque Réduit en Local",
       description:
         "Les scripts standards génèrent des requêtes HTTP prévisibles et automatisées. Lorsque le système de sécurité d'EA inspecte l'activité dans le DOM, ces comportements sont repérés. Humanization++ élimine ce problème en reproduisant la gestuelle humaine réelle dans le navigateur.",
       bezierTitle: "Physique de Souris Bézier",
@@ -966,7 +966,7 @@ export const frLocale: LocaleDictionary = {
       jitterDesc:
         "Micro-tremblements au sous-pixel et durées d'appui variables sur chaque bouton.",
       safetyRecordLabel: "Historique de Sécurité",
-      bansCount: "0 BANNISSEMENT",
+      bansCount: "LOCAL",
       verifiedBadge: "Dossier Vierge Vérifié",
       testSessionDesc:
         "Éprouvé sur plus de 14 000 sessions d'utilisateurs sur FC 26 et FC 27.",
@@ -997,7 +997,7 @@ export const frLocale: LocaleDictionary = {
         },
         {
           feature: "Bannissements Recensés",
-          elite: "0 Bannissement sur le marché à ce jour",
+          elite: "Risque réduit · aucun signalement à ce jour",
           cloud: "Vagues récurrentes de bannissement automatique",
         },
         {
@@ -1111,7 +1111,7 @@ export const frLocale: LocaleDictionary = {
         },
         {
           q: "Comment le Mode Humanization++ évite-t-il les bannissements sur FC 27 ?",
-          a: "Contrairement aux bots envoyant des requêtes HTTP brutes, Humanization++ génère une gestuelle humaine réelle dans le DOM : courbes de Bézier pour la souris, micro-tremblements et pauses gaussiennes (1 200ms–2 800ms), assurant 0 ban à ce jour.",
+          a: "Contrairement aux bots envoyant des requêtes HTTP brutes, Humanization++ génère une gestuelle naturelle dans le DOM : courbes de Bézier, micro-tremblements et pauses gaussiennes (1 200ms–2 800ms) pour réduire le risque de détection. Aucun signalement à ce jour, mais un risque reste possible.",
         },
         {
           q: "Pourquoi l'exécution locale est-elle plus rapide et sûre que les bots cloud ?",

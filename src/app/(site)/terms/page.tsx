@@ -3,11 +3,11 @@ import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "Read the Terms of Service for Elite FUT SNIPER. Understand user agreements, Stripe billing terms, our strict no-refund SaaS policy, and 2-day free trial conditions.",
+  description: "Read Elite FUT SNIPER's Terms of Service: user agreements, Stripe billing, no-refund SaaS policy, account risk notice, and 2-day free trial terms.",
   alternates: { canonical: "https://www.elitefutbot.com/terms" },
   openGraph: {
     title: "Terms of Service | Elite FUT SNIPER",
-    description: "Read the Terms of Service for Elite FUT SNIPER. Understand user agreements, Stripe billing terms, our strict no-refund SaaS policy, and 2-day free trial conditions.",
+    description: "Read Elite FUT SNIPER's Terms of Service: user agreements, Stripe billing, no-refund SaaS policy, account risk notice, and 2-day free trial terms.",
     url: "https://www.elitefutbot.com/terms",
     siteName: "Elite FUT SNIPER",
     type: "website",
@@ -85,7 +85,7 @@ export default function TermsPage() {
             <ul className="list-disc pl-6 space-y-2">
               <li><strong>Payment Processor (Stripe):</strong> We use Stripe to process all subscription payments, add-ons, and billing management. We do not store your credit card or payment credentials on our servers. By submitting payment details at Stripe Checkout, you authorize Stripe to charge your designated payment method in accordance with your selected plan.</li>
               <li><strong>Billing Cycle:</strong> The Pro plan is billed annually (€19.90 per year at the current price). Licenses purchased before the switch to yearly billing remain valid until their stated expiry date.</li>
-              <li><strong>Automatic Renewal:</strong> Your subscription automatically renews through Stripe at the end of each yearly billing cycle and the payment method on file is charged, unless you cancel before the renewal date. If you already hold an active license when you turn on automatic renewal, nothing is charged until that license&apos;s expiry date, which becomes your renewal date.</li>
+              <li><strong>Automatic Renewal:</strong>{" "}Your subscription automatically renews through Stripe at the end of each yearly billing cycle and the payment method on file is charged, unless you cancel before the renewal date. If you already hold an active license when you turn on automatic renewal, nothing is charged until that license&apos;s expiry date, which becomes your renewal date.</li>
               <li><strong>Mobile App Access Add-on:</strong> Mobile App Access is an optional add-on (€10 per year at the current price) available only together with an active Pro plan. It works only while your Pro plan is active and ends when your Pro plan ends. When added to an existing plan or license, it is charged pro rata via Stripe for the time remaining until your renewal or expiry date, and from then on renews together with Pro.</li>
               <li><strong>Price Adjustments:</strong> We reserve the right to change our subscription fees. Any price changes will be communicated in advance and will apply only to subsequent billing periods.</li>
             </ul>

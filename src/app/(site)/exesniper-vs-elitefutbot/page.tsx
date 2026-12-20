@@ -4,24 +4,22 @@ import { exeSniperData } from "@/data/competitors/exesniper";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "ExeSniper vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "FUT ExeSniper vs Elite FUT SNIPER: Free Tier & Pricing",
   },
   description:
-    "ExeSniper vs Elite FUT SNIPER: both are Chrome extensions. Compare free and premium tools, pricing clarity, auto bidding and Elite's free 2-day trial.",
+    "FUT ExeSniper (~10k users, 4.4★) splits free shortcuts from login-gated Premium. Compare it with Elite FUT SNIPER (€19.90/yr flat, 2-day free trial).",
   keywords: [
-    "exesniper",
-    "exe sniper",
-    "exesniper review",
     "exesniper vs elite fut sniper",
-    "exesniper premium",
-    "ea fc sniping bot chrome extension",
-    "best ea fc sniping bot 2026",
+    "fut exesniper review",
+    "fut exesniper pricing",
+    "exesniper chrome extension",
+    "exesniper alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/exesniper-vs-elitefutbot" },
   openGraph: {
-    title: "ExeSniper vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT ExeSniper vs Elite FUT SNIPER: Free Tier & Pricing",
     description:
-      "ExeSniper vs Elite FUT SNIPER: both are Chrome extensions. Compare free and premium tools, pricing clarity, auto bidding and Elite's free 2-day trial.",
+      "FUT ExeSniper (~10k users, 4.4★) splits free shortcuts from login-gated Premium. Compare it with Elite FUT SNIPER (€19.90/yr flat, 2-day free trial).",
     url: "https://www.elitefutbot.com/exesniper-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +27,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ExeSniper vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "FUT ExeSniper vs Elite FUT SNIPER: Free Tier & Pricing",
     description:
-      "ExeSniper vs Elite FUT SNIPER: both are Chrome extensions. Compare free and premium tools, pricing clarity, auto bidding and Elite's free 2-day trial.",
+      "FUT ExeSniper (~10k users, 4.4★) splits free shortcuts from login-gated Premium. Compare it with Elite FUT SNIPER (€19.90/yr flat, 2-day free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

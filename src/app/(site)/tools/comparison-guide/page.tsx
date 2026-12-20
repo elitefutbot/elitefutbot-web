@@ -2,17 +2,21 @@ import { Metadata } from "next";
 import ComparisonHubClient from "./ComparisonHubClient";
 import { COMPARISONS } from "@/data/comparisons-hub";
 
+const TOTAL = COMPARISONS.length;
+const PAGE_TITLE = `Compare ${TOTAL} FUT Bots & Autobuyers | Elite FUT SNIPER`;
+const PAGE_DESC = `Side-by-side comparisons of Elite FUT SNIPER vs ${TOTAL} EA FC 27 & FC 26 sniping bots, cloud autobuyers, extensions & utilities: pricing, setup & trade-offs.`;
+
 export const metadata: Metadata = {
   title: {
-    absolute: "FUT Bot Comparison Hub: Reviewing 54 Platforms | Elite FUT Bot",
+    absolute: PAGE_TITLE,
   },
-  description: "Compare Elite FUT SNIPER against 54 major FUT bots, autobuyers, and trading tools. Side-by-side speed, safety, and FC 27 feature breakdowns.",
+  description: PAGE_DESC,
   alternates: {
     canonical: "https://www.elitefutbot.com/tools/comparison-guide",
   },
   openGraph: {
-    title: "FUT Bot Comparison Hub: Reviewing 54 Platforms | Elite FUT Bot",
-    description: "Compare Elite FUT SNIPER against 54 major FUT bots, autobuyers, and trading tools. Full breakdowns including speed, safety, and features.",
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
     url: "https://www.elitefutbot.com/tools/comparison-guide",
     siteName: "Elite FUT SNIPER",
     type: "website",
@@ -20,8 +24,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FUT Bot Comparison Hub: Reviewing 54 Platforms | Elite FUT Bot",
-    description: "Compare Elite FUT SNIPER against 54 FUT bots. Speed, safety, features — full side-by-side breakdowns.",
+    title: PAGE_TITLE,
+    description: PAGE_DESC,
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
@@ -33,7 +37,7 @@ export default function ComparisonGuidePage() {
       {
         "@type": "CollectionPage",
         name: "FUT Bot Comparison Hub",
-        description: "Comprehensive side-by-side comparisons of Elite FUT SNIPER against 54 automated trading tools and sniping extensions.",
+        description: `Side-by-side comparisons of Elite FUT SNIPER against ${COMPARISONS.length} EA FC 27 & FC 26 trading tools, cloud autobuyers, and browser extensions.`,
         url: "https://www.elitefutbot.com/tools/comparison-guide",
       },
       {

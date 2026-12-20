@@ -17,7 +17,7 @@ import { PRO_PRICE_LABEL } from "@/lib/pricing";
 const PAGE_URL = "https://www.elitefutbot.com/fut-sniping-bot-free-trial";
 const TITLE = "FUT Sniping Bot Free Trial (EA FC 27) | Elite FUT SNIPER";
 const DESCRIPTION =
-  "Try the Elite FUT SNIPER FUT sniping bot and autobuyer free for 2 days. All features, no credit card, quick Chrome setup. See what is included and how to start.";
+  "Try Elite FUT SNIPER free for 2 days on EA FC 27 & FC 26. All shipped features, no credit card, Chrome Web Store install. See what is included and start now.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
@@ -96,8 +96,8 @@ const steps = [
   },
   {
     n: "02",
-    title: "Download and install the extension",
-    body: "Download the ZIP from your account dashboard, turn on Developer Mode in Chrome and load it unpacked. It is not on the Chrome Web Store. The install guide walks through it in about two minutes.",
+    title: "Add it from the Chrome Web Store",
+    body: "Install Elite FUT SNIPER directly from the Chrome Web Store in one click and pin it to your toolbar. Chrome updates it automatically. The install guide walks through the full setup in about two minutes.",
   },
   {
     n: "03",
@@ -194,7 +194,7 @@ const webPageJsonLd = {
   isPartOf: { "@id": "https://www.elitefutbot.com/#website" },
   about: { "@id": "https://www.elitefutbot.com/#software" },
   datePublished: "2026-11-05",
-  dateModified: "2026-11-05",
+  dateModified: "2026-12-21",
 };
 
 export default function FutSnipingBotFreeTrialPage() {
@@ -301,8 +301,7 @@ export default function FutSnipingBotFreeTrialPage() {
               ))}
             </ul>
             <p className="text-sm text-gray-400 mt-6 max-w-3xl">
-              Not available yet: the AI SBC Solver is still in development, and mobile access is coming
-              soon. Neither is part of the trial.
+              Note: Elite FUT SNIPER focuses on transfer market sniping, auto-bidding, live price badges, and 5% tax-aware relisting. It runs on desktop Chromium browsers (Chrome, Brave, Edge, Opera) and does not include an SBC solver.
             </p>
           </section>
 
@@ -335,6 +334,15 @@ export default function FutSnipingBotFreeTrialPage() {
                 Create free account
                 <ArrowRight className="w-4 h-4" />
               </Link>
+              <a
+                href="https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="px-6 py-3 bg-white/5 border border-primary/30 text-primary font-bold text-sm rounded-xl hover:bg-primary/10 transition-all flex items-center justify-center gap-1.5"
+              >
+                Add to Chrome
+                <ChevronRight className="w-4 h-4" />
+              </a>
               <Link
                 href="/install"
                 className="px-6 py-3 bg-white/5 border border-white/10 text-white font-bold text-sm rounded-xl hover:bg-white/10 transition-all flex items-center justify-center gap-1.5"
@@ -500,7 +508,7 @@ export default function FutSnipingBotFreeTrialPage() {
               </Link>
               {" · "}
               <Link href="/tools/comparison-guide" className="text-primary hover:underline">
-                compare 54 FUT tools
+                compare FUT tools
               </Link>
               {" · "}
               <Link href="/tools/tax-calculator" className="text-primary hover:underline">

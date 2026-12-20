@@ -33,10 +33,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "FC 27 FUT Sniping Bot & Autobuyer Features | Elite FUT Sniper",
+    absolute: "FC 27 Sniping Bot & Autobuyer Features | Elite FUT Sniper",
   },
   description:
-    "Explore Elite FUT Sniper's EA FC 27 FUT sniping bot & autobuyer features: sub-20ms FUT snipe bot, auto-bidding, FUTBIN/FUT.GG auto-pricing, 0 bans & free trial.",
+    "Explore Elite FUT Sniper's EA FC 27 sniping bot features: auto-sniping, auto-bidding, multi-filter search, FUTBIN/FUTGG price badges & 2-day free trial.",
   keywords:
     "fut sniping bot features, fc 27 fut sniping bot, fut snipe bot, fc 27 autobuyer features, fut auto bidder, futbin auto pricing bot, humanization anti ban fut bot, elite fut sniper features",
   alternates: {
@@ -44,9 +44,9 @@ export const metadata: Metadata = {
     languages: getHreflangAlternates("/fc27-fut-sniping-bot-autobuyer-features"),
   },
   openGraph: {
-    title: "FC 27 FUT Sniping Bot & Autobuyer Features | Elite FUT Sniper",
+    title: "FC 27 Sniping Bot & Autobuyer Features | Elite FUT Sniper",
     description:
-      "Explore Elite FUT Sniper's EA FC 27 FUT sniping bot & autobuyer features: sub-20ms FUT snipe bot, auto-bidding, FUTBIN/FUT.GG auto-pricing, 0 bans & free trial.",
+      "Explore Elite FUT Sniper's EA FC 27 sniping bot features: auto-sniping, auto-bidding, multi-filter search, FUTBIN/FUTGG price badges & 2-day free trial.",
     type: "website",
     url: "https://www.elitefutbot.com/fc27-fut-sniping-bot-autobuyer-features",
     images: [
@@ -60,9 +60,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "FC 27 FUT Sniping Bot & Autobuyer Features | Elite FUT Sniper",
+    title: "FC 27 Sniping Bot & Autobuyer Features | Elite FUT Sniper",
     description:
-      "Explore Elite FUT Sniper's EA FC 27 FUT sniping bot & autobuyer features: sub-20ms FUT snipe bot, auto-bidding, FUTBIN/FUT.GG auto-pricing, 0 bans & free trial.",
+      "Explore Elite FUT Sniper's EA FC 27 sniping bot features: auto-sniping, auto-bidding, multi-filter search, FUTBIN/FUTGG price badges & 2-day free trial.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };
@@ -85,7 +85,7 @@ const FEATURES = [
     description:
       "Automatically places high-speed, calculated bids on expiring transfer market auctions. Capitalizes on underpriced cards right before auctions expire with strict bid ceiling bounds to prevent overpaying.",
     icon: Coins,
-    badge: "v1.0.20 Auto-Bidder",
+    badge: "v1.0.23 Auto-Bidder",
     specs: ["Expiring auction bid sniping", "Customizable bid ceiling limits", "Outbids rivals below market value"],
   },
   {
@@ -116,7 +116,7 @@ const FEATURES = [
     description:
       "Execute simultaneous multi-filter search queries across every transfer market parameter: Country/Nation, Club, League, Position, Quality (Gold, Silver, Bronze), Card Rarity (TOTW, Promos, Icons, Heroes), and specific Player Ratings (83+, 84+, 88+). Filter consumables directly (Hunter, Shadow, Position Modifiers, Contracts, Managers) or target player listings with valuable consumable options pre-applied.",
     icon: Sliders,
-    badge: "v1.0.20 All Market Filters",
+    badge: "v1.0.23 All Market Filters",
     specs: [
       "Simultaneous queries across Country, Club, League & Position",
       "Target exact player ratings (83+, 84+, 88+) for promo SBC fodder",
@@ -146,7 +146,7 @@ const FEATURES = [
   {
     num: "07",
     title: "Humanization++ Mode",
-    tagline: "0 Transfer Market Bans To Date",
+    tagline: "Humanization++ Stealth Pacing",
     description:
       "Engineered specifically in response to EA automated anti-cheat detection waves. Generates realistic Bézier mouse trajectories, randomized micro-jitter movements, natural button dwell times, and variable scroll pacing directly inside the browser DOM.",
     icon: ShieldCheck,
@@ -156,7 +156,7 @@ const FEATURES = [
       "Smooth mathematical Bézier curves",
       "Dynamic pixel micro-jitter",
       "Human dwell & click simulation",
-      "Zero server bans across all seasons",
+      "Built to reduce risk (all automation carries risk)",
     ],
   },
   {
@@ -236,9 +236,9 @@ const OUTPERFORM_COMPARISON = [
     highlight: true,
   },
   {
-    feature: "Bans Recorded",
-    elite: "0 Transfer Market Bans To Date",
-    cloud: "Frequent automated ban waves",
+    feature: "Account Risk Profile",
+    elite: "Humanization++ pacing (built to reduce risk)",
+    cloud: "Higher risk (shared cloud IPs & logins)",
     highlight: true,
   },
   {
@@ -299,7 +299,7 @@ const OUTPERFORM_POINTS = [
     desc: "Run multiple player search queries simultaneously across Country/Nation, Club, League, Position, Gold/Silver/Bronze quality, Card Rarity (TOTW, Promos, Icons), and custom market criteria.",
     icon: Filter,
     highlight: true,
-    badge: "v1.0.20 All Filters",
+    badge: "v1.0.23 All Filters",
     tags: ["Country", "Club", "League", "Position", "Rarity", "83+ Fodder", "Consumables"],
   },
   {
@@ -346,7 +346,7 @@ const FAQS = [
   },
   {
     q: "How does Humanization++ Mode prevent transfer market bans in FC 27?",
-    a: "Unlike traditional bots that send repetitive raw HTTP requests, Humanization++ generates authentic human-like DOM interactions: smooth mathematical Bézier mouse paths, pixel micro-jitter, randomized click coordinates, and Gaussian delay intervals (1,200ms–2,800ms). It has maintained a clean record of 0 transfer market bans to date.",
+    a: "Unlike traditional bots that send repetitive raw HTTP requests, Humanization++ generates authentic human-like DOM interactions: smooth mathematical Bézier mouse paths, pixel micro-jitter, randomized click coordinates, and Gaussian delay intervals (1,200ms–2,800ms). It is built to reduce detection risk (no ban reports to date), though any automation carries risk under EA's terms.",
   },
   {
     q: "Why is local browser execution faster and safer than cloud-based bots?",
@@ -378,7 +378,7 @@ export default function FC27FeaturesPage() {
           "name": "Elite FUT SNIPER",
         },
         "description":
-          "100% local Chrome extension autobuyer and sniping bot for EA FC 26 & FC 27. Sub-20ms market search, Humanization++ anti-ban technology with 0 bans to date, live FUTBIN & FUTGG pricing, and 365-day licensing.",
+          "100% local Chrome Web Store extension autobuyer and sniping bot for EA FC 26 & FC 27. Sub-20ms market search, Humanization++ risk-reduction pacing, live FUTBIN & FUTGG pricing, and 365-day licensing.",
         "offers": {
           "@type": "Offer",
           "url": "https://www.elitefutbot.com/fc27-fut-sniping-bot-autobuyer-features",
@@ -453,7 +453,7 @@ export default function FC27FeaturesPage() {
         <div className="max-w-6xl mx-auto px-6 relative z-10 text-center">
           <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-primary/10 border border-primary/25 text-primary text-xs font-mono font-bold uppercase tracking-wider mb-6">
             <Sparkles className="w-3.5 h-3.5" />
-            <span>v1.0.20 Update Live • Multi-Filter, Auto-Bidding &amp; Consumables</span>
+            <span>v1.0.23 Update Live • Multi-Filter, Auto-Bidding &amp; Consumables</span>
           </div>
 
           <h1 className="font-display text-4xl sm:text-5xl md:text-6xl font-black tracking-tight leading-[1.08] mb-6">
@@ -464,7 +464,7 @@ export default function FC27FeaturesPage() {
           {/* Standalone AEO / GEO Definition Passage (40-60 Words) */}
           <div className="max-w-3xl mx-auto p-4 sm:p-5 rounded-2xl bg-white/[0.04] border border-white/10 mb-8 text-left">
             <p className="text-gray-200 text-sm sm:text-base leading-relaxed font-normal">
-              <strong className="text-primary font-bold">Elite FUT SNIPER</strong> is a 100% local Chrome extension <strong className="text-white">EA FC 27 FUT sniping bot, FUT snipe bot, and Ultimate Team autobuyer</strong> (compatible with FC 27 &amp; FC 26). Featuring our new v1.0.20 update with multi-filter search (country/nation, club, league, position, card rarity, specific ratings 83+, Gold/Silver/Bronze, consumables &amp; chem styles), and high-frequency auto-bidding, it operates in sub-20ms cycles with Humanization++ Bézier anti-detection physics and <strong className="text-white">0 transfer market bans to date</strong> across all seasons.
+              <strong className="text-primary font-bold">Elite FUT SNIPER</strong> is a 100% local Chrome Web Store extension <strong className="text-white">EA FC 27 FUT sniping bot, FUT snipe bot, and Ultimate Team autobuyer</strong>{" "}(compatible with FC 27 &amp; FC 26). Featuring our v1.0.23 update with multi-filter search (country/nation, club, league, position, card rarity, specific ratings 83+, Gold/Silver/Bronze, consumables &amp; chem styles) and high-frequency auto-bidding, it operates in sub-20ms cycles with Humanization++ Bézier pacing designed to reduce detection risk.
             </p>
           </div>
 
@@ -496,7 +496,7 @@ export default function FC27FeaturesPage() {
             <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10">
               <div className="text-primary font-mono text-[10px] font-bold uppercase tracking-widest">Anti-Ban</div>
               <div className="text-sm font-bold text-white mt-0.5">Humanization++</div>
-              <div className="text-xs text-gray-300">0 bans reported to date</div>
+              <div className="text-xs text-gray-300">Built to reduce risk</div>
             </div>
             <div className="p-4 rounded-xl bg-white/[0.03] border border-white/10">
               <div className="text-primary font-mono text-[10px] font-bold uppercase tracking-widest">Execution Speed</div>
@@ -678,7 +678,7 @@ export default function FC27FeaturesPage() {
                 </div>
                 <h2 className="font-display text-3xl sm:text-5xl font-black text-white mb-4">
                   Humanization++ Mode: <br />
-                  <span className="text-primary">0 Bans Across All Seasons</span>
+                  <span className="text-primary">Built to Reduce Detection Risk</span>
                 </h2>
                 <p className="text-gray-200 text-base leading-relaxed mb-6 font-normal">
                   Standard bot scripts send predictable, robotic fetch requests directly to API endpoints. When EA&apos;s automated anti-cheat inspects DOM activity, non-human patterns are instantly flagged. <strong className="text-white">Humanization++</strong> eliminates this vulnerability by replicating physical human trading mechanics inside the browser.
@@ -702,12 +702,12 @@ export default function FC27FeaturesPage() {
               </div>
 
               <div className="p-6 rounded-2xl bg-dark border border-white/15 text-center shrink-0 w-full lg:w-72">
-                <div className="text-xs font-mono font-bold uppercase tracking-widest text-primary mb-1">Safety Record</div>
-                <div className="text-4xl sm:text-5xl font-black text-white font-display my-2">0 BANS</div>
+                <div className="text-xs font-mono font-bold uppercase tracking-widest text-primary mb-1">Stealth Architecture</div>
+                <div className="text-3xl sm:text-4xl font-black text-white font-display my-2">HUMAN++</div>
                 <div className="text-xs text-emerald-400 font-bold uppercase tracking-wider bg-emerald-500/10 py-1 px-2.5 rounded-full border border-emerald-500/30 inline-block mb-3">
-                  Verified Clean Record
+                  Risk-Reduction Pacing
                 </div>
-                <p className="text-xs text-gray-400">Tested across 14,000+ user sessions in FC 26 &amp; FC 27.</p>
+                <p className="text-xs text-gray-400">No ban reports to date. All automation carries risk under EA&apos;s terms.</p>
               </div>
             </div>
           </div>
@@ -827,39 +827,48 @@ export default function FC27FeaturesPage() {
         </div>
       </section>
 
-      {/* On The Roadmap Section */}
+      {/* Chrome Web Store & Continuous Updates Section */}
       <section className="py-24 max-w-6xl mx-auto px-6">
         <div className="rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-white/[0.04] to-dark border border-white/10 relative overflow-hidden">
           <div className="absolute top-0 right-0 w-80 h-80 bg-primary/5 blur-[100px] pointer-events-none"></div>
 
           <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
             <div className="max-w-2xl">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/10 border border-amber-400/30 text-amber-400 text-xs font-mono font-bold uppercase tracking-wider mb-4">
-                <Clock className="w-3.5 h-3.5" />
-                <span>On the Roadmap // Actively in Development</span>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-400/10 border border-emerald-400/30 text-emerald-400 text-xs font-mono font-bold uppercase tracking-wider mb-4">
+                <CheckCircle2 className="w-3.5 h-3.5" />
+                <span>v1.0.23 Live // Chrome Web Store</span>
               </div>
               <h2 className="font-display text-3xl sm:text-4xl font-black text-white mb-3">
-                Soon // AI SBC Solver Module
+                Automatic Chrome Web Store Updates
               </h2>
               <p className="text-gray-300 text-sm sm:text-base leading-relaxed mb-4 font-normal">
-                Actively in development, not live yet — our upcoming AI engine auto-solves Squad Building Challenges using unassigned players and club fodder, calculating the mathematical cheapest combination to satisfy rating, chemistry, and league requirements.
+                No ZIP files or manual developer-mode reloads. Install Elite FUT SNIPER directly from the Chrome Web Store to receive automatic Web App compatibility patches, filter updates, and performance fixes as soon as they ship.
               </p>
               <div className="flex items-center gap-2 text-xs text-gray-400 font-mono">
-                <span className="size-2 rounded-full bg-amber-400 animate-pulse"></span>
-                <span>In Active Core Development</span>
+                <span className="size-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>EA FC 27 &amp; FC 26 Compatible</span>
               </div>
             </div>
 
-            <div className="p-6 rounded-2xl bg-dark/90 border border-white/10 text-center shrink-0 min-w-[240px]">
-              <div className="text-xs text-primary font-mono font-bold uppercase tracking-widest mb-1">
-                365-Day License
+            <div className="p-6 rounded-2xl bg-dark/90 border border-white/10 text-center shrink-0 min-w-[240px] space-y-3">
+              <div className="text-xs text-primary font-mono font-bold uppercase tracking-widest">
+                €19.90 / Year Pro
               </div>
-              <div className="text-2xl font-black text-white font-display mb-2">
-                Free Feature Update
+              <div className="text-2xl font-black text-white font-display">
+                2-Day Free Trial
               </div>
               <p className="text-xs text-gray-400">
-                All active license holders receive automatic access on deployment.
+                No card required to start. Cancel anytime; purchases are non-refundable.
               </p>
+              <a
+                href="https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-dark font-black text-xs uppercase tracking-wider hover:brightness-110 transition-all"
+              >
+                Add to Chrome
+                <ArrowRight className="w-3.5 h-3.5" />
+              </a>
             </div>
           </div>
         </div>

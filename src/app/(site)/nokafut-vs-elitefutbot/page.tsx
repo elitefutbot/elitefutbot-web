@@ -4,24 +4,24 @@ import { nokaFutData } from "@/data/competitors/nokafut";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "NokaFut vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "NokaFut vs Elite FUT SNIPER: Freemium & NOK-AI SBC Audit",
   },
   description:
-    "NokaFut vs Elite FUT SNIPER: a free toolkit with paid tiers (from €5.99/month) compared with Elite's €19.90/year sniping extension.",
+    "Compare NokaFut (free tier + NOK-AI SBC, €5.99/mo or €34.99/yr Premium) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, Side Panel HUD, 2-day trial).",
   keywords: [
     "nokafut",
-    "noka fut",
-    "nokafut review",
-    "nokafut premium",
+    "nokafut pricing",
+    "nok-ai sbc solver",
     "nokafut vs elite fut sniper",
-    "nokafut sbc solver",
-    "ea fc 27 tools",
+    "nokalimbo",
+    "nokafut super premium",
+    "nokafut alternative",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/nokafut-vs-elitefutbot" },
   openGraph: {
-    title: "NokaFut vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "NokaFut vs Elite FUT SNIPER: Freemium & NOK-AI SBC Audit",
     description:
-      "NokaFut vs Elite FUT SNIPER: a free toolkit with paid tiers (from €5.99/month) compared with Elite's €19.90/year sniping extension.",
+      "Compare NokaFut (free tier + NOK-AI SBC, €5.99/mo or €34.99/yr Premium) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, Side Panel HUD, 2-day trial).",
     url: "https://www.elitefutbot.com/nokafut-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -29,9 +29,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "NokaFut vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "NokaFut vs Elite FUT SNIPER: Freemium & NOK-AI SBC Audit",
     description:
-      "NokaFut vs Elite FUT SNIPER: a free toolkit with paid tiers (from €5.99/month) compared with Elite's €19.90/year sniping extension.",
+      "Compare NokaFut (free tier + NOK-AI SBC, €5.99/mo or €34.99/yr Premium) with Elite FUT SNIPER (€19.90/yr Chrome Web Store, Side Panel HUD, 2-day trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

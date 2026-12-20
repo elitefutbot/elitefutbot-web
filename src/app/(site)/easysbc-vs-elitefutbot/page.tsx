@@ -4,27 +4,23 @@ import { easySbcData } from "@/data/competitors/easysbc";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "EasySBC vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "EasySBC vs Elite FUT SNIPER: SBC Solver vs Trading Bot",
   },
   description:
-    "EasySBC vs Elite FUT SNIPER review: audit manual blueprint alt-tabbing, price fixing traps, and Elite's 20ms autonomous bot with AI SBC solver.",
+    "EasySBC solves SBCs with daily free AI credits (Pro ~$2/mo, Ultimate $96/yr) & no bot. Compare with Elite FUT SNIPER (€19.90/yr sniping & bidding).",
   keywords: [
-    "easysbc",
-    "easy sbc",
-    "easysbc review",
     "easysbc vs elite fut sniper",
-    "ai sbc solver ea fc 26",
-    "fifa sbc auto buyer",
-    "best sbc solver bot 2026",
+    "easysbc pricing unlimited",
     "easysbc alternative",
-    "automated sbc builder",
-    "1 click sbc solver",
+    "easysbc autobuyer",
+    "ea fc sbc solver vs sniping bot",
+    "easysbc club import",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/easysbc-vs-elitefutbot" },
   openGraph: {
-    title: "EasySBC vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "EasySBC vs Elite FUT SNIPER: SBC Solver vs Trading Bot",
     description:
-      "EasySBC vs Elite FUT SNIPER review: audit manual blueprint alt-tabbing, price fixing traps, and Elite's 20ms autonomous bot with AI SBC solver.",
+      "EasySBC solves SBCs with daily free AI credits (Pro ~$2/mo, Ultimate $96/yr) & no bot. Compare with Elite FUT SNIPER (€19.90/yr sniping & bidding).",
     url: "https://www.elitefutbot.com/easysbc-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "EasySBC vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "EasySBC vs Elite FUT SNIPER: SBC Solver vs Trading Bot",
     description:
-      "EasySBC vs Elite FUT SNIPER review: audit manual blueprint alt-tabbing, price fixing traps, and Elite's 20ms autonomous bot with AI SBC solver.",
+      "EasySBC solves SBCs with daily free AI credits (Pro ~$2/mo, Ultimate $96/yr) & no bot. Compare with Elite FUT SNIPER (€19.90/yr sniping & bidding).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

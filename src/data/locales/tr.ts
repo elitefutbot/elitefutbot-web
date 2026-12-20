@@ -20,7 +20,7 @@ export const trLocale: LocaleDictionary = {
     meta: {
       title: "EA FC 27 FUT Sniping Botu ve Autobuyer | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper, #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot ve Ultimate Team autobuyer'dır (FC 27 uyumlu). 0 transfer pazarı banı ve ücretsiz deneme.",
+        "Elite FUT Sniper, EA FC 27 FUT için Web App sniping botu ve autobuyer eklentisidir. Chrome Web Store'da mevcut, 2 günlük ücretsiz denemeyle.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, fc 27 coin kasma botu, ea fc 27 autobuyer türkçe, fc 27 sniping botu, fifa 27 autobuyer, chrome eklentisi autobuyer, kkg çözücü yapay zeka, fc27 oyuncu alma botu",
       ogTitle: "EA FC 27 FUT Sniping Botu ve Autobuyer | Elite FUT Sniper",
@@ -44,7 +44,7 @@ export const trLocale: LocaleDictionary = {
       ctaPricing: "Planları ve Fiyatları Gör",
       ctaDemo: "Canlı Demoyu İzle",
       stats: {
-        antiBan: "Human++ Anti-Ban Teknolojisi · Bugüne Kadar 0 Ban",
+        antiBan: "Humanization++ · Risk Azaltıcı Zamanlama",
         localExtension: "Chrome Eklentisi (%100 Yerel)",
         provenLegacy: "FIFASniping Bot Dev Ekibi",
       },
@@ -65,7 +65,7 @@ export const trLocale: LocaleDictionary = {
         description:
           "Otomasyon banlarına karşı özel olarak tasarlandı — basit zaman gecikmelerinin çok ötesine geçerek gerçek insan fare hareketlerini ve tıklamalarını simüle eder. Matematiksel Bézier eğrileri, rastgele mikro titreşimler, doğal kaydırma duraklamaları ve fiziksel tıklama koordinatları üretir.",
         highlights: [
-          "Bugüne Kadar Transfer Pazarında 0 Ban",
+          "Bugüne kadar ban bildirimi yok (risk mevcut)",
           "Bézier Fare Hareketi Dinamikleri",
           "Rastgele Mikro Titreşim (Jitter)",
           "%100 Yerel DOM Enjeksiyonu",
@@ -99,19 +99,19 @@ export const trLocale: LocaleDictionary = {
           title: "Otomatik Teklif Motoru",
           description: "Süresi dolmak üzere olan transfer pazarı açık artırmalarına otomatik teklif verin. Belirlenen tavan sınırlarla kartları piyasa fiyatının altında kazanın.",
           iconName: "TrendingUp",
-          badge: "Yeni v1.0.20",
+          badge: "Yeni v1.0.23",
         },
         {
           title: "Çoklu Filtre Arama",
           description: "Birden fazla aramayı aynı anda yürütün: Ülke/Milliyet, Kulüp, Lig, Pozisyon, Kalite (Altın/Gümüş/Bronz), Nadirlik (TOTW, Promos, İkonlar), reytingler ve sarf malzemeleri.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Sarf Malzemeleri ve Kimya Stilleri",
           description: "Sarf malzemelerini doğrudan filtreleyin (Avcı, Gölge, Pozisyon Değiştirici, Sözleşmeler) veya uygulanan kimya stilleriyle karlı kartları anında yakalayın.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Reyting ve Nadirlik Hassasiyeti",
@@ -206,7 +206,7 @@ export const trLocale: LocaleDictionary = {
         features: [
           {
             text: "Human++ Anti-Ban Teknolojisi",
-            subtext: "Bugüne kadar belgelenmiş 0 ban — özel stealth koruması",
+            subtext: "Bézier eğrileri ve Gauss duraklamalarıyla risk azaltma",
           },
           {
             text: "VIP Discord Erişimi (Pro Üye Odası)",
@@ -350,7 +350,7 @@ export const trLocale: LocaleDictionary = {
         },
         {
           q: "Bot EA ban dalgalarına karşı gerçekten güvenli mi?",
-          a: "Güvenlik en büyük önceliğimizdir. Yerel çalışma mimarisi ve gerçek Bézier eğrilerine sahip Humanization++ modu sayesinde bugüne kadar belgelenmiş 0 ban geçmişine sahibiz.",
+          a: "Her otomasyon aracı EA şartları altında risk taşır. Şifre paylaşmadan yerel çalıştırma ve Humanization++ ile tespit riskini azaltıyoruz; bugüne kadar ban bildirimi yok ancak mutlak garanti verilemez.",
         },
         {
           q: "FC 27 sniping botu için ücretsiz beta erişimini nasıl alırım?",
@@ -366,7 +366,7 @@ export const trLocale: LocaleDictionary = {
         },
         {
           q: "Nasıl kurulur? Chrome Web Store'da var mı?",
-          a: "Chrome Web Store'da listelenmiyor. Hesap panelinizden bir ZIP dosyası indirir, Chrome'da Geliştirici Modu'nu açar ve paketlenmemiş uzantı olarak yüklersiniz. elitefutbot.com/install adresindeki adım adım rehber yaklaşık 2 dakika sürer.",
+          a: "Evet, Elite FUT SNIPER doğrudan Chrome Web Store'da mevcuttur (tek tıkla kurulum ve otomatik güncellemeler). elitefutbot.com/install adresindeki adım adım rehber yaklaşık 2 dakika sürer.",
         },
         {
           q: "Yine de banlanabilir miyim?",
@@ -395,7 +395,7 @@ export const trLocale: LocaleDictionary = {
   },
   snipeBot: {
     meta: {
-      title: "FC 27 FUT Sniping Botu ve Otomatik Alıcı | Ücretsiz UT Ticaret İpuçları ve Rehberi",
+      title: "FC 27 Web App Autobuyer Kurulum & Rehber | Elite FUT",
       description:
         "Elite FUT SNIPER ile EA FC 27 Web App'te ucuz oyuncuları snipe'la, akıllı filtrelerle otomatik al ve listele. Yerel Chrome eklentisi ve ücretsiz deneme.",
       keywords:
@@ -415,10 +415,10 @@ export const trLocale: LocaleDictionary = {
       stats: {
         speed: "< 20ms Sniping Hızı",
         bans: "0 Kayıtlı Ban",
-        solver: "Tek Tıkla Yapay Zekâlı SBC Solver",
+        solver: "Chrome Web Store Otomatik Güncelleme",
         sandbox: "Tarayıcıda %100 Yerel",
       },
-      demoTitle: "EA FC 27 Canlı Sniping ve SBC Solver Yürütme HUD'ı",
+      demoTitle: "EA FC 27 Canlı Sniping ve Futbin Fiyat HUD'ı",
       demoBadge: "DEMO VİDEOSU",
     },
     featuresHeading: {
@@ -456,22 +456,22 @@ export const trLocale: LocaleDictionary = {
         highlights: [
           "Dinamik Bézier fare simülasyonu",
           "Rastgele Gauss aralıkları",
-          "Test edilen tüm sezonlarda 0 ban",
+          "Bugüne kadar ban bildirimi yok (risk mevcut)",
         ],
       },
       {
         num: "03",
-        title: "Tek Tıkla Yapay Zekâlı SBC Solver",
-        badge: "Tek Tıkla Yapay Zekâ Motoru",
+        title: "Chrome Web Store ve Otomatik Güncelleme",
+        badge: "Otomatik Güncelleme",
         badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
         iconName: "Sparkles",
-        tagline: "Saniyeler İçinde En Düşük Maliyetli Kimya Çözümleri",
+        tagline: "ZIP Dosyası Olmadan Tek Tıkla Kurulum",
         description:
-          "Kulübünüzdeki veya aktif piyasadaki en ucuz kart kombinasyonunu matematiksel olarak hesaplar; mücadeleyi tek tıkla doldurup gönderir.",
+          "Doğrudan Chrome Web Store'dan kurulur. EA, FC 27 veya FC 26 Web App'i güncellediğinde Chrome uyumluluk yamalarını otomatik olarak indirir.",
         highlights: [
-          "Karmaşık çok ligli kimyaları çözer",
-          "Takas edilemeyen kulüp kartlarına öncelik verir",
-          "Kartları otomatik satın alır ve yerleştirir",
+          "Resmî Chrome Web Store listesi",
+          "Arka planda otomatik sürüm güncellemesi",
+          "Manuel ZIP yükleme gerektirmez",
         ],
       },
       {
@@ -611,15 +611,15 @@ export const trLocale: LocaleDictionary = {
         },
         {
           feature: "Kayıtlı Banlar",
-          elite: "Test edilen tüm sezonlarda 0 ban",
+          elite: "Risk azaltma (ban bildirimi yok)",
           cloud: "Sık görülen otomatik ban dalgaları",
-          manual: "Sıfır ban riski",
+          manual: "En düşük risk (manuel kullanım)",
         },
         {
-          feature: "Tek Tıkla Yapay Zekâlı SBC Solver",
-          elite: "Entegre Tek Tıkla Yapay Zekâ Motoru",
-          cloud: "Mevcut değil / Harici web sitesi",
-          manual: "20+ dakika manuel arama",
+          feature: "Kurulum ve Güncellemeler",
+          elite: "Chrome Web Store (otomatik güncelleme)",
+          cloud: "Web paneli / manuel betikler",
+          manual: "Yalnızca tarayıcı (eklenti yok)",
         },
         {
           feature: "Gerçek Zamanlı Futbin Fiyatları",
@@ -683,7 +683,7 @@ export const trLocale: LocaleDictionary = {
       paragraphs: [
         "Yoğun piyasa pencerelerinde — saat 19:00'daki günlük içerik yayını, Marquee'ler ve Weekend League ödülleri gibi — binlerce oyuncu kartları gerçek değerlerinin çok altında listeler.",
         "Manuel traderlar botları geçecek kadar hızlı yenileyemez ve tıklayamaz. Elite FUT SNIPER, satın alımları yerelde 20 milisaniyenin altında yürüterek dengeyi sağlar ve kârı diğer ekranlarda görünmeden önce güvenceye alır.",
-        "Tek tıkla yapay zekâlı SBC Solver'ımız ve EA'in %5 vergisini hesaplayan otomatik yeniden listelemeyle, şifrelerini riske atmadan coinlerini katlarsın.",
+        "Canlı Futbin/FUTGG fiyat rozetleri ve EA'in %5 vergisini hesaplayan otomatik yeniden listelemeyle, şifrelerini paylaşmadan işlem yaparsın.",
       ],
       ctaPrimary: "Deneme Hesabı Oluştur",
       ctaSecondary: "Tam Sniping Rehberini Oku",
@@ -693,7 +693,7 @@ export const trLocale: LocaleDictionary = {
       title: "Bilmen Gereken",
       titleHighlight: "Her Şey",
       subtitle:
-        "Güvenlik, hız, yapay zekâlı SBC Solver, Futbin fiyatları ve kurulum hakkında doğrudan yanıtlar.",
+        "Güvenlik, hız, Chrome Web Store güncellemeleri, Futbin fiyatları ve kurulum hakkında doğrudan yanıtlar.",
       items: [
         {
           q: "FC 27 FUT Snipe Bot nedir ve nasıl çalışır?",
@@ -701,15 +701,15 @@ export const trLocale: LocaleDictionary = {
         },
         {
           q: "Bu FC 27 Autobuyer EA banlarına karşı güvenli mi?",
-          a: "Evet. Elite FUT SNIPER, özel Humanization++ motorumuzu kullanır. İnsan etkileşimini matematiksel Bézier eğrileri, dinamik mikro titreşimler ve Gauss duraklamalarıyla (1.200ms–2.800ms) simüle eder. %100 yerel çalıştığı için sunucularda iz bırakmaz ve bugüne kadar 0 ban kaydedilmiştir.",
+          a: "Evet. Elite FUT SNIPER, Humanization++ motorunu kullanır: Bézier eğrileri, mikro titreşimler ve Gauss duraklamalarıyla (1.200ms–2.800ms) yerel çalışarak tespit riskini azaltır. Bugüne kadar ban bildirimi yok, ancak her otomasyon risk taşır.",
         },
         {
           q: "EA şifremi veya çerezlerimi paylaşmam gerekiyor mu?",
           a: "Hayır. Kimlik bilgilerinizi harici sunuculara yüklemenizi gerektiren bulut botlarının aksine, Elite FUT SNIPER %100 yerel olarak Google Chrome tarayıcınızda çalışır. Şifreleriniz ve token'larınız bilgisayarınızdan asla çıkmaz.",
         },
         {
-          q: "Tek tıkla yapay zekâlı SBC Solver nasıl çalışır?",
-          a: "Motorumuz Kadro Oluşturma Mücadelesi gereksinimlerini doğrudan Web App içinde analiz eder. Kulübünüzdeki veya piyasadaki kartlarla en ucuz kombinasyonu hesaplar ve kadroyu saniyeler içinde tamamlar.",
+          q: "EA Web App güncellendiğinde eklenti nasıl güncellenir?",
+          a: "Chrome Web Store'dan kurulduğu için Chrome, Elite FUT SNIPER'ı otomatik olarak günceller (şu an v1.0.23). Araç sniping, otomatik teklif, çoklu filtre, canlı Futbin/FUTGG fiyatları ve %5 EA vergili listelemeye odaklanır.",
         },
         {
           q: "Canlı Futbin fiyat entegrasyonu nasıl çalışır?",
@@ -746,9 +746,9 @@ export const trLocale: LocaleDictionary = {
   },
   featuresPage: {
     meta: {
-      title: "ÜCRETSİZ FC 27 Sniping Botu ve Otomatik Alıcı Özellikleri | Elite FUT Bot",
+      title: "FC 27 Sniping Botu & Autobuyer Özellikleri | Elite FUT",
       description:
-        "EA FC 27 için Elite FUT Bot özellikleri: otomatik snipe, autobuyer, otomatik listeleme, akıllı filtreler, Futbin fiyatları, ücretsiz filtreler, 2 günlük deneme.",
+        "EA FC 27 için Elite FUT özellikleri: otomatik snipe, auto-bid, otomatik listeleme, çoklu filtre, canlı Futbin fiyatları ve 2 günlük ücretsiz deneme.",
       keywords:
         "fc27 fut sniping botu özellikleri, ea fc 27 autobuyer özellikleri, fut snipe bot, humanization anti ban, futbin canlı fiyat, yerel chrome eklentisi, fc27 coin kasma botu",
       ogTitle: "ÜCRETSİZ FC 27 Sniping Botu ve Otomatik Alıcı Özellikleri | Elite FUT Bot",
@@ -761,12 +761,12 @@ export const trLocale: LocaleDictionary = {
       titleHighlight: "Snipelamak, Satmak ve Kazanmak",
       titleLine2: "İçin İhtiyacınız Olan Her Şey.",
       directAnswerSnippet:
-        "Elite FUT SNIPER, EA FC 27 ve FC 26 için 11 modüllü kapsamlı bir transfer pazarı ticaret paketi sunar. %100 yerel bir Chrome eklentisi olarak geliştirilmiş olup 20ms altı sniping, bugüne kadar 0 ban geçmişine sahip Humanization++ anti-ban teknolojisi, canlı Futbin fiyat senkronizasyonu, tarayıcı içi yan panel HUD göstergesi ve otomatik çoklu filtre satış döngüsünü hiçbir harici sunucuya bağlanmadan sağlar.",
+        "Elite FUT SNIPER, EA FC 27 ve FC 26 için modüler bir transfer pazarı ticaret paketidir. %100 yerel Chrome eklentisi olarak hızlı sniping, tespit riskini azaltmaya yönelik Humanization++ zamanlaması, canlı Futbin fiyat senkronizasyonu, yan panel HUD göstergesi ve otomatik çoklu filtre satış döngüsünü harici sunucu olmadan sunar.",
       ctaPrimary: "Ücretsiz Beta Erişimi Al",
       ctaSecondary: "Özellikleri Canlı İzle",
       trustHighlights: [
         { label: "Yürütme Hızı", title: "< 20ms", desc: "Bulut proxy gecikmesi olmadan doğrudan tarayıcı DOM enjeksiyonu" },
-        { label: "Anti-Ban Geçmişi", title: "0 Ban", desc: "Humanization++ Bézier eğrileri ve Gauss istek zamanlaması" },
+        { label: "Risk Azaltma", title: "Human++", desc: "Humanization++ Bézier eğrileri ve Gauss istek zamanlaması" },
         { label: "Pazar Telemetrisi", title: "Canlı Futbin", desc: "EA Web App içinde gerçek zamanlı fiyat katmanı" },
         { label: "Hesap Güvenliği", title: "%100 Yerel", desc: "Giriş bilgileri asla harici sunuculara veya veritabanlarına gitmez" },
       ],
@@ -898,7 +898,7 @@ export const trLocale: LocaleDictionary = {
     humanizationDeepDive: {
       badge: "Anti-Ban Ayrıntılı İnceleme",
       title: "Humanization++ Bilimi",
-      titleHighlight: "Bugüne Kadar Sıfır Ban",
+      titleHighlight: "Risk Azaltıcı Yerel Çalışma",
       description:
         "EA Sports FC tarihindeki her ban dalgası daima tahmin edilebilir mekanik kalıpları hedef aldı. Biyometrik motorumuzun tespit edilebilir tüm sinyalleri nasıl sıfırladığını görün.",
       bezierTitle: "Kübik Bézier Fare Dinamikleri",
@@ -908,7 +908,7 @@ export const trLocale: LocaleDictionary = {
       jitterDesc:
         "Hiçbir insan bir butonun tam merkez noktasına iki kez üst üste tıklayamaz. Motorumuz her eylemde piksel altı rastgele koordinat sapmaları üretir.",
       safetyRecordLabel: "Güvenlik Kaydı",
-      bansCount: "0 Ban",
+      bansCount: "YEREL",
       verifiedBadge: "Bugüne Kadar Doğrulandı",
       testSessionDesc:
         "FC 25, FC 26 ve FC 27 Web App'lerinde 5.000'den fazla aktif beta test kullanıcısı üzerinde denetlenmiştir.",
@@ -928,7 +928,7 @@ export const trLocale: LocaleDictionary = {
         },
         {
           feature: "Hesap Güvenliği & Ban Riski",
-          elite: "Sıfır ban · Yerel ev IP adresi",
+          elite: "Risk azaltma · Yerel ev IP adresi",
           cloud: "Paylaşılan veri merkezi IP'leri yüzünden yüksek ban riski",
           highlight: true,
         },
@@ -1053,7 +1053,7 @@ export const trLocale: LocaleDictionary = {
         },
         {
           q: "Humanization++ Modu FC 27'de banları nasıl engeller?",
-          a: "Sürekli tekrarlayan HTTP istekleri atan botların aksine Humanization++, DOM içinde gerçek insan etkileşimleri üretir: Bézier fare eğrileri, mikro titreşimler ve Gauss gecikmeleri (1.200ms–2.800ms) sayesinde bugüne kadar 0 ban ile çalışmıştır.",
+          a: "Tekrarlayan HTTP istekleri atan botların aksine Humanization++, DOM içinde doğal etkileşimler üretir: Bézier fare eğrileri, mikro titreşimler ve Gauss gecikmeleriyle (1.200ms–2.800ms) tespit riskini azaltır. Bugüne kadar ban bildirimi yok ancak EA şartları altında risk mevcuttur.",
         },
         {
           q: "Yerel çalışma neden bulut botlarından daha hızlı ve güvenlidir?",

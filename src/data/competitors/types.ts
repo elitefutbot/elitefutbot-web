@@ -7,6 +7,8 @@ export interface CompetitorData {
   verdict: string;
   publishedDate: string;
   modifiedDate: string;
+  lastChecked?: string;
+  competitorWebsite?: string;
   fc27SupportNote: string;
   
   competitorOverview?: string;
@@ -17,6 +19,14 @@ export interface CompetitorData {
     competitor: string;
     elite: string;
   };
+  deepDiveSections?: {
+    heading: string;
+    body: string;
+  }[];
+  relatedSlugs?: {
+    slug: string;
+    label: string;
+  }[];
   architectureDeepDive?: {
     title: string;
     explanation: string;

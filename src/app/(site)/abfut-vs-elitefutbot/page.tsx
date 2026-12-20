@@ -4,27 +4,23 @@ import { abFutData } from "@/data/competitors/abfut";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "ABFut 27 vs Elite FUT SNIPER: 2026 Review & Comparison",
+    absolute: "ABFut vs Elite FUT SNIPER: Mobile App vs Desktop Bot",
   },
   description:
-    "ABFut 27 vs Elite FUT SNIPER review: compare iOS/Android mobile latency, monthly in-app subscriptions, desktop sub-20ms speed, and 0 ban safety.",
+    "ABFut blends iOS/Android price alerts, SBC help & a Chrome add-on. Compare its free tier + IAP against Elite FUT SNIPER (€19.90/yr, 2-day free trial).",
   keywords: [
-    "abfut 27",
-    "abfut autobuyer",
-    "abfut review",
     "abfut vs elite fut sniper",
-    "ea fc 27 mobile autobuyer",
-    "fut 27 ios autobuyer",
-    "fut android autobuyer",
-    "ea fc 27 sniping bot",
-    "best ea fc autobuyer 2026",
-    "ai sbc solver extension",
+    "abfut 27 review",
+    "abfut chrome extension",
+    "abfut pricing",
+    "abfut alternative",
+    "mobile vs desktop fut autobuyer",
   ],
   alternates: { canonical: "https://www.elitefutbot.com/abfut-vs-elitefutbot" },
   openGraph: {
-    title: "ABFut 27 vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "ABFut vs Elite FUT SNIPER: Mobile App vs Desktop Bot",
     description:
-      "ABFut 27 vs Elite FUT SNIPER review: compare iOS/Android mobile latency, monthly in-app subscriptions, desktop sub-20ms speed, and 0 ban safety.",
+      "ABFut blends iOS/Android price alerts, SBC help & a Chrome add-on. Compare its free tier + IAP against Elite FUT SNIPER (€19.90/yr, 2-day free trial).",
     url: "https://www.elitefutbot.com/abfut-vs-elitefutbot",
     siteName: "Elite FUT SNIPER",
     type: "article",
@@ -32,9 +28,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "ABFut 27 vs Elite FUT SNIPER: 2026 Review & Comparison",
+    title: "ABFut vs Elite FUT SNIPER: Mobile App vs Desktop Bot",
     description:
-      "ABFut 27 vs Elite FUT SNIPER review: compare iOS/Android mobile latency, monthly in-app subscriptions, desktop sub-20ms speed, and 0 ban safety.",
+      "ABFut blends iOS/Android price alerts, SBC help & a Chrome add-on. Compare its free tier + IAP against Elite FUT SNIPER (€19.90/yr, 2-day free trial).",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

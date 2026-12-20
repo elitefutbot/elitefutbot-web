@@ -2,14 +2,14 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact Support",
-  description: "Get in touch with the Elite FUT SNIPER team. Discord support, technical help, and general inquiries for our EA FC sniping bot.",
+  description: "Contact Elite FUT SNIPER support for help with your EA FC 27 & FC 26 Chrome extension, 2-day free trial, billing, or Discord community.",
   keywords: "contact elite fut bot, fut snipe bot support, ea fc autobuyer help",
   alternates: {
     canonical: "https://www.elitefutbot.com/contact",
   },
   openGraph: {
     title: "Contact Support | Elite FUT SNIPER",
-    description: "Get in touch with the Elite FUT SNIPER team. Discord support, technical help, and general inquiries for our EA FC sniping bot.",
+    description: "Contact Elite FUT SNIPER support for help with your EA FC 27 & FC 26 Chrome extension, 2-day free trial, billing, or Discord community.",
     url: "https://www.elitefutbot.com/contact",
     siteName: "Elite FUT SNIPER",
     type: "website",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Contact Support | Elite FUT SNIPER",
-    description: "Get in touch with the Elite FUT SNIPER team. Discord support, technical help, and general inquiries for our EA FC sniping bot.",
+    description: "Contact Elite FUT SNIPER support for help with your EA FC 27 & FC 26 Chrome extension, 2-day free trial, billing, or Discord community.",
     images: ["https://www.elitefutbot.com/og-image.png"],
   },
 };

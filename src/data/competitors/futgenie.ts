@@ -2,222 +2,158 @@ import { CompetitorData } from "./types";
 
 export const futGenieData: CompetitorData = {
   slug: "futgenie-vs-elitefutbot",
-  competitorName: "FUT Genie",
+  competitorName: "FUTGenie",
   competitorType: "extension",
-  tagline: "FUTGenie Solves SBCs. Elite FUT SNIPER Snipes, Bids and Trades Automatically.",
+  tagline: "AI SBC solver & pack-opening companion vs local transfer-market sniping bot.",
   summaryPassage:
-    "FUTGenie (futgenie.gg) is an AI SBC solver and pack-opening tool for the EA FC Web App. It comes as a Chrome extension and as iOS and Android apps, with a free daily allowance of solves and paid plans for unlimited use. Elite FUT SNIPER does a different job. It is an automated sniping bot and autobuyer that searches, buys, bids and relists cards in your browser for €19.90/year, with a free 2-day trial.",
+    "FUTGenie (futgenie.gg) is a menu-grinding companion with an AI Auto SBC Solver (5 free solves/day, unlimited at £6.49/month + tax), bulk pack opening, Evolution builders, and Chrome/iOS/Android apps. Elite FUT SNIPER (v1.0.23) does not solve SBCs; it automates EA FC 27 and FC 26 sniping, bidding, and tax-aware relisting locally in Chrome for €19.90/year.",
   verdict:
-    "Choose FUTGenie if you mainly want SBCs solved and packs opened fast. Choose Elite FUT SNIPER if you want to earn coins by sniping and bidding on the transfer market automatically. Many traders use both kinds of tool.",
+    "These two tools complement each other rather than replacing one another. Choose FUTGenie if you want rapid SBC completion, Gauntlet/Evolution squad building, bulk pack opening, and mobile companion apps—starting free with 5 solves a day. Choose Elite FUT SNIPER if your goal is building a coin balance through automated sniping, auto-bidding, consumables searches, and batch relisting inside Chrome's Side Panel for €19.90/year.",
   publishedDate: "2026-08-01",
-  modifiedDate: "2026-09-09",
+  modifiedDate: "2026-12-21",
+  lastChecked: "2026-12-21",
+  competitorWebsite: "https://futgenie.gg",
   fc27SupportNote:
-    "FUTGenie lists FC 27 SBC support on its site. Elite FUT SNIPER supports both EA FC 27 and FC 26 with a single €19.90/year license.",
+    "FUTGenie covers EA FC menu utilities across web and mobile apps. Elite FUT SNIPER v1.0.23 works on both EA FC 27 and FC 26 Web Apps with one €19.90/year Chrome Web Store license.",
 
   competitorOverview:
-    "FUTGenie (futgenie.gg) is an unofficial companion tool for EA Sports FC Ultimate Team. Its main feature is an AI SBC solver that completes SBCs in seconds, with a free daily allowance and paid plans for unlimited solves. It also has a gauntlet squad builder, a bulk pack opener that organises your players, and a lock list that protects favourite players from solves. It runs as a Chrome extension and as iOS and Android apps, and says it has 800,000+ active users. Its guides mention mass bidding, but its homepage does not describe automated sniping or auto-buying.",
+    "FUTGenie (futgenie.gg) focuses on the squad-building and menu side of Ultimate Team instead of aggressive transfer-market sniping. Its Free plan ($0) grants 5 AI Auto SBC solves per day, quick pack opening, player locking, Gauntlet and Evolution builders, and up to 2 Web App accounts with ads. Upgrading to Premium (£6.49/month + tax, with discounted annual billing) unlocks unlimited SBC solves, expanded 'The Genie' assistant actions, keyboard shortcuts, and an ad-free interface across its Chrome extension, iOS, and Android apps.",
 
   competitorPros: [
-    "AI SBC solving with a free daily allowance",
-    "Gauntlet squad builder and bulk pack opener",
-    "Chrome extension plus iOS and Android apps",
-    "Large user base (it claims 800,000+ active users)",
+    "Dedicated AI Auto SBC Solver with 5 free solves/day—Elite FUT SNIPER has no SBC solver",
+    "Cross-platform availability: Chrome extension plus native iOS and Android apps",
+    "Bulk pack opening, player lock lists, Gauntlet builder, and Evolution planning tools",
+    "Permanent free tier supporting up to 2 Web App accounts without entering a card",
+    "Ad-free Premium tier with unlimited solves for heavy SBC grinders",
   ],
   competitorCons: [
-    "Its site does not describe automated sniping or auto-buying",
-    "Pricing is not shown on its homepage",
-    "The free plan limits how many solves you get per day",
+    "Not built as an autonomous transfer-market sniping or auto-buy bot",
+    "Free tier displays ads and caps daily AI Auto SBC solves at 5",
+    "Monthly Premium (£6.49/month + tax) adds up to ~£77.88/year + tax without annual discount",
+    "Lacks live session coin-profit tracking and batch relisting with EA 5% tax calculations",
   ],
+
   elitePros: [
-    "100% autonomous background sniping loop that searches, buys, and lists cards automatically",
-    "Sub-20ms direct in-memory WebSocket response time that wins competitive 59th-minute deals",
-    "Built-in neural AI SBC solver that automatically builds chemistry with club untradeables in sub-500ms",
-    "Humanization++ mode with Gaussian micro-jitter and authentic Bézier cursor physics (0 bans across all seasons)",
-    "Docked Chrome Side Panel HUD keeping your Web App workspace completely clean and responsive",
-    "Parallel multi-filter engine scanning 15+ player targets simultaneously in one continuous loop",
-    "Flat €19.90/year single license with guaranteed day-one access for both EA Sports FC 26 and FC 27",
+    "Dedicated to market automation—auto-sniping, auto-bidding, and consumables search—where FUTGenie focuses on menus",
+    "Flat €19.90/year license works out far below paying £6.49/month + tax (~£77.88/yr) for a year of Premium",
+    "No ads anywhere inside the docked Chrome Side Panel HUD",
+    "Live FUTBIN and FUTGG price badges plus batch relisting with EA's 5% tax deducted automatically",
+    "Tracks net coins earned and session profit right beside the transfer market tab",
+    "Runs 100% locally via the Chrome Web Store with Humanization++ timing variance to reduce detection risk (automation always carries risk)",
   ],
+
   idealFor: {
-    competitor: "Players who want fast SBC solutions and bulk pack opening.",
-    elite: "Traders who want automated sniping, bidding and relisting to earn coins.",
+    competitor:
+      "Players who hate manually filling SBCs, open lots of menu packs, or want companion tools on iOS and Android.",
+    elite:
+      "Traders focused on automated buying, bidding, and relisting on desktop Chrome to grow their coin stack.",
   },
 
-  communityIssuesAudit: {
-    headline: "Different Jobs: SBC Solving vs Automated Trading",
-    subheadline:
-      "FUTGenie and Elite FUT SNIPER solve different problems. Here is where each one fits.",
-    issues: [
-      {
-        title: "Automated Sniping and Auto-Buying",
-        badge: "Different Focus",
-        severity: "warning",
-        competitorFlaw:
-          "FUTGenie's site describes SBC solving and pack tools. It does not describe automated sniping or auto-buying.",
-        eliteSolution:
-          "Elite FUT SNIPER searches the transfer market nonstop and buys cards that match your price filters automatically.",
-      },
-      {
-        title: "Auto Bidding and Relisting",
-        badge: "Trading Automation",
-        severity: "warning",
-        competitorFlaw:
-          "FUTGenie's guides mention mass bidding, but its site does not describe automatic relisting or a live profit display.",
-        eliteSolution:
-          "Elite FUT SNIPER has an auto bidder, automatic relisting with EA's 5% tax built in, and a live profit display in the Chrome Side Panel.",
-      },
-      {
-        title: "Pricing Clarity",
-        badge: "Pricing",
-        severity: "warning",
-        competitorFlaw:
-          "FUTGenie shows a free daily allowance of solves, but paid plan prices are on its separate pricing page.",
-        eliteSolution:
-          "Elite FUT SNIPER costs €19.90/year with all features included, plus a free 2-day trial.",
-      },
-    ],
-  },
-
-  advertisedFeaturesAudit: {
-    headline: "Feature Comparison: FUTGenie vs Elite FUT SNIPER",
-    subheadline:
-      "What each tool says it does, side by side.",
-    features: [
-      {
-        advertisedName: "Automated Sniping",
-        competitorReality:
-          "Not described on its site.",
-        eliteAdvantage:
-          "Searches the market continuously and buys matching cards automatically (sub-20ms).",
-      },
-      {
-        advertisedName: "Auto Bidding",
-        competitorReality:
-          "Mass bidding is mentioned in its guides.",
-        eliteAdvantage:
-          "Built-in auto bidder.",
-      },
-      {
-        advertisedName: "Automated Relisting",
-        competitorReality:
-          "Not described on its site.",
-        eliteAdvantage:
-          "Batch relisting with EA's 5% tax built in.",
-      },
-      {
-        advertisedName: "Live Profit Display",
-        competitorReality:
-          "Not described on its site.",
-        eliteAdvantage:
-          "Live profit display in the Chrome Side Panel.",
-      },
-      {
-        advertisedName: "Pack Opening",
-        competitorReality:
-          "Bulk pack opener that organises players.",
-        eliteAdvantage:
-          "Not a focus of Elite FUT SNIPER.",
-      },
-      {
-        advertisedName: "Install",
-        competitorReality:
-          "Chrome extension plus iOS and Android apps.",
-        eliteAdvantage:
-          "Chrome extension, from the Chrome Web Store or installed manually.",
-      },
-      {
-        advertisedName: "Price",
-        competitorReality:
-          "Free daily allowance, paid plans on its site.",
-        eliteAdvantage:
-          "€19.90/year, all features, free 2-day trial.",
-      },
-    ],
-  },
+  deepDiveSections: [
+    {
+      heading: "Complementary Tools: Club Menus vs Transfer Market",
+      body:
+        "Comparing FUTGenie and Elite FUT SNIPER directly as rivals misses the main point: they automate different loops. FUTGenie turns 20 minutes of duplicate shuffling, SBC chemistry puzzles, and pack opening into quick clicks. Elite FUT SNIPER ignores SBCs completely—it sits beside your Transfer Market tab in Chrome's Side Panel, runs multi-filter sniping and auto-bidding loops, checks FUTBIN/FUTGG prices, and relists purchases with EA's 5% tax accounted for. Many active clubs run a menu helper for fodder and a trading extension for coins.",
+    },
+    {
+      heading: "Pricing Reality: £6.49/mo + Tax vs €19.90/Year Flat",
+      body:
+        "FUTGenie's biggest pricing advantage is its permanent $0 Free tier: if five AI SBC solves a day covers your club, you never spend anything. Once you upgrade to Premium at £6.49/month + tax (around £78/year before tax if billed monthly, though FUTGenie notes discounted annual options around 42% off), you pay specifically for ad-free unlimited menu solving. Elite FUT SNIPER offers a 2-day free trial (no card) and then charges one flat €19.90/year (cancel anytime, non-refundable) strictly for trading automation.",
+    },
+    {
+      heading: "Mobile Apps & Platform Footprint",
+      body:
+        "If you manage SBCs on the couch from an iPhone or Android phone, FUTGenie wins immediately thanks to dedicated mobile apps alongside Chrome. Elite FUT SNIPER is strictly a desktop Chrome extension installed from the Chrome Web Store (v1.0.23). That local-only architecture keeps execution tied to your own browser session without mobile cloud proxies, at the cost of having no iOS or Android app.",
+    },
+  ],
 
   pricingTeardown: {
-    headline: "Pricing: Free Daily Solves vs One Yearly License",
+    headline: "What Each Tool Charges For",
     subheadline:
-      "FUTGenie and Elite FUT SNIPER are priced for different jobs.",
+      "FUTGenie charges for unlimited AI SBC solving; Elite FUT SNIPER charges for market trading automation.",
     competitorModel: {
-      title: "FUTGenie",
-      price: "Free daily allowance, paid plans for unlimited use (see futgenie.gg for current prices)",
+      title: "FUTGenie (futgenie.gg)",
+      price: "Free (5 solves/day, ads) · £6.49/mo + tax Premium",
       hiddenCosts: [
-        "The free plan limits solves per day",
-        "Unlimited solving needs a paid plan",
-        "Sniping and auto-buying are not described on its site",
+        "Tax added on top of £6.49/month Premium pricing",
+        "Monthly rate costs ~£77.88/year + tax unless paying annually",
+        "Does not replace a dedicated sniping or auto-relist bot",
       ],
     },
     eliteModel: {
-      title: "Elite FUT SNIPER",
-      price: "€19.90 / year",
+      title: "Elite FUT SNIPER Pro",
+      price: "€19.90/year (2-day free trial, no card)",
       inclusions: [
-        "Automated sniping and auto-buying",
-        "Auto bidder",
-        "Automatic relisting with EA's 5% tax built in",
-        "Live profit display in a Chrome Side Panel",
-        "Free 2-day trial, no card needed",
-        "Covers EA FC 26 and FC 27",
+        "Auto-sniping, auto-bidding, and multi-filter consumables search",
+        "Live FUTBIN/FUTGG price badges and 5% tax batch relisting",
+        "Ad-free docked Chrome Side Panel with session profit tracking",
+        "EA FC 27 and FC 26 Web App support, Chrome Web Store updates",
       ],
     },
     summary:
-      "FUTGenie and Elite FUT SNIPER are priced for different jobs. FUTGenie charges for unlimited SBC solving. Elite costs €19.90/year for automated trading.",
+      "Use FUTGenie Free if you only need a few SBC solves daily; add Elite FUT SNIPER (€19.90/year) only when you want automated transfer-market trading.",
   },
 
   keyStatistics: [
-    { label: "Main Focus", value: "SBC solving (FUTGenie) vs sniping and bidding (Elite)", source: "futgenie.gg and elitefutbot.com" },
-    { label: "Elite Price", value: "€19.90/year", source: "elitefutbot.com" },
-    { label: "Elite Free Trial", value: "2 days", source: "elitefutbot.com" },
-    { label: "FUTGenie Users", value: "800,000+ (claimed)", source: "futgenie.gg" },
+    { label: "FUTGenie Free Plan", value: "5 AI SBC solves/day", source: "futgenie.gg" },
+    { label: "FUTGenie Premium", value: "£6.49/month + tax", source: "futgenie.gg" },
+    { label: "Elite FUT SNIPER Pro", value: "€19.90/year", source: "elitefutbot.com" },
+    { label: "Mobile App Support", value: "FUTGenie (iOS/Android) · Elite (Desktop)", source: "Vendor sites" },
   ],
 
   citations: [
-    { label: "FUTGenie official site", url: "https://futgenie.gg" },
-    { label: "Price Overlay Extensions vs Autonomous Sniping Bots", url: "https://www.elitefutbot.com/tools/comparison-guide" },
-    { label: "Automated Profit Generation in Ultimate Team", url: "https://www.elitefutbot.com/tools/sniping-guide" },
-    { label: "EA Sports FC 27 Architecture Specification", url: "https://www.elitefutbot.com/fc27-fut-snipe-bot" },
+    { label: "FUTGenie Official Site", url: "https://futgenie.gg" },
+    {
+      label: "Elite FUT SNIPER Chrome Web Store",
+      url: "https://chromewebstore.google.com/detail/fc27-fut-sniping-bot-elit/mpagdplacbjpamnegeadoababpdijabk",
+    },
+    { label: "EA FC Bot Comparison Hub", url: "https://www.elitefutbot.com/tools/comparison-guide" },
+    { label: "Web App Sniping Guide", url: "https://www.elitefutbot.com/tools/sniping-guide" },
+  ],
+
+  relatedSlugs: [
+    { slug: "futgg-vs-elitefutbot", label: "FUT.GG vs Elite FUT SNIPER" },
+    { slug: "easysbc-vs-elitefutbot", label: "EasySBC vs Elite FUT SNIPER" },
+    { slug: "futeasy-vs-elitefutbot", label: "FUT Easy vs Elite FUT SNIPER" },
   ],
 
   comparisonRows: [
-    { feature: "Main Purpose", elite: "Automated sniping, bidding and trading", competitor: "AI SBC solving and pack opening", winner: "tie" },
-    { feature: "Automated Sniping and Auto-Buy", elite: "Yes, sub-20ms", competitor: "Not described on its site", winner: "elite" },
-    { feature: "Auto Bidding", elite: "Built-in auto bidder", competitor: "Mass bidding mentioned in guides", winner: "elite" },
-    { feature: "Automated Relisting", elite: "Yes, with EA's 5% tax built in", competitor: "Not described on its site", winner: "elite" },
-    { feature: "Live Profit Display", elite: "Yes, in the Side Panel", competitor: "Not described on its site", winner: "elite" },
-    { feature: "Pack Opening", elite: "Not a focus", competitor: "Bulk pack opener", winner: "competitor" },
-    { feature: "Price", elite: "€19.90/year, all features", competitor: "Free daily allowance, paid plans for unlimited use", winner: "tie" },
-    { feature: "Free Access", elite: "2-day free trial", competitor: "Free daily allowance, no expiry", winner: "competitor" },
+    { feature: "AI Auto SBC Solver", elite: false, competitor: "Yes (5/day free, unlimited Premium)", winner: "competitor" },
+    { feature: "Bulk Pack Opener & Evo Builder", elite: false, competitor: "Yes (Gauntlet & Evo tools included)", winner: "competitor" },
+    { feature: "iOS & Android Apps", elite: false, competitor: "Yes (plus Chrome extension)", winner: "competitor" },
+    { feature: "Auto-Sniping & Auto-Bidding", elite: "Core multi-filter engine + consumables", competitor: "Not marketed as a sniping bot", winner: "elite" },
+    { feature: "Batch Relisting (EA 5% Tax)", elite: true, competitor: "Not described on homepage", winner: "elite" },
+    { feature: "Live Session Profit Tracker", elite: true, competitor: "Not described on homepage", winner: "elite" },
+    { feature: "Live FUTBIN / FUTGG Price Badges", elite: true, competitor: "Menu/SBC oriented", winner: "elite" },
+    { feature: "Permanent Free Tier", elite: "2-day free trial (no card)", competitor: "Yes ($0 with ads & daily limits)", winner: "competitor" },
+    { feature: "Paid Full-Year Pricing", elite: "€19.90/year flat", competitor: "£6.49/mo + tax (annual discount avail.)", winner: "elite" },
   ],
 
   faqs: [
     {
-      question: "Can I use FUTGenie alongside Elite FUT SNIPER?",
+      question: "Does FUTGenie work as a sniping bot or autobuyer?",
       answer:
-        "They do different jobs, so many traders use both: FUTGenie for SBCs and Elite FUT SNIPER for sniping and trading.",
+        "No. FUTGenie focuses on AI Auto SBC solving, bulk pack opening, player locking, and Evolution/Gauntlet squad building. It is not positioned as an automated transfer-market sniping bot.",
     },
     {
-      question: "Does FUTGenie have an AI SBC solver?",
+      question: "How much is FUTGenie Premium vs Elite FUT SNIPER?",
       answer:
-        "Yes. It is FUTGenie's main feature, with a free daily allowance and paid plans for unlimited solves.",
+        "FUTGenie's Free tier includes 5 AI SBC solves per day with ads; Premium is £6.49/month + tax (with discounted annual billing). Elite FUT SNIPER offers a 2-day free trial and costs €19.90/year for automated sniping, bidding, and tax-aware relisting.",
     },
     {
-      question: "Does FUTGenie snipe or auto-buy cards?",
+      question: "Can I use FUTGenie and Elite FUT SNIPER together?",
       answer:
-        "Its site describes SBC solving, a gauntlet builder and pack opening. It does not describe automated sniping or auto-buying. Its guides mention mass bidding.",
+        "Yes—they handle completely different workflows. Players often keep a menu/SBC assistant like FUTGenie for fodder and packs while using Elite FUT SNIPER for market sniping and bidding. Keep in mind any third-party extension carries risk under EA's terms.",
     },
     {
-      question: "Does Elite FUT SNIPER show profit statistics?",
+      question: "Does Elite FUT SNIPER have mobile apps like FUTGenie?",
       answer:
-        "Yes. Elite FUT SNIPER's Side Panel HUD provides a live real-time breakdown of total cards sniped, gross profit, EA 5% tax deductions, net coins earned, and profit per hour.",
+        "No. Elite FUT SNIPER is strictly a local Google Chrome desktop extension installed from the Chrome Web Store. FUTGenie supports Chrome as well as iOS and Android.",
     },
     {
-      question: "Does Elite FUT SNIPER calculate live Futbin prices and EA transfer tax?",
+      question: "Does Elite FUT SNIPER include an SBC solver?",
       answer:
-        "Yes! Elite FUT SNIPER integrates live Futbin pricing directly into the Side Panel and calculates net profit margins after automatically deducting EA's 5% market tax from every transaction.",
-    },
-    {
-      question: "What is the price difference between Elite FUT SNIPER and FUTGenie?",
-      answer:
-        "FUTGenie has a free daily allowance and paid plans for unlimited solves (see futgenie.gg for prices). Elite FUT SNIPER costs €19.90 per year with all features, plus a free 2-day trial.",
+        "No. Elite FUT SNIPER does not have an SBC solver. Its feature set centers on auto-sniping, auto-bidding, consumables search, live FUTBIN/FUTGG price badges, batch relisting with EA 5% tax calculation, and session profit tracking.",
     },
   ],
 

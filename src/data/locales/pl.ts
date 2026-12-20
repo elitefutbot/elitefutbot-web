@@ -20,12 +20,12 @@ export const plLocale: LocaleDictionary = {
     meta: {
       title: "EA FC 27 FUT Sniping Bot i Autobuyer | Elite FUT Sniper",
       description:
-        "Elite FUT Sniper to #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot i autobuyer Ultimate Team (kompatybilny z FC 27). 0 banów na rynku i darmowy okres próbny.",
+        "Elite FUT Sniper to bot do snajpienia i autobuyer EA FC 27 FUT do Web App. Dostępny w Chrome Web Store z 2-dniowym darmowym okresem próbnym.",
       keywords:
         "fut sniping bot, fut snipe bot, fifa snipe bot, bot do snajpienia fc 27, autobuyer ea fc 27 polski, bot do zarabiania coinsow, fifa 27 autobuyer, rozszerzenie chrome autobuyer, rozwiazywanie sbc ai, snajpowanie kart fc27",
       ogTitle: "EA FC 27 FUT Sniping Bot i Autobuyer | Elite FUT Sniper",
       ogDescription:
-        "Elite FUT Sniper to #1 EA FC 27 FUT sniping bot, FUT FIFA snipe bot i autobuyer Ultimate Team (kompatybilny z FC 27). 0 banów na rynku i darmowy okres próbny.",
+        "Elite FUT Sniper to lokalny bot do snajpienia i autobuyer EA FC 27 & FC 26 w Chrome Web Store. 2-dniowy darmowy okres próbny bez karty i hasła EA.",
     },
     creatorBadge: {
       originalCreator: "ORYGINALNY TWÓRCA",
@@ -44,7 +44,7 @@ export const plLocale: LocaleDictionary = {
       ctaPricing: "Zobacz Plany i Cennik",
       ctaDemo: "Obejrzyj Demo na Żywo",
       stats: {
-        antiBan: "Technologia Anti-Ban Human++ · 0 Banów do Dziś",
+        antiBan: "Humanization++ · Redukcja Ryzyka",
         localExtension: "Rozszerzenie Chrome (100% Lokalne)",
         provenLegacy: "Zespół Twórców FIFASniping Bot",
       },
@@ -65,7 +65,7 @@ export const plLocale: LocaleDictionary = {
         description:
           "Zaprojektowany specjalnie w odpowiedzi na blokady za automatyzację — wykracza daleko poza zwykłe losowe opóźnienia, symulując autentyczne ruchy myszą i kliknięcia człowieka. Generuje matematyczne krzywe Béziera, losowy mikro-jitter, naturalne pauzy podczas przewijania i fizyczne współrzędne kliknięć.",
         highlights: [
-          "0 Banów na Rynku do Tej Pory",
+          "Brak zgłoszeń banów do dziś (automatyzacja niesie ryzyko)",
           "Dynamika Kursora z Krzywymi Béziera",
           "Losowy Mikro-Jitter (Drgania)",
           "100% Lokalna Iniekcja w DOM",
@@ -99,19 +99,19 @@ export const plLocale: LocaleDictionary = {
           title: "Silnik Auto-Licytacji",
           description: "Automatycznie składaj konkurencyjne oferty na kończących się aukcjach. Wygrywaj karty poniżej wartości rynkowej ze ścisłymi limitami ofert.",
           iconName: "TrendingUp",
-          badge: "Nowość v1.0.20",
+          badge: "Nowość v1.0.23",
         },
         {
           title: "Wyszukiwanie Wielo-Filtrowe",
           description: "Prowadź wiele zapytań jednocześnie: Kraj/Narodowość, Klub, Liga, Pozycja, Jakość (Złote/Srebrne/Brązowe), Rzadkość (TOTW, Promos, Ikony), overall i jednorazowe.",
           iconName: "Filter",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Karty Jednorazowe i Style Gry",
           description: "Filtruj karty jednorazowe bezpośrednio (Myśliwy, Cień, Zmiany pozycji, Kontrakty) lub karty z nałożonymi stylami chemii dla natychmiastowego zysku.",
           iconName: "Sparkles",
-          badge: "v1.0.20",
+          badge: "v1.0.23",
         },
         {
           title: "Precyzja Ratingu i Rzadkości",
@@ -350,7 +350,7 @@ export const plLocale: LocaleDictionary = {
         },
         {
           q: "Czy bot jest naprawdę bezpieczny przed falami banów EA?",
-          a: "Bezpieczeństwo stawiamy na pierwszym miejscu. Dzięki lokalnemu uruchamianiu i modułowi Humanization++ z autentycznymi krzywymi Béziera, mamy udokumentowane 0 banów do dziś.",
+          a: "Każde narzędzie do automatyzacji wiąże się z ryzykiem w świetle regulaminu EA. Lokalne działanie bez podawania hasła EA oraz Humanization++ z krzywymi Béziera zmniejszają to ryzyko — do dziś nie otrzymaliśmy zgłoszeń banów, ale nie gwarantujemy braku ograniczeń.",
         },
         {
           q: "Jak uzyskać darmowy dostęp do wersji beta bota do FC 27?",
@@ -366,7 +366,7 @@ export const plLocale: LocaleDictionary = {
         },
         {
           q: "Jak to zainstalować? Czy jest w Chrome Web Store?",
-          a: "Nie ma go w Chrome Web Store. Pobierasz plik ZIP z panelu swojego konta, włączasz tryb programisty w Chrome i ładujesz rozszerzenie jako nierozpakowane. Instrukcja krok po kroku na elitefutbot.com/install zajmuje około 2 minut.",
+          a: "Tak, Elite FUT SNIPER jest dostępny bezpośrednio w Chrome Web Store (instalacja jednym kliknięciem z automatycznymi aktualizacjami). Poradnik krok po kroku na elitefutbot.com/install zajmuje około 2 minut.",
         },
         {
           q: "Czy nadal mogę dostać bana?",
@@ -395,11 +395,11 @@ export const plLocale: LocaleDictionary = {
   },
   snipeBot: {
     meta: {
-      title: "FC 27 FUT Bot do Snipowania i Autobuyer | Darmowe Porady i Poradnik Handlu UT",
+      title: "Autobuyer Web App EA FC 27: Poradnik & Setup | Elite FUT",
       description:
         "Elite FUT SNIPER w Web App EA FC 27: snipuj tanich zawodników, kupuj i wystawiaj automatycznie. Inteligentne filtry, działanie lokalne w Chrome.",
       keywords:
-        "fc27 autobuyer, ea fc 27 autobuyer, fc 27 fut snipe bot, bot do snajpienia fc 27, fut 27 autobuyer, zarabianie coinsow fc 27, 59 minuta bot fc 27, fc 27 ai sbc solver",
+        "fc27 autobuyer, ea fc 27 autobuyer, fc 27 fut snipe bot, bot do snajpienia fc 27, fut 27 autobuyer, zarabianie coinsow fc 27, 59 minuta bot fc 27, chrome web store fc 27",
       ogTitle: "FC 27 FUT Bot do Snipowania i Autobuyer | Darmowe Porady i Poradnik Handlu UT",
       ogDescription:
         "Elite FUT SNIPER w Web App EA FC 27: snipuj tanich zawodników, kupuj i wystawiaj automatycznie. Inteligentne filtry, działanie lokalne w Chrome.",
@@ -415,10 +415,10 @@ export const plLocale: LocaleDictionary = {
       stats: {
         speed: "< 20 ms szybkość snipowania",
         bans: "0 odnotowanych banów",
-        solver: "SBC Solver z AI jednym kliknięciem",
+        solver: "Auto-aktualizacje Chrome Web Store",
         sandbox: "100% lokalnie w przeglądarce",
       },
-      demoTitle: "HUD na żywo: snipowanie i SBC Solver w EA FC 27",
+      demoTitle: "HUD na żywo: snipowanie i ceny Futbin w EA FC 27",
       demoBadge: "WIDEO DEMO",
     },
     featuresHeading: {
@@ -456,22 +456,22 @@ export const plLocale: LocaleDictionary = {
         highlights: [
           "Dynamiczna symulacja myszy Béziera",
           "Losowe interwały gaussowskie",
-          "0 banów we wszystkich testowanych sezonach",
+          "Brak zgłoszeń banów do dziś (ryzyko pozostaje)",
         ],
       },
       {
         num: "03",
-        title: "SBC Solver z AI jednym kliknięciem",
-        badge: "Silnik AI jednym kliknięciem",
+        title: "Chrome Web Store i Auto-aktualizacje",
+        badge: "Automatyczne Aktualizacje",
         badgeColor: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
         iconName: "Sparkles",
-        tagline: "Najtańsze rozwiązania chemii w kilka sekund",
+        tagline: "Instalacja 1 kliknięciem bez plików ZIP",
         description:
-          "Matematycznie wylicza najtańszą kombinację kart z Twojego klubu lub aktywnego rynku, wypełniając i wysyłając wyzwanie jednym kliknięciem.",
+          "Instaluje się bezpośrednio z Chrome Web Store. Chrome automatycznie pobiera poprawki kompatybilności po każdej aktualizacji EA FC 27 i FC 26 Web App.",
         highlights: [
-          "Rozwiązuje złożoną chemię wielu lig",
-          "Priorytet dla kart klubowych nieprzypisanych do transferu",
-          "Automatyczny zakup i wstawianie kart",
+          "Oficjalna lista w Chrome Web Store",
+          "Automatyczne aktualizacje w tle",
+          "Brak ręcznego wgrywania plików ZIP",
         ],
       },
       {
@@ -611,15 +611,15 @@ export const plLocale: LocaleDictionary = {
         },
         {
           feature: "Odnotowane bany",
-          elite: "0 banów we wszystkich testowanych sezonach",
+          elite: "Redukcja ryzyka (brak zgłoszeń banów do dziś)",
           cloud: "Częste fale automatycznych banów",
           manual: "Zero ryzyka bana",
         },
         {
-          feature: "SBC Solver z AI jednym kliknięciem",
-          elite: "Wbudowany silnik AI jednym kliknięciem",
-          cloud: "Niedostępne / zewnętrzna strona",
-          manual: "20+ minut ręcznego szukania",
+          feature: "Instalacja i Aktualizacje",
+          elite: "Chrome Web Store (auto-aktualizacje)",
+          cloud: "Panel webowy / ręczne skrypty",
+          manual: "Tylko przeglądarka (bez rozszerzenia)",
         },
         {
           feature: "Ceny Futbin w czasie rzeczywistym",
@@ -683,7 +683,7 @@ export const plLocale: LocaleDictionary = {
       paragraphs: [
         "W oknach dużego ruchu na rynku — takich jak codzienna premiera zawartości o 19:00, Marquee i nagrody Weekend League — tysiące graczy wystawia karty znacznie poniżej ich realnej wartości.",
         "Ręczni traderzy nie są w stanie odświeżać i klikać wystarczająco szybko, by pokonać boty. Elite FUT SNIPER wyrównuje szanse, wykonując zakupy lokalnie w mniej niż 20 milisekund i zabezpieczając zysk, zanim oferta pojawi się na innych ekranach.",
-        "W połączeniu z naszym SBC Solverem z AI jednym kliknięciem i automatycznym ponownym wystawianiem z uwzględnieniem 5% podatku EA mnożysz monety, nie ryzykując swoich haseł.",
+        "W połączeniu z podglądem cen Futbin/FUTGG na żywo i automatycznym wystawianiem z uwzględnieniem 5% podatku EA zarządzasz handlem bez podawania swoich haseł.",
       ],
       ctaPrimary: "Utwórz konto próbne",
       ctaSecondary: "Przeczytaj pełny poradnik snipowania",
@@ -693,7 +693,7 @@ export const plLocale: LocaleDictionary = {
       title: "Wszystko, co musisz",
       titleHighlight: "wiedzieć",
       subtitle:
-        "Bezpośrednie odpowiedzi o bezpieczeństwie, szybkości, SBC Solverze z AI, cenach Futbin i konfiguracji.",
+        "Bezpośrednie odpowiedzi o bezpieczeństwie, szybkości, aktualizacjach Chrome Web Store, cenach Futbin i konfiguracji.",
       items: [
         {
           q: "Czym jest FC 27 FUT Snipe Bot i jak działa?",
@@ -701,15 +701,15 @@ export const plLocale: LocaleDictionary = {
         },
         {
           q: "Czy ten autobuyer do FC 27 jest bezpieczny pod kątem banów EA?",
-          a: "Tak. Elite FUT SNIPER korzysta z naszego autorskiego silnika Humanization++. Symuluje ludzką interakcję za pomocą matematycznych krzywych Béziera, dynamicznych mikrodrgań i pauz gaussowskich (1200 ms–2800 ms). Ponieważ działa w 100% lokalnie, nie zostawia śladu na serwerach, a do tej pory odnotowano 0 banów.",
+          a: "Tak. Elite FUT SNIPER korzysta z silnika Humanization++: krzywe Béziera, mikrodrgania i pauzy gaussowskie (1200 ms–2800 ms) w lokalnej przeglądarce pomagają zmniejszyć ryzyko wykrycia. Do dziś nie mamy zgłoszeń banów, jednak automatyzacja zawsze niesie ryzyko zgodnie z zasadami EA.",
         },
         {
           q: "Czy muszę udostępniać hasło EA lub ciasteczka?",
           a: "Nie. W odróżnieniu od botów w chmurze, które wymagają przesłania danych logowania na zewnętrzne serwery, Elite FUT SNIPER działa w 100% lokalnie w Twojej przeglądarce Google Chrome. Twoje hasła i tokeny nigdy nie opuszczają Twojego komputera.",
         },
         {
-          q: "Jak działa SBC Solver z AI jednym kliknięciem?",
-          a: "Nasz silnik analizuje wymagania wyzwań Squad Building Challenge bezpośrednio w aplikacji webowej. Wylicza najtańszą kombinację z kart Twojego klubu lub rynku i w kilka sekund uzupełnia skład.",
+          q: "Jak działają aktualizacje po zmianach w Web App?",
+          a: "Rozszerzenie instaluje się z Chrome Web Store, więc Chrome aktualizuje je automatycznie (obecnie v1.0.23). Narzędzie skupia się na snipowaniu, auto-licytacji, filtrach, cenach Futbin/FUTGG i wystawianiu z 5% podatkiem EA.",
         },
         {
           q: "Jak działa integracja cen Futbin na żywo?",
@@ -746,9 +746,9 @@ export const plLocale: LocaleDictionary = {
   },
   featuresPage: {
     meta: {
-      title: "DARMOWE Funkcje Bota do Snipowania i Autobuyera FC 27 | Elite FUT Bot",
+      title: "Funkcje Bota i Autobuyera FC 27 | Elite FUT Bot",
       description:
-        "Funkcje Elite FUT Bot dla EA FC 27: auto-snipe, autobuyer, auto-list, inteligentne filtry, ceny Futbin, darmowe filtry handlowe i 2-dniowy darmowy okres próbny.",
+        "Funkcje Elite FUT Bot dla EA FC 27: auto-snipe, auto-bid, auto-list, filtry, ceny Futbin/FUTGG, darmowe filtry i 2-dniowy okres próbny.",
       keywords:
         "funkcje bota do snajpienia fc27, ea fc 27 autobuyer funkcje, fut snipe bot, humanization anti ban, ceny futbin na zywo, lokalne rozszerzenie chrome, zarabianie w fc27",
       ogTitle: "DARMOWE Funkcje Bota do Snipowania i Autobuyera FC 27 | Elite FUT Bot",
@@ -761,12 +761,12 @@ export const plLocale: LocaleDictionary = {
       titleHighlight: "Snajpić, Handlować & Rządzić",
       titleLine2: "na Rynku Transferowym.",
       directAnswerSnippet:
-        "Elite FUT SNIPER zapewnia 11-modułowy pakiet narzędzi do handlu na rynku transferowym w EA FC 27 i FC 26. Zbudowany w 100% jako lokalne rozszerzenie Chrome, łączy czas reakcji poniżej 20ms, technologię anti-ban Humanization++ z 0 banów do tej pory, synchronizację cen Futbin na żywo, boczny panel kontrolny HUD oraz automatyczne wielo-filtrowe wystawianie — wszystko bez połączeń z zewnętrznymi serwerami.",
+        "Elite FUT SNIPER zapewnia zestaw modułów do handlu na rynku transferowym w EA FC 27 i FC 26. Zbudowany w 100% jako lokalne rozszerzenie Chrome, łączy szybkie snipowanie, silnik Humanization++ zmniejszający ryzyko wykrycia, synchronizację cen Futbin na żywo, boczny panel HUD oraz automatyczne wielo-filtrowe wystawianie bez zewnętrznych serwerów.",
       ctaPrimary: "Odbierz Darmowy Dostęp do Bety",
       ctaSecondary: "Zobacz Funkcje w Akcji",
       trustHighlights: [
         { label: "Prędkość Reakcji", title: "< 20ms", desc: "Bezpośrednia iniekcja w DOM przeglądarki bez lagów serwerów proxy" },
-        { label: "Historia Ochrony", title: "0 Banów", desc: "Krzywe Béziera Humanization++ i rozkład zapytań wg Gaussa" },
+        { label: "Redukcja Ryzyka", title: "Human++", desc: "Krzywe Béziera Humanization++ i rozkład zapytań wg Gaussa" },
         { label: "Telemetria Rynkowa", title: "Ceny Futbin", desc: "Nakładka cenowa w czasie rzeczywistym wewnątrz EA Web App" },
         { label: "Bezpieczeństwo Konta", title: "100% Lokalne", desc: "Dane logowania nigdy nie dotykają zewnętrznych serwerów" },
       ],
@@ -898,7 +898,7 @@ export const plLocale: LocaleDictionary = {
     humanizationDeepDive: {
       badge: "Kulisy Ochrony Anti-Ban",
       title: "Naukowe Podstawy Humanization++",
-      titleHighlight: "Zero Banów do Dziś",
+      titleHighlight: "Redukcja Ryzyka",
       description:
         "Każda fala banów w historii serii EA Sports FC uderzała w przewidywalne, powtarzalne schematy. Zobacz, jak nasz silnik biometryczny neutralizuje każdy podejrzany sygnał.",
       bezierTitle: "Fizyka Ruchu Kursora z Krzywymi Béziera",
@@ -908,7 +908,7 @@ export const plLocale: LocaleDictionary = {
       jitterDesc:
         "Żaden człowiek nie kliknie dwa razy w dokładnie ten sam co do piksela środek przycisku. Nasz silnik wprowadza losowe mikro-odchylenia współrzędnych przy każdym kliknięciu.",
       safetyRecordLabel: "Czystość Konta",
-      bansCount: "0 Banów",
+      bansCount: "LOKALNIE",
       verifiedBadge: "Potwierdzone do Dziś",
       testSessionDesc:
         "Zweryfikowane na próbie ponad 5 000 aktywnych kont testowych w Web App FC 25, FC 26 i FC 27.",
@@ -928,7 +928,7 @@ export const plLocale: LocaleDictionary = {
         },
         {
           feature: "Bezpieczeństwo Konta & Ryzyko Bana",
-          elite: "Zero banów · Prywatny adres IP",
+          elite: "Redukcja ryzyka · Prywatny adres IP",
           cloud: "Wysokie ryzyko bana przez współdzielone IP serwerowni",
           highlight: true,
         },
@@ -1053,7 +1053,7 @@ export const plLocale: LocaleDictionary = {
         },
         {
           q: "W jaki sposób tryb Humanization++ zapobiega blokadom konta w FC 27?",
-          a: "W przeciwieństwie do prymitywnych botów wysyłających powtarzalne zapytania, Humanization++ generuje prawdziwe interakcje w DOM: krzywe Béziera kursora, drgania pikseli i zmienne pauzy Gaussa (1 200ms–2 800ms), utrzymując 0 banów do dziś.",
+          a: "W przeciwieństwie do botów wysyłających powtarzalne zapytania, Humanization++ generuje naturalne interakcje w DOM: krzywe Béziera kursora, drgania pikseli i zmienne pauzy Gaussa (1 200ms–2 800ms), zmniejszając ryzyko wykrycia. Brak zgłoszeń banów do dziś, ale ryzyko podlega zasadom EA.",
         },
         {
           q: "Dlaczego działanie lokalne jest szybsze i bezpieczniejsze niż boty serwerowe?",
