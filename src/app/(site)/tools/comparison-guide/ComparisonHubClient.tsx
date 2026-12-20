@@ -85,7 +85,7 @@ export default function ComparisonHubClient() {
           Elite FUT SNIPER vs <span className="text-primary">Every Competitor</span>
         </h1>
         <p className="text-base sm:text-lg text-gray-300 leading-relaxed max-w-3xl mx-auto font-normal">
-          Honest, side-by-side breakdowns comparing Elite FUT SNIPER (v1.0.23, local Chrome Web Store extension at €19.90/yr) against {COMPARISONS.length} EA FC 27 &amp; FC 26 sniping bots, cloud autobuyers, desktop apps, and trading utilities — including where alternatives are stronger.
+          Honest, side-by-side breakdowns comparing Elite FUT SNIPER (v1.0.23, local Chrome Web Store extension at €19.90/yr) against {COMPARISONS.length}{" "}EA FC 27 &amp; FC 26 sniping bots, cloud autobuyers, desktop apps, and trading utilities — including where alternatives are stronger.
         </p>
       </header>
 

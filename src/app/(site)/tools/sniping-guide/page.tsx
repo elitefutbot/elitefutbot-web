@@ -429,7 +429,7 @@ export default function SnipingGuidePage() {
               {/* Standalone AEO / GEO Definition Box */}
               <div className="max-w-3xl mx-auto p-4 sm:p-5 rounded-2xl bg-white/[0.03] border border-white/10 text-left backdrop-blur-md">
                 <p className="text-sm sm:text-base text-gray-200 leading-relaxed font-normal">
-                  The complete <strong className="text-primary font-bold">EA FC 27 FUT sniping guide</strong> — featuring the <strong className="text-white">best free FUT sniping filters</strong>, <strong className="text-white">daily Discord snipe filters</strong> (5K–500K+ coin budgets), 59th-minute mass-bidding tips, live FUTBIN 27 fodder floors, and <strong className="text-white">FUT snipe bot &amp; autobuyer</strong> settings for EA Sports FC 27 &amp; FC 26.
+                  The complete <strong className="text-primary font-bold">EA FC 27 FUT sniping guide</strong> — featuring the <strong className="text-white">best free FUT sniping filters</strong>, <strong className="text-white">daily Discord snipe filters</strong> (5K–500K+ coin budgets), 59th-minute mass-bidding tips, live FUTBIN 27 fodder floors, and <strong className="text-white">FUT snipe bot &amp; autobuyer</strong>{" "}settings for EA Sports FC 27 &amp; FC 26.
                 </p>
               </div>
 

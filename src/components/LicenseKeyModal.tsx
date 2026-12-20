@@ -108,7 +108,7 @@ export function LicenseKeyModal({
         <div className="relative mt-3 p-4 rounded-xl bg-gradient-to-br from-primary/15 via-primary/5 to-surface/80 border border-primary/30 flex flex-col sm:flex-row items-center justify-between gap-3 shadow-[0_0_20px_rgba(209,250,75,0.08)]">
           <div className="text-center sm:text-left">
             <p className="text-xs font-bold text-white flex items-center justify-center sm:justify-start gap-1.5">
-              <span>⚡</span> Don&apos;t have a license key?
+              <span>⚡</span>{" "}Don&apos;t have a license key?
             </p>
             <p className="text-[11px] text-gray-400 mt-0.5">
               No key needed — pay by card and Pro activates on this account

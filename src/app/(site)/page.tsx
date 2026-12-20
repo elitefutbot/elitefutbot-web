@@ -1213,7 +1213,7 @@ export default function Home() {
                 <ChevronDown className="w-5 h-5 text-primary shrink-0" aria-hidden="true" />
               </button>
               <div className="px-6 pb-6 text-gray-400 text-sm">
-                Yes. Elite FUT SNIPER overlays live <strong>FUTBIN and FUTGG</strong> market valuations directly on EA FC 27 &amp; FC 26 Web App cards, pairs them with auto-sniping, auto-bidding, multi-filter search, and 5% tax-aware relisting, and updates automatically via the Chrome Web Store.
+                Yes. Elite FUT SNIPER overlays live <strong>FUTBIN and FUTGG</strong>{" "}market valuations directly on EA FC 27 &amp; FC 26 Web App cards, pairs them with auto-sniping, auto-bidding, multi-filter search, and 5% tax-aware relisting, and updates automatically via the Chrome Web Store.
               </div>
             </div>
             <div className="glass-card rounded-2xl overflow-hidden border border-white/10 hover:border-primary/30 transition-all">

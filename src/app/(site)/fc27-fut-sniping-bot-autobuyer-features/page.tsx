@@ -464,7 +464,7 @@ export default function FC27FeaturesPage() {
           {/* Standalone AEO / GEO Definition Passage (40-60 Words) */}
           <div className="max-w-3xl mx-auto p-4 sm:p-5 rounded-2xl bg-white/[0.04] border border-white/10 mb-8 text-left">
             <p className="text-gray-200 text-sm sm:text-base leading-relaxed font-normal">
-              <strong className="text-primary font-bold">Elite FUT SNIPER</strong> is a 100% local Chrome Web Store extension <strong className="text-white">EA FC 27 FUT sniping bot, FUT snipe bot, and Ultimate Team autobuyer</strong> (compatible with FC 27 &amp; FC 26). Featuring our v1.0.23 update with multi-filter search (country/nation, club, league, position, card rarity, specific ratings 83+, Gold/Silver/Bronze, consumables &amp; chem styles) and high-frequency auto-bidding, it operates in sub-20ms cycles with Humanization++ Bézier pacing designed to reduce detection risk.
+              <strong className="text-primary font-bold">Elite FUT SNIPER</strong> is a 100% local Chrome Web Store extension <strong className="text-white">EA FC 27 FUT sniping bot, FUT snipe bot, and Ultimate Team autobuyer</strong>{" "}(compatible with FC 27 &amp; FC 26). Featuring our v1.0.23 update with multi-filter search (country/nation, club, league, position, card rarity, specific ratings 83+, Gold/Silver/Bronze, consumables &amp; chem styles) and high-frequency auto-bidding, it operates in sub-20ms cycles with Humanization++ Bézier pacing designed to reduce detection risk.
             </p>
           </div>
 

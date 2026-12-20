@@ -153,7 +153,7 @@ export default function AffiliatePageClient({ faqs }: AffiliatePageClientProps) 
               
               {/* Subtitle */}
               <p className="text-gray-300 text-lg sm:text-xl leading-relaxed font-medium">
-                Earn <span className="text-primary font-bold">50% lifetime commission</span> (<span className="text-white font-bold">€9.95 to €11.94 per Pro sale</span> on €19.90/yr) promoting Elite FUT SNIPER for EA FC 26 &amp; FC 27. Daily payouts via Crypto &amp; PayPal.
+                Earn <span className="text-primary font-bold">50% lifetime commission</span> (<span className="text-white font-bold">€9.95 to €11.94 per Pro sale</span>{" "}on €19.90/yr) promoting Elite FUT SNIPER for EA FC 26 &amp; FC 27. Daily payouts via Crypto &amp; PayPal.
               </p>
               
               {/* Action Buttons */}
